@@ -4,19 +4,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BHAVYA'S PORTFOLIO &mdash; Media and Creation</title>
+  <title>BHAVYA SHUKLA &mdash; Media and Creation</title>
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
   <link rel="alternate icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-180.png" />
   <meta name="description"
-    content="BHAVYA'S PORTFOLIO — BJMC student at MAHE Bengaluru with hands-on experience in radio, news research, filmmaking, digital content creation and live event hosting." />
+    content="BHAVYA SHUKLA — BJMC student at MAHE Bengaluru with hands-on experience in radio, news research, filmmaking, digital content creation and live event hosting." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="BHAVYA'S PORTFOLIO — Media & Creation | Bhavya Shukla" />
+  <meta property="og:title" content="BHAVYA SHUKLA — Media & Creation" />
   <meta property="og:description" content="Bhavya Shukla — BJMC Student at MAHE. Media production, hosting, filmmaking, digital content and entertainment marketing." />
   <meta property="og:image" content="https://films.work/images/og-cover.jpg" />
   <meta property="og:url" content="https://films.work/" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="BHAVYA'S PORTFOLIO — Media & Creation | Bhavya Shukla" />
+  <meta name="twitter:title" content="BHAVYA SHUKLA — Media & Creation" />
   <meta name="twitter:description" content="Bhavya Shukla — BJMC Student at MAHE. Media production, hosting, filmmaking, digital content and entertainment marketing." />
   <meta name="twitter:image" content="https://films.work/images/og-cover.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -28,15 +28,13 @@
   <script>
     // Entry routing: when landing fresh on root, start at intro.html (the journey)
     (function () {
-      var isDirectRoot = window.location.pathname === '/' || window.location.pathname.endsWith('/index.html') || window.location.pathname.endsWith('/index');
+      var isDirectRoot = window.location.pathname === '/' || window.location.pathname.endsWith('/index.html') || window.location.pathname.endsWith('/index') || window.location.pathname === '';
       var entered = sessionStorage.getItem('entered_portfolio') === 'true';
       var cameFromIntro = document.referrer && document.referrer.indexOf('intro') !== -1;
       var hasSkip = window.location.search.indexOf('skip_intro=1') !== -1;
       if (isDirectRoot && !entered && !cameFromIntro && !hasSkip && !window.location.hash) {
-        if (window.location.protocol === 'file:' || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
-          sessionStorage.setItem('entered_portfolio', 'true');
-          window.location.replace('intro.html');
-        }
+        sessionStorage.setItem('entered_portfolio', 'true');
+        window.location.replace('intro.html');
       }
     })();
   </script>
@@ -240,20 +238,18 @@
         <span class="mph-rule mph-rule-l" aria-hidden="true"></span>
         <span class="mph-rule mph-rule-r" aria-hidden="true"></span>
 
-        <h1 class="mph-h1" aria-label="BHAVYA'S PORTFOLIO media and creation">
+        <h1 class="mph-h1" aria-label="BHAVYA SHUKLA media and creation">
           <span class="mph-line" aria-hidden="true">
             <span class="mph-ch">B</span><span class="mph-ch">H</span><span class="mph-ch">A</span><span
-              class="mph-ch">V</span><span class="mph-ch">Y</span><span class="mph-ch">A</span><span
-              class="mph-ch">'</span><span class="mph-ch">S</span>
+              class="mph-ch">V</span><span class="mph-ch">Y</span><span class="mph-ch">A</span>
             <svg class="mph-arrow" viewBox="0 0 100 100">
               <path d="M14 14 L84 84 M84 30 V84 H30" />
             </svg>
             <span class="mph-badge">Enter<sup>@</sup></span>
           </span>
           <span class="mph-line" aria-hidden="true">
-            <span class="mph-ch">P</span><span class="mph-ch">O</span><span class="mph-ch">R</span><span
-              class="mph-ch">T</span><span class="mph-ch">F</span><span class="mph-ch">O</span><span
-              class="mph-ch">L</span><span class="mph-ch">I</span><span class="mph-ch">O</span>
+            <span class="mph-ch">S</span><span class="mph-ch">H</span><span class="mph-ch">U</span><span
+              class="mph-ch">K</span><span class="mph-ch">L</span><span class="mph-ch">A</span>
           </span>
           <span class="mph-line" aria-hidden="true">
             <span class="mph-ch">M</span><span class="mph-ch">E</span><span class="mph-ch">D</span><span

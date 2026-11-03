@@ -458,7 +458,7 @@
   <!-- HEADER (GRID HEADER WITH LIVE TICKER & THEME TOGGLE) -->
   <header id="header">
     <div class="header-logo-box">
-      <a href="index.html" class="header-logo">bhavya.</a>
+      <a href="index.html" class="header-logo" onclick="sessionStorage.setItem('entered_portfolio', 'true')">bhavya.</a>
     </div>
     <div class="header-ticker-box">
       <div class="ticker-track">
@@ -551,7 +551,7 @@
 
     <div class="drawer-content-stage">
       <ul class="drawer-links">
-        <li><a href="index.html" data-menu-target="home"><span class="nav-num">01</span><span
+        <li><a href="index.html" data-menu-target="home" onclick="sessionStorage.setItem('entered_portfolio', 'true')"><span class="nav-num">01</span><span
               class="nav-text">home.</span></a></li>
         <li><a href="about.html" data-menu-target="about"><span class="nav-num">02</span><span
               class="nav-text">about.</span></a></li>
