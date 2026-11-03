@@ -2,49 +2,49 @@
 window.BHAVYA_CONTENT = {
   "achievements": [
     {
-      "title": "Academic Excellence Award — MAHE Bengaluru",
+      "title": "Academic Excellence Award — MAHE",
       "year": "2024 — 2026",
-      "tag": "Academic Honor",
-      "image": "images/still1.jpg",
+      "tag": "Academic Excellence",
+      "image": "images/still1.webp",
       "imageAlt": "Academic Excellence Award MAHE",
-      "description": "Highest CGPA (9.6) in BJMC over the past two years · Manipal Academy of Higher Education",
-      "bio": "Conferred the prestigious Academic Excellence Award for sustaining the top rank and highest cumulative grade point average (9.6 CGPA) across the course, recognized for exceptional scholarly performance and production mastery."
+      "description": "Highest CGPA (9.6) in the course over the preceding two years",
+      "bio": "Academic Excellence Award — MAHE: highest CGPA (9.6) in the course over the preceding two years."
     },
     {
       "title": "Felicitated by the Governor of Uttar Pradesh",
       "year": "2025",
       "tag": "State Felicitation",
-      "image": "images/still4.jpg",
+      "image": "images/still4.webp",
       "imageAlt": "Governor of UP felicitation",
-      "description": "Official State Government Event Anchoring · Government of Uttar Pradesh",
-      "bio": "Formally honored and felicitated by the Governor of Uttar Pradesh for outstanding stage anchoring, eloquence, and live presentation during a flagship event organised by the Government of Uttar Pradesh."
+      "description": "Anchoring an event organised by the UP Government",
+      "bio": "Felicitated by the Governor of Uttar Pradesh for anchoring an event organised by the UP Government."
     },
     {
       "title": "Winner, Mad Ads — Rubaru 2026",
       "year": "2026",
       "tag": "Winner",
-      "image": "images/project1_img_1791400184057.jpg",
+      "image": "images/project1_img_1791400184057.webp",
       "imageAlt": "Mad Ads winner Rubaru",
-      "description": "Creative Ad Campaign & Live Pitch Competition · Annual Fest",
-      "bio": "Conceived, scripted, and pitched an award-winning creative advertising campaign live on stage under strict time pressure, praised by jury members for high-energy comedic timing and sharp consumer insight."
+      "description": "Rubaru 2026",
+      "bio": "Winner, Mad Ads — Rubaru 2026: conceived and pitched a creative campaign under time pressure."
     },
     {
       "title": "2nd Runner-Up, On-Air-Flair (RJ Hunt)",
       "year": "2025",
       "tag": "RJ Hunt Podium",
-      "image": "images/still2.jpg",
+      "image": "images/still2.webp",
       "imageAlt": "On-Air-Flair RJ Hunt competition",
-      "description": "Broadcast Radio Jockeying & Mic Skills · MAHE Bengaluru",
-      "bio": "Earned podium recognition among dozens of university competitors in an intensive radio jockey hunt, evaluated on spontaneous storytelling, vocal modulation, radio format pacing, and audience connection."
+      "description": "MAHE Bengaluru RJ Hunt",
+      "bio": "2nd Runner-Up, On-Air-Flair (RJ Hunt) — MAHE Bengaluru."
     },
     {
-      "title": "Scholastic Rank Distinctions — Stella Maris Inter College",
+      "title": "Scholastic Distinctions — Stella Maris Inter College, Lucknow",
       "year": "2022 & 2024",
-      "tag": "Scholastic Merit",
-      "image": "images/cinema_seats.jpg",
+      "tag": "Board Honors",
+      "image": "images/cinema_seats.webp",
       "imageAlt": "Stella Maris Inter College Lucknow honors",
       "description": "ISC Class XII: 98.0% (School Rank: 2nd) · ICSE Class X: 97.2% (School Rank: 3rd)",
-      "bio": "Achieved top academic ranking throughout high school education in Lucknow, graduating with 98.0% in ISC Class XII (2nd Rank in School) and 97.2% in ICSE Class X (3rd Rank in School)."
+      "bio": "Stella Maris Inter College, Lucknow (2024): ISC Class XII | 98.0% | School Rank: 2nd.\nStella Maris Inter College, Lucknow (2022): ICSE Class X | 97.2% | School Rank: 3rd."
     }
   ],
   "experience": [
@@ -52,197 +52,208 @@ window.BHAVYA_CONTENT = {
       "title": "Production & Digital Intern",
       "year": "JUNE 2026 — JULY 2026",
       "tag": "Radio & Digital",
-      "organization": "RED FM India",
-      "subtitle": null,
-      "image": "images/still2.jpg",
+      "organization": "RED FM INDIA",
+      "subtitle": "Lights Out & U-Turn",
+      "image": "images/still2.webp",
       "imageAlt": "RED FM India broadcast studio",
-      "bio": "Supported live show production, topic research, daily content preparation, and on-air caller coordination for flagship shows. Edited interview and artist bytes, and cut long-form studio interviews into high-engagement digital segments for social platforms. Worked on-ground promotions and shoots, including the Neeraj Shridhar concert and commercial brand shoots for AirAsia, KFC, and Haldiram's."
+      "bio": "Supported show production, research, content preparation and caller coordination for Lights Out and U-Turn. Edited interview and artist bytes, and cut long-form interviews into short digital segments. Worked on-ground promotions and shoots, including the Neeraj Shridhar concert and brand shoots for AirAsia, KFC and Haldiram's."
     },
     {
       "title": "Editorial Intern",
-      "year": "JULY 2025 — AUG 2025",
+      "year": "JULY 2025 — AUGUST 2025",
       "tag": "Broadcast News",
-      "organization": "Bharat Samachar",
-      "subtitle": null,
-      "image": "images/project2_img_1791400195948.jpg",
+      "organization": "BHARAT SAMACHAR",
+      "subtitle": "Hindi Satellite News Channel",
+      "image": "images/project2_img_1791400195948.webp",
       "imageAlt": "Bharat Samachar news production",
-      "bio": "Supported intensive news story research, script drafting, and editorial content curation for daily broadcast segments, building sharp editorial discipline and fast turnaround reporting skills."
+      "bio": "Supported news research, script drafting and content curation for a Hindi satellite news channel. Assisted in preparing editorial content in line with newsroom requirements."
     },
     {
-      "title": "Founder & Senior Advisor (Previously Vice-President)",
+      "title": "Founder & Senior Advisor; Former Vice-President",
       "year": "2024 — PRESENT",
-      "tag": "Club Founder",
-      "organization": "TAMASHA",
-      "subtitle": "First Pop Culture & Entertainment Club of DLHS, MAHE Bengaluru",
-      "image": "images/still4.jpg",
+      "tag": "Club Leadership",
+      "organization": "TAMASHA, MAHE Bengaluru",
+      "subtitle": "Pop Culture & Entertainment Club",
+      "image": "images/still4.webp",
       "imageAlt": "Tamasha entertainment club stage",
-      "bio": "Founded and scaled the first dedicated entertainment community at DLHS, MAHE Bengaluru. Managed end-to-end promotional campaigns, live campus event hosting, creative talent management, and student audience engagement."
+      "bio": "Founded the institution’s pop culture and entertainment club. Contributed to club development, event planning, promotions and audience engagement."
     },
     {
-      "title": "Event Head — Band Baaja Baaraat",
+      "title": "BAND BAAJA BAARAAT | Event Head",
       "year": "2025",
-      "tag": "Event Production",
-      "organization": "Self-Funded Flagship Production",
-      "subtitle": "1,800 Attendees",
-      "image": "images/still3.jpg",
+      "tag": "Event Leadership",
+      "organization": "BAND BAAJA BAARAAT",
+      "subtitle": "1,800+ Attendees · Record Attendance",
+      "image": "images/still3.webp",
       "imageAlt": "Band Baaja Baaraat 1800 attendees",
-      "bio": "Led and produced a landmark self-funded entertainment event that drew 1,800+ attendees — creating the highest attendance record of any prior club event in the history of MAHE Bengaluru. Handled budgeting, ticketing, crowd management, vendor operations, and live stage coordination."
+      "bio": "Led a self-funded student event that attracted 1,800 attendees, the highest attendance recorded for a previous club event at MAHE."
     },
     {
-      "title": "Emcee (2025) & Social Media Lead (2024) · Student Council",
-      "year": "2024 — 2025",
-      "tag": "Hosting & Council",
-      "organization": "Reflekta Annual Media Fest & DLHS Student Council",
-      "subtitle": "MAHE Bengaluru",
-      "image": "images/project1_img_1791400184057.jpg",
-      "imageAlt": "Reflekta media fest emcee",
-      "bio": "Hosted flagship fest events as main stage emcee for Reflekta 2025; spearheaded social media promotions and digital marketing campaigns in 2024. Active Student Council Member representing the Department of Liberal Arts, Humanities and Social Sciences (DLHS)."
+      "title": "REFLEKTA & Student Council",
+      "year": "2024 — 2026",
+      "tag": "Fest Head & Council",
+      "organization": "REFLEKTA, MAHE Annual Media Fest",
+      "subtitle": "Fest-Head (2026), Emcee (2025); Social Media & Promotions Lead (2024) · Student Council Member",
+      "image": "images/project1_img_1791400184057.webp",
+      "imageAlt": "Reflekta media fest emcee and student council",
+      "bio": "Fest-Head (2026), Emcee (2025); Social Media & Promotions Lead (2024) for Reflekta, MAHE Annual Media Fest. Student Council Member for the Department of Liberal Arts, Humanities and Social Sciences, MAHE."
     }
   ],
   "works": [
     {
       "title": "KIRDAAR",
       "type": "Short Film",
-      "role": "Writer, Director & Lead Actor",
+      "role": "Writer, Director & Actor",
       "genre": "Character Drama",
-      "status": "In Post-Production",
-      "image": "images/work1.jpg",
+      "status": "Available on YouTube",
+      "image": "images/work1.webp",
       "imageAlt": "Kirdaar Short Film",
       "scriptLink": "#scripts",
-      "description": "Wrote and directed the film and played the lead character, managing the project from pre-production, casting, location shoots through post-production editing."
+      "description": "Wrote and directed the short film and played the lead role. Managed the project from pre-production through post-production; film available on Youtube."
     },
     {
-      "title": "The Nation Wants to Know",
+      "title": "THE NATION WANTS TO KNOW",
       "type": "Talk-Show Parody",
       "role": "Scriptwriter, Production Manager & Actor",
       "genre": "Comedy / Satire",
       "status": null,
-      "image": "images/still5.jpg",
+      "image": "images/still5.webp",
       "imageAlt": "The Nation Wants to Know studio parody",
       "scriptLink": "#scripts",
-      "description": "Worked across scriptwriting, production management, and on-screen comic performance for a multi-camera parody talk-show satirizing sensationalist television debates."
+      "description": "Worked as scriptwriter, production manager and actor, contributing to scripting, coordination and on-screen execution."
     },
     {
-      "title": "Life Note",
+      "title": "LIFE NOTE",
       "type": "Short Film",
       "role": "Actor & Producer",
-      "genre": "Student Narrative Short",
+      "genre": "Narrative Short",
       "status": null,
-      "image": "images/still6.jpg",
+      "image": "images/still6.webp",
       "imageAlt": "Life Note short film",
       "scriptLink": "#scripts",
-      "description": "Contributed as an on-screen performer and producer, directing logistics, shoot schedules, budget management, and dramatic character realization."
+      "description": "Contributed to on-screen performance and production activities."
     },
     {
-      "title": "Kaksha",
+      "title": "KAKSHA",
       "type": "Short Film",
-      "role": "Lead Actor / Antagonist",
-      "genre": "Narrative Drama",
+      "role": "Lead Actor",
+      "genre": "Student Film Production",
       "status": null,
-      "image": "images/work3.jpg",
+      "image": "images/work3.webp",
       "imageAlt": "Kaksha short film still",
       "scriptLink": null,
-      "description": "Played the central antagonist in a student short-film production, exploring psychological friction, peer competition, and intense dramatic performance."
+      "description": "Played the central antagonist in a student film production."
+    },
+    {
+      "title": "Film-Review Video Podcast & Instagram Content",
+      "type": "Video Podcast & Digital Content",
+      "role": "Producer & Host",
+      "genre": "Pop Culture & Film Reviews",
+      "status": null,
+      "image": "images/still4.webp",
+      "imageAlt": "Film-Review Video Podcast and Instagram Content",
+      "scriptLink": null,
+      "description": "Produced and hosted a film-review video podcast. Created film reviews and short-form content for Gen Z audiences."
     }
   ],
   "reels": [
     {
       "caption": "Kirdaar — Short Film Production Still",
-      "src": "images/still1.jpg",
+      "src": "images/still1.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/still1.jpg"
+      "thumbnail": "images/still1.webp"
     },
     {
       "caption": "RED FM India — Studio Broadcast & Editing Suite",
-      "src": "images/still2.jpg",
+      "src": "images/still2.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/still2.jpg"
+      "thumbnail": "images/still2.webp"
     },
     {
       "caption": "Band Baaja Baaraat — 1,800+ Attendee Mega Event",
-      "src": "images/still3.jpg",
+      "src": "images/still3.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/still3.jpg"
+      "thumbnail": "images/still3.webp"
     },
     {
       "caption": "Tamasha — First Pop Culture & Entertainment Club MAHE",
-      "src": "images/still4.jpg",
+      "src": "images/still4.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/still4.jpg"
+      "thumbnail": "images/still4.webp"
     },
     {
       "caption": "The Nation Wants to Know — Studio Parody Shoot",
-      "src": "images/still5.jpg",
+      "src": "images/still5.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/still5.jpg"
+      "thumbnail": "images/still5.webp"
     },
     {
       "caption": "Life Note — Production Logistics & Performance",
-      "src": "images/still6.jpg",
+      "src": "images/still6.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/still6.jpg"
+      "thumbnail": "images/still6.webp"
     },
     {
       "caption": "Kirdaar — Writer, Director & Lead Actor",
-      "src": "images/work1.jpg",
+      "src": "images/work1.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/work1.jpg"
+      "thumbnail": "images/work1.webp"
     },
     {
       "caption": "RED FM On-Ground Shoot — KFC, AirAsia & Haldiram's",
-      "src": "images/work2.jpg",
+      "src": "images/work2.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/work2.jpg"
+      "thumbnail": "images/work2.webp"
     },
     {
       "caption": "Kaksha — Lead Actor / Central Antagonist",
-      "src": "images/work3.jpg",
+      "src": "images/work3.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/work3.jpg"
+      "thumbnail": "images/work3.webp"
     },
     {
       "caption": "Reflekta Media Fest — Live Anchoring & Emceeing",
-      "src": "images/project1_img_1791400184057.jpg",
+      "src": "images/project1_img_1791400184057.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/project1_img_1791400184057.jpg"
+      "thumbnail": "images/project1_img_1791400184057.webp"
     },
     {
       "caption": "Bharat Samachar — Hindi Satellite News Curation",
-      "src": "images/project2_img_1791400195948.jpg",
+      "src": "images/project2_img_1791400195948.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/project2_img_1791400195948.jpg"
+      "thumbnail": "images/project2_img_1791400195948.webp"
     },
     {
       "caption": "On-Air-Flair RJ Hunt — 2nd Runner-Up MAHE",
-      "src": "images/project3_img_1791400206396.jpg",
+      "src": "images/project3_img_1791400206396.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/project3_img_1791400206396.jpg"
+      "thumbnail": "images/project3_img_1791400206396.webp"
     },
     {
       "caption": "Film-Review Video Podcast & Digital Production",
-      "src": "images/hero_portrait_1791400132911.jpg",
+      "src": "images/hero_portrait_1791400132911.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/hero_portrait_1791400132911.jpg"
+      "thumbnail": "images/hero_portrait_1791400132911.webp"
     },
     {
       "caption": "Bhavya Shukla — BJMC MAHE Bengaluru",
-      "src": "images/about_portrait_1791400145203.jpg",
+      "src": "images/about_portrait_1791400145203.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/about_portrait_1791400145203.jpg"
+      "thumbnail": "images/about_portrait_1791400145203.webp"
     }
   ],
   "scripts": [

@@ -1,11 +1,11 @@
 ---
-title: "Founder & Senior Advisor (Previously Vice-President)"
+title: "Founder & Senior Advisor; Former Vice-President"
 year: "2024 — PRESENT"
-tag: "Club Founder"
-organization: "TAMASHA"
-subtitle: "First Pop Culture & Entertainment Club of DLHS, MAHE Bengaluru"
-image: "images/still4.jpg"
+tag: "Club Leadership"
+organization: "TAMASHA, MAHE Bengaluru"
+subtitle: "Pop Culture & Entertainment Club"
+image: "images/still4.webp"
 imageAlt: "Tamasha entertainment club stage"
 order: 3
 ---
-Founded and scaled the first dedicated entertainment community at DLHS, MAHE Bengaluru. Managed end-to-end promotional campaigns, live campus event hosting, creative talent management, and student audience engagement.
+Founded the institution’s pop culture and entertainment club. Contributed to club development, event planning, promotions and audience engagement.

@@ -2,9 +2,9 @@
 title: "Felicitated by the Governor of Uttar Pradesh"
 year: "2025"
 tag: "State Felicitation"
-image: "images/still4.jpg"
+image: "images/still4.webp"
 imageAlt: "Governor of UP felicitation"
-description: "Official State Government Event Anchoring · Government of Uttar Pradesh"
+description: "Anchoring an event organised by the UP Government"
 order: 2
 ---
-Formally honored and felicitated by the Governor of Uttar Pradesh for outstanding stage anchoring, eloquence, and live presentation during a flagship event organised by the Government of Uttar Pradesh.
+Felicitated by the Governor of Uttar Pradesh for anchoring an event organised by the UP Government.

@@ -2,45 +2,56 @@
   {
     "title": "KIRDAAR",
     "type": "Short Film",
-    "role": "Writer, Director & Lead Actor",
+    "role": "Writer, Director & Actor",
     "genre": "Character Drama",
-    "status": "In Post-Production",
-    "image": "images/work1.jpg",
+    "status": "Available on YouTube",
+    "image": "images/work1.webp",
     "imageAlt": "Kirdaar Short Film",
     "scriptLink": "#scripts",
-    "description": "Wrote and directed the film and played the lead character, managing the project from pre-production, casting, location shoots through post-production editing."
+    "description": "Wrote and directed the short film and played the lead role. Managed the project from pre-production through post-production; film available on Youtube."
   },
   {
-    "title": "The Nation Wants to Know",
+    "title": "THE NATION WANTS TO KNOW",
     "type": "Talk-Show Parody",
     "role": "Scriptwriter, Production Manager & Actor",
     "genre": "Comedy / Satire",
     "status": null,
-    "image": "images/still5.jpg",
+    "image": "images/still5.webp",
     "imageAlt": "The Nation Wants to Know studio parody",
     "scriptLink": "#scripts",
-    "description": "Worked across scriptwriting, production management, and on-screen comic performance for a multi-camera parody talk-show satirizing sensationalist television debates."
+    "description": "Worked as scriptwriter, production manager and actor, contributing to scripting, coordination and on-screen execution."
   },
   {
-    "title": "Life Note",
+    "title": "LIFE NOTE",
     "type": "Short Film",
     "role": "Actor & Producer",
-    "genre": "Student Narrative Short",
+    "genre": "Narrative Short",
     "status": null,
-    "image": "images/still6.jpg",
+    "image": "images/still6.webp",
     "imageAlt": "Life Note short film",
     "scriptLink": "#scripts",
-    "description": "Contributed as an on-screen performer and producer, directing logistics, shoot schedules, budget management, and dramatic character realization."
+    "description": "Contributed to on-screen performance and production activities."
   },
   {
-    "title": "Kaksha",
+    "title": "KAKSHA",
     "type": "Short Film",
-    "role": "Lead Actor / Antagonist",
-    "genre": "Narrative Drama",
+    "role": "Lead Actor",
+    "genre": "Student Film Production",
     "status": null,
-    "image": "images/work3.jpg",
+    "image": "images/work3.webp",
     "imageAlt": "Kaksha short film still",
     "scriptLink": null,
-    "description": "Played the central antagonist in a student short-film production, exploring psychological friction, peer competition, and intense dramatic performance."
+    "description": "Played the central antagonist in a student film production."
+  },
+  {
+    "title": "Film-Review Video Podcast & Instagram Content",
+    "type": "Video Podcast & Digital Content",
+    "role": "Producer & Host",
+    "genre": "Pop Culture & Film Reviews",
+    "status": null,
+    "image": "images/still4.webp",
+    "imageAlt": "Film-Review Video Podcast and Instagram Content",
+    "scriptLink": null,
+    "description": "Produced and hosted a film-review video podcast. Created film reviews and short-form content for Gen Z audiences."
   }
 ]

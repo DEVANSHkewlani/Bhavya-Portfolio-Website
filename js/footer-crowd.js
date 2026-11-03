@@ -140,7 +140,14 @@
       render(performance.now());
     }
 
+    let isVisible = false;
+
     function render(now) {
+      if (!isVisible) {
+        raf = 0;
+        return;
+      }
+
       const delta = Math.min((now - lastTime) / 1000, 0.05);
       lastTime = now;
 
@@ -162,6 +169,18 @@
 
       raf = requestAnimationFrame(render);
     }
+
+    const io = new IntersectionObserver(([entry]) => {
+      isVisible = entry.isIntersecting;
+      if (isVisible) {
+        lastTime = performance.now();
+        if (!raf) raf = requestAnimationFrame(render);
+      } else if (raf) {
+        cancelAnimationFrame(raf);
+        raf = 0;
+      }
+    }, { rootMargin: '100px' });
+    io.observe(wrap);
 
     const observer = new ResizeObserver(resize);
     observer.observe(wrap);

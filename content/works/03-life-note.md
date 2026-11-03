@@ -1,11 +1,11 @@
 ---
-title: "Life Note"
+title: "LIFE NOTE"
 type: "Short Film"
 role: "Actor & Producer"
-genre: "Student Narrative Short"
-image: "images/still6.jpg"
+genre: "Narrative Short"
+image: "images/still6.webp"
 imageAlt: "Life Note short film"
 scriptLink: "#scripts"
 order: 3
 ---
-Contributed as an on-screen performer and producer, directing logistics, shoot schedules, budget management, and dramatic character realization.
+Contributed to on-screen performance and production activities.

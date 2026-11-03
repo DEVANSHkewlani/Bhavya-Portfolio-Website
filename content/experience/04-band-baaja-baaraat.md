@@ -1,11 +1,11 @@
 ---
-title: "Event Head — Band Baaja Baaraat"
+title: "BAND BAAJA BAARAAT | Event Head"
 year: "2025"
-tag: "Event Production"
-organization: "Self-Funded Flagship Production"
-subtitle: "1,800 Attendees"
-image: "images/still3.jpg"
+tag: "Event Leadership"
+organization: "BAND BAAJA BAARAAT"
+subtitle: "1,800+ Attendees · Record Attendance"
+image: "images/still3.webp"
 imageAlt: "Band Baaja Baaraat 1800 attendees"
 order: 4
 ---
-Led and produced a landmark self-funded entertainment event that drew 1,800+ attendees — creating the highest attendance record of any prior club event in the history of MAHE Bengaluru. Handled budgeting, ticketing, crowd management, vendor operations, and live stage coordination.
+Led a self-funded student event that attracted 1,800 attendees, the highest attendance recorded for a previous club event at MAHE.

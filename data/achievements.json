@@ -1,47 +1,47 @@
 [
   {
-    "title": "Academic Excellence Award — MAHE Bengaluru",
+    "title": "Academic Excellence Award — MAHE",
     "year": "2024 — 2026",
-    "tag": "Academic Honor",
-    "image": "images/still1.jpg",
+    "tag": "Academic Excellence",
+    "image": "images/still1.webp",
     "imageAlt": "Academic Excellence Award MAHE",
-    "description": "Highest CGPA (9.6) in BJMC over the past two years · Manipal Academy of Higher Education",
-    "bio": "Conferred the prestigious Academic Excellence Award for sustaining the top rank and highest cumulative grade point average (9.6 CGPA) across the course, recognized for exceptional scholarly performance and production mastery."
+    "description": "Highest CGPA (9.6) in the course over the preceding two years",
+    "bio": "Academic Excellence Award — MAHE: highest CGPA (9.6) in the course over the preceding two years."
   },
   {
     "title": "Felicitated by the Governor of Uttar Pradesh",
     "year": "2025",
     "tag": "State Felicitation",
-    "image": "images/still4.jpg",
+    "image": "images/still4.webp",
     "imageAlt": "Governor of UP felicitation",
-    "description": "Official State Government Event Anchoring · Government of Uttar Pradesh",
-    "bio": "Formally honored and felicitated by the Governor of Uttar Pradesh for outstanding stage anchoring, eloquence, and live presentation during a flagship event organised by the Government of Uttar Pradesh."
+    "description": "Anchoring an event organised by the UP Government",
+    "bio": "Felicitated by the Governor of Uttar Pradesh for anchoring an event organised by the UP Government."
   },
   {
     "title": "Winner, Mad Ads — Rubaru 2026",
     "year": "2026",
     "tag": "Winner",
-    "image": "images/project1_img_1791400184057.jpg",
+    "image": "images/project1_img_1791400184057.webp",
     "imageAlt": "Mad Ads winner Rubaru",
-    "description": "Creative Ad Campaign & Live Pitch Competition · Annual Fest",
-    "bio": "Conceived, scripted, and pitched an award-winning creative advertising campaign live on stage under strict time pressure, praised by jury members for high-energy comedic timing and sharp consumer insight."
+    "description": "Rubaru 2026",
+    "bio": "Winner, Mad Ads — Rubaru 2026: conceived and pitched a creative campaign under time pressure."
   },
   {
     "title": "2nd Runner-Up, On-Air-Flair (RJ Hunt)",
     "year": "2025",
     "tag": "RJ Hunt Podium",
-    "image": "images/still2.jpg",
+    "image": "images/still2.webp",
     "imageAlt": "On-Air-Flair RJ Hunt competition",
-    "description": "Broadcast Radio Jockeying & Mic Skills · MAHE Bengaluru",
-    "bio": "Earned podium recognition among dozens of university competitors in an intensive radio jockey hunt, evaluated on spontaneous storytelling, vocal modulation, radio format pacing, and audience connection."
+    "description": "MAHE Bengaluru RJ Hunt",
+    "bio": "2nd Runner-Up, On-Air-Flair (RJ Hunt) — MAHE Bengaluru."
   },
   {
-    "title": "Scholastic Rank Distinctions — Stella Maris Inter College",
+    "title": "Scholastic Distinctions — Stella Maris Inter College, Lucknow",
     "year": "2022 & 2024",
-    "tag": "Scholastic Merit",
-    "image": "images/cinema_seats.jpg",
+    "tag": "Board Honors",
+    "image": "images/cinema_seats.webp",
     "imageAlt": "Stella Maris Inter College Lucknow honors",
     "description": "ISC Class XII: 98.0% (School Rank: 2nd) · ICSE Class X: 97.2% (School Rank: 3rd)",
-    "bio": "Achieved top academic ranking throughout high school education in Lucknow, graduating with 98.0% in ISC Class XII (2nd Rank in School) and 97.2% in ICSE Class X (3rd Rank in School)."
+    "bio": "Stella Maris Inter College, Lucknow (2024): ISC Class XII | 98.0% | School Rank: 2nd.\nStella Maris Inter College, Lucknow (2022): ICSE Class X | 97.2% | School Rank: 3rd."
   }
 ]

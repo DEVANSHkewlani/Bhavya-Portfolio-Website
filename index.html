@@ -4,22 +4,44 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bhavya Shukla — Entertainment Media, Hosting &amp; Content Production</title>
+  <title>BHAVYA'S PORTFOLIO &mdash; Media and Creation</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="alternate icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-180.png" />
   <meta name="description"
-    content="Bhavya Shukla — BJMC student at MAHE Bengaluru with hands-on experience across radio, film, television-style production, digital content, and hosting." />
-  <meta property="og:title" content="Bhavya Shukla — Entertainment Marketing &amp; Hosting" />
-  <meta property="og:description"
-    content="Bhavya Shukla — BJMC student at MAHE Bengaluru with hands-on experience across radio, film, television-style production, digital content, and hosting." />
-  <meta property="og:image" content="images/about_portrait_1791400145203.jpg" />
-  <meta property="og:url" content="https://films.work/" />
+    content="BHAVYA'S PORTFOLIO — BJMC student at MAHE Bengaluru with hands-on experience in radio, news research, filmmaking, digital content creation and live event hosting." />
   <meta property="og:type" content="website" />
+  <meta property="og:title" content="BHAVYA'S PORTFOLIO — Media & Creation | Bhavya Shukla" />
+  <meta property="og:description" content="Bhavya Shukla — BJMC Student at MAHE. Media production, hosting, filmmaking, digital content and entertainment marketing." />
+  <meta property="og:image" content="https://films.work/images/og-cover.jpg" />
+  <meta property="og:url" content="https://films.work/" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BHAVYA'S PORTFOLIO — Media & Creation | Bhavya Shukla" />
+  <meta name="twitter:description" content="Bhavya Shukla — BJMC Student at MAHE. Media production, hosting, filmmaking, digital content and entertainment marketing." />
+  <meta name="twitter:image" content="https://films.work/images/og-cover.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <script>
+    // Entry routing: when landing fresh on root, start at intro.html (the journey)
+    (function () {
+      var isDirectRoot = window.location.pathname === '/' || window.location.pathname.endsWith('/index.html') || window.location.pathname.endsWith('/index');
+      var entered = sessionStorage.getItem('entered_portfolio') === 'true';
+      var cameFromIntro = document.referrer && document.referrer.indexOf('intro') !== -1;
+      var hasSkip = window.location.search.indexOf('skip_intro=1') !== -1;
+      if (isDirectRoot && !entered && !cameFromIntro && !hasSkip && !window.location.hash) {
+        if (window.location.protocol === 'file:' || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+          sessionStorage.setItem('entered_portfolio', 'true');
+          window.location.replace('intro.html');
+        }
+      }
+    })();
+  </script>
+  <!-- Vercel Web Analytics -->
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 
 <body>
@@ -101,34 +123,34 @@
     <div class="drawer-preview-stage">
       <div class="drawer-preview-backdrop"></div>
       <div class="drawer-preview-layer active" data-preview="home">
-        <img src="images/hero.jpg" alt="Home preview" class="drawer-preview-img" />
+        <img src="images/hero.webp" alt="Home preview" class="drawer-preview-img" />
         <div class="drawer-preview-tag"><span>01</span> / HOME // MEDIA, HOSTING &amp; PRODUCTION</div>
       </div>
       <div class="drawer-preview-layer" data-preview="about">
-        <img src="images/about_portrait_1791400145203.jpg" alt="Bhavya Shukla portrait" class="drawer-preview-img" />
+        <img src="images/about_portrait_1791400145203.webp" alt="Bhavya Shukla portrait" class="drawer-preview-img" />
         <div class="drawer-preview-tag"><span>02</span> / ABOUT // BJMC STUDENT &amp; ANCHOR</div>
       </div>
       <div class="drawer-preview-layer" data-preview="works">
-        <img src="images/work1.jpg" alt="Selected Works still" class="drawer-preview-img" />
+        <img src="images/work1.webp" alt="Selected Works still" class="drawer-preview-img" />
         <div class="drawer-preview-tag"><span>03</span> / WORKS // SHORT FILMS &amp; PARODIES</div>
       </div>
       <div class="drawer-preview-layer" data-preview="experience">
-        <img src="images/project1_img_1791400184057.jpg" alt="Experience in production" class="drawer-preview-img" />
+        <img src="images/project1_img_1791400184057.webp" alt="Experience in production" class="drawer-preview-img" />
         <div class="drawer-preview-tag"><span>04</span> / EXPERIENCE // RED FM, BHARAT SAMACHAR &amp; EVENTS</div>
       </div>
       <div class="drawer-preview-layer" data-preview="achievements">
         <!-- Crossfading multi-image montage with blur transition -->
         <div class="drawer-slideshow" id="drawer-achieve-slideshow">
-          <img src="images/still1.jpg" alt="Award Still 1" class="drawer-slide-img active" />
-          <img src="images/still2.jpg" alt="Award Still 2" class="drawer-slide-img" />
-          <img src="images/still3.jpg" alt="Award Still 3" class="drawer-slide-img" />
-          <img src="images/still4.jpg" alt="Award Still 4" class="drawer-slide-img" />
-          <img src="images/still5.jpg" alt="Award Still 5" class="drawer-slide-img" />
+          <img src="images/still1.webp" alt="Award Still 1" class="drawer-slide-img active" />
+          <img src="images/still2.webp" alt="Award Still 2" class="drawer-slide-img" />
+          <img src="images/still3.webp" alt="Award Still 3" class="drawer-slide-img" />
+          <img src="images/still4.webp" alt="Award Still 4" class="drawer-slide-img" />
+          <img src="images/still5.webp" alt="Award Still 5" class="drawer-slide-img" />
         </div>
         <div class="drawer-preview-tag"><span>05</span> / HONORS // MAHE 9.6 CGPA &amp; UP GOV FELICITATION</div>
       </div>
       <div class="drawer-preview-layer" data-preview="contact">
-        <img src="images/hero_portrait_1791400132911.jpg" alt="Contact Bhavya" class="drawer-preview-img" />
+        <img src="images/hero_portrait_1791400132911.webp" alt="Contact Bhavya" class="drawer-preview-img" />
         <div class="drawer-preview-tag"><span>06</span> / CONTACT // INQUIRIES &amp; COLLABORATIONS</div>
       </div>
     </div>
@@ -218,15 +240,15 @@
         <span class="mph-rule mph-rule-l" aria-hidden="true"></span>
         <span class="mph-rule mph-rule-r" aria-hidden="true"></span>
 
-        <h1 class="mph-h1" aria-label="2026 BH Portfolio Media Hosting S">
+        <h1 class="mph-h1" aria-label="BHAVYA'S PORTFOLIO media and creation">
           <span class="mph-line" aria-hidden="true">
-            <span class="mph-ch">2</span><span class="mph-ch">0</span><span class="mph-ch">2</span><span
-              class="mph-ch">6</span>
+            <span class="mph-ch">B</span><span class="mph-ch">H</span><span class="mph-ch">A</span><span
+              class="mph-ch">V</span><span class="mph-ch">Y</span><span class="mph-ch">A</span><span
+              class="mph-ch">'</span><span class="mph-ch">S</span>
             <svg class="mph-arrow" viewBox="0 0 100 100">
               <path d="M14 14 L84 84 M84 30 V84 H30" />
             </svg>
-            <span class="mph-ch">B</span><span class="mph-ch">H</span>
-            <span class="mph-badge">Hire me<sup>@</sup></span>
+            <span class="mph-badge">Enter<sup>@</sup></span>
           </span>
           <span class="mph-line" aria-hidden="true">
             <span class="mph-ch">P</span><span class="mph-ch">O</span><span class="mph-ch">R</span><span
@@ -626,20 +648,16 @@
           <div class="about-split-grid">
             <div class="about-text-cell">
               <p class="about-bio-lead">
-                BJMC student at Manipal Academy of Higher Education (MAHE Bengaluru) with hands-on experience across
-                radio, film, television-style production, and digital content, seeking roles in entertainment marketing,
-                hosting, and content production.
+                Journalism and Mass Communication student at Manipal Academy of Higher Education with hands-on experience in radio, news research, filmmaking, digital content creation and live event hosting.
               </p>
               <p style="font-size: 0.92rem; line-height: 1.7; opacity: 0.85;">
-                Experienced emcee and anchor felicitated by the Governor of Uttar Pradesh, founder of student
-                entertainment club TAMASHA, and head of Band Baaja Baaraat (1,800+ attendees). From radio production at
-                RED FM India to news research at Bharat Samachar, bringing high-energy storytelling to every platform.
+                Experienced in scripting, editing, production coordination and audience engagement, with industry exposure at RED FM India and Bharat Samachar. Founder of a student-led pop culture and entertainment club and event lead for a self-funded event that attracted 1,800 plus attendees. Recognised for academic excellence (CGPA: 9.6) and anchoring (felicitated by the Governor of Uttar Pradesh).
               </p>
               <a href="about.html" class="m-cta-btn">Learn More &rarr;</a>
             </div>
             <div class="about-img-cell" id="filmmaker-img-cell">
               <div class="about-img-frame" id="filmmaker-img-frame">
-                <img src="images/about.jpg" alt="Bhavya Shukla on set" id="filmmaker-target-img" loading="lazy" />
+                <img src="images/about.webp" alt="Bhavya Shukla on set" id="filmmaker-target-img" loading="lazy" />
               </div>
             </div>
           </div>
@@ -873,13 +891,13 @@
               </div>
               <div class="media-thumbs-grid">
                 <div class="media-thumb-item">
-                  <img src="images/still1.jpg" alt="Film production and review setup" loading="lazy" />
+                  <img src="images/still1.webp" alt="Film production and review setup" loading="lazy" />
                 </div>
                 <div class="media-thumb-item">
-                  <img src="images/cinema_seats.jpg" alt="Cinema theater auditorium" loading="lazy" />
+                  <img src="images/cinema_seats.webp" alt="Cinema theater auditorium" loading="lazy" />
                 </div>
                 <div class="media-thumb-item">
-                  <img src="images/reel_film.jpg" alt="35mm film reel curl" loading="lazy" />
+                  <img src="images/reel_film.webp" alt="35mm film reel curl" loading="lazy" />
                 </div>
               </div>
               <div class="media-card-footer">
@@ -905,13 +923,13 @@
               </div>
               <div class="media-thumbs-grid">
                 <div class="media-thumb-item">
-                  <img src="images/still4.jpg" alt="Stage hosting and emceeing still" loading="lazy" />
+                  <img src="images/still4.webp" alt="Stage hosting and emceeing still" loading="lazy" />
                 </div>
                 <div class="media-thumb-item">
-                  <img src="images/still3.jpg" alt="Campus crowd 1,800+ attendees" loading="lazy" />
+                  <img src="images/still3.webp" alt="Campus crowd 1,800+ attendees" loading="lazy" />
                 </div>
                 <div class="media-thumb-item">
-                  <img src="images/still2.jpg" alt="Radio studio production prep" loading="lazy" />
+                  <img src="images/still2.webp" alt="Radio studio production prep" loading="lazy" />
                 </div>
               </div>
               <div class="media-card-footer">
@@ -971,6 +989,9 @@
             <!-- Right Column Form -->
             <div class="contact-form-col">
               <form id="contact-form" novalidate>
+                <div style="position:absolute;left:-9999px;opacity:0;pointer-events:none;" aria-hidden="true">
+                  <input type="text" id="hp-website" name="website" autocomplete="off" tabindex="-1" aria-hidden="true" />
+                </div>
                 <div class="fg">
                   <input type="text" id="c-name" placeholder="Your Name" required />
                   <label for="c-name">Your Name</label>

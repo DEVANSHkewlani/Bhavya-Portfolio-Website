@@ -357,20 +357,20 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ── Fallback carousel data (used if data/reels.json fetch fails) ─────────
   const CAROUSEL_FALLBACK = [
-    { src: 'images/still1.jpg', caption: 'Kirdaar — Short Film Production Still', type: 'image' },
-    { src: 'images/still2.jpg', caption: 'RED FM India — Studio Broadcast & Editing Suite', type: 'image' },
-    { src: 'images/still3.jpg', caption: 'Band Baaja Baaraat — 1,800+ Attendee Mega Event', type: 'image' },
-    { src: 'images/still4.jpg', caption: 'Tamasha — First Pop Culture & Entertainment Club MAHE', type: 'image' },
-    { src: 'images/still5.jpg', caption: 'The Nation Wants to Know — Studio Parody Shoot', type: 'image' },
-    { src: 'images/still6.jpg', caption: 'Life Note — Production Logistics & Performance', type: 'image' },
-    { src: 'images/work1.jpg',  caption: 'Kirdaar — Writer, Director & Lead Actor', type: 'image' },
-    { src: 'images/work2.jpg',  caption: 'RED FM On-Ground Shoot — KFC, AirAsia & Haldiram\'s', type: 'image' },
-    { src: 'images/work3.jpg',  caption: 'Kaksha — Lead Actor / Central Antagonist', type: 'image' },
-    { src: 'images/project1_img_1791400184057.jpg', caption: 'Reflekta Media Fest — Live Anchoring & Emceeing', type: 'image' },
-    { src: 'images/project2_img_1791400195948.jpg', caption: 'Bharat Samachar — Hindi Satellite News Curation', type: 'image' },
-    { src: 'images/project3_img_1791400206396.jpg', caption: 'On-Air-Flair RJ Hunt — 2nd Runner-Up MAHE', type: 'image' },
-    { src: 'images/hero_portrait_1791400132911.jpg', caption: 'Film-Review Video Podcast & Digital Production', type: 'image' },
-    { src: 'images/about_portrait_1791400145203.jpg', caption: 'Bhavya Shukla — BJMC MAHE Bengaluru', type: 'image' }
+    { src: 'images/still1.webp', caption: 'Kirdaar — Short Film Production Still', type: 'image' },
+    { src: 'images/still2.webp', caption: 'RED FM India — Studio Broadcast & Editing Suite', type: 'image' },
+    { src: 'images/still3.webp', caption: 'Band Baaja Baaraat — 1,800+ Attendee Mega Event', type: 'image' },
+    { src: 'images/still4.webp', caption: 'Tamasha — First Pop Culture & Entertainment Club MAHE', type: 'image' },
+    { src: 'images/still5.webp', caption: 'The Nation Wants to Know — Studio Parody Shoot', type: 'image' },
+    { src: 'images/still6.webp', caption: 'Life Note — Production Logistics & Performance', type: 'image' },
+    { src: 'images/work1.webp',  caption: 'Kirdaar — Writer, Director & Lead Actor', type: 'image' },
+    { src: 'images/work2.webp',  caption: 'RED FM On-Ground Shoot — KFC, AirAsia & Haldiram\'s', type: 'image' },
+    { src: 'images/work3.webp',  caption: 'Kaksha — Lead Actor / Central Antagonist', type: 'image' },
+    { src: 'images/project1_img_1791400184057.webp', caption: 'Reflekta Media Fest — Live Anchoring & Emceeing', type: 'image' },
+    { src: 'images/project2_img_1791400195948.webp', caption: 'Bharat Samachar — Hindi Satellite News Curation', type: 'image' },
+    { src: 'images/project3_img_1791400206396.webp', caption: 'On-Air-Flair RJ Hunt — 2nd Runner-Up MAHE', type: 'image' },
+    { src: 'images/hero_portrait_1791400132911.webp', caption: 'Film-Review Video Podcast & Digital Production', type: 'image' },
+    { src: 'images/about_portrait_1791400145203.webp', caption: 'Bhavya Shukla — BJMC MAHE Bengaluru', type: 'image' }
   ];
 
   function init3DPhotoCarousel(cardsData) {
@@ -454,27 +454,40 @@ document.addEventListener('DOMContentLoaded', () => {
     let lastX = 0;
     let velocityX = 0;
     let hasDragged = false;
+    let isLooping = false;
 
     function updateTransform() {
       cylinder.style.transform = `rotate3d(0, 1, 0, ${currentRotation}deg)`;
     }
 
+    function requestCarouselAnimate() {
+      if (!isLooping) {
+        isLooping = true;
+        requestAnimationFrame(animate);
+      }
+    }
+
     function animate() {
       if (!isDragging) {
         const diff = targetRotation - currentRotation;
-        if (Math.abs(diff) > 0.01 || Math.abs(velocityX) > 0.01) {
+        if (Math.abs(diff) > 0.02 || Math.abs(velocityX) > 0.02) {
           velocityX *= 0.92;
           targetRotation += velocityX;
           currentRotation += (targetRotation - currentRotation) * 0.12;
           updateTransform();
+          requestAnimationFrame(animate);
+          return;
         } else {
           currentRotation = targetRotation;
+          velocityX = 0;
           updateTransform();
+          isLooping = false;
+          return;
         }
       }
       requestAnimationFrame(animate);
     }
-    animate();
+    requestCarouselAnimate();
 
     function onPointerDown(e) {
       isDragging = true;
@@ -484,6 +497,7 @@ document.addEventListener('DOMContentLoaded', () => {
       startRot = targetRotation;
       velocityX = 0;
       viewport.classList.add('is-dragging');
+      requestCarouselAnimate();
     }
 
     function onPointerMove(e) {
@@ -500,12 +514,14 @@ document.addEventListener('DOMContentLoaded', () => {
       targetRotation = startRot + delta * 0.07;
       currentRotation = targetRotation;
       updateTransform();
+      requestCarouselAnimate();
     }
 
     function onPointerUp() {
       if (!isDragging) return;
       isDragging = false;
       viewport.classList.remove('is-dragging');
+      requestCarouselAnimate();
     }
 
     viewport.addEventListener('mousedown', onPointerDown);
@@ -527,6 +543,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const delta = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
         targetRotation -= delta * 0.065;
         velocityX = -delta * 0.03;
+        requestCarouselAnimate();
       }, { passive: false });
     }
 
@@ -536,12 +553,14 @@ document.addEventListener('DOMContentLoaded', () => {
       prevBtn.addEventListener('click', () => {
         targetRotation += stepAngle;
         velocityX = 0.5;
+        requestCarouselAnimate();
       });
     }
     if (nextBtn) {
       nextBtn.addEventListener('click', () => {
         targetRotation -= stepAngle;
         velocityX = -0.5;
+        requestCarouselAnimate();
       });
     }
   }
@@ -574,7 +593,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // ── Source wave image ─────────────────────────────────────────────
     const sourceImg = new Image();
     sourceImg.crossOrigin = 'anonymous';
-    sourceImg.src = 'images/volna_wave.png';
+    sourceImg.src = 'images/volna_wave.webp';
 
     // Offscreen canvas for pixel sampling
     const smpCanvas = document.createElement('canvas');
@@ -625,15 +644,28 @@ document.addEventListener('DOMContentLoaded', () => {
       } catch { smpData = null; }
     }
 
-    // ── Animation ─────────────────────────────────────────────────────
+    // ── Animation & Optimization (IntersectionObserver + 18 FPS throttle) ──
     const ANIM_INT   = 0.18; // shimmer wave amplitude (subtle)
     const ANIM_SPEED = 0.018;
     let frameIdx = 0;
+    let isVisible = false;
+    let rafId = 0;
+    let lastRenderTime = 0;
+    const FRAME_INTERVAL = 1000 / 18; // 18 FPS - smooth cinematic retro cadence, 70% CPU reduction
 
     // ── Render ────────────────────────────────────────────────────────
-    function render() {
+    function render(now) {
+      if (!isVisible) {
+        rafId = 0;
+        return;
+      }
+
+      rafId = requestAnimationFrame(render);
+      if (now - lastRenderTime < FRAME_INTERVAL) return;
+      lastRenderTime = now;
+
       frameIdx++;
-      if (W < 1 || H < 1) { requestAnimationFrame(render); return; }
+      if (W < 1 || H < 1) return;
 
       buildSampleData();
 
@@ -695,11 +727,19 @@ document.addEventListener('DOMContentLoaded', () => {
       grd.addColorStop(1,   'rgba(0,0,0,0.65)');
       ctx.fillStyle = grd;
       ctx.fillRect(0, 0, W, H);
-
-      requestAnimationFrame(render);
     }
 
-    requestAnimationFrame(render);
+    const io = new IntersectionObserver(([entry]) => {
+      isVisible = entry.isIntersecting;
+      if (isVisible) {
+        lastRenderTime = performance.now();
+        if (!rafId) rafId = requestAnimationFrame(render);
+      } else if (rafId) {
+        cancelAnimationFrame(rafId);
+        rafId = 0;
+      }
+    }, { rootMargin: '100px' });
+    io.observe(canvas);
   }
   initVolnaCanvas();
 
@@ -1248,57 +1288,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
 
-  // 12. CINEMATIC SLOWED SMOOTH SCROLL RIG (GLOBAL FOR ALL PAGES)
-  (function initSlowScroll() {
-    let currentY = window.scrollY;
-    let targetY = window.scrollY;
-    let isTicking = false;
-    const SPEED_SCALE = 0.42;
-    const LERP_FACTOR = 0.075;
-
-    function step() {
-      const diff = targetY - currentY;
-      if (Math.abs(diff) > 0.3) {
-        currentY += diff * LERP_FACTOR;
-        window.scrollTo(0, currentY);
-        requestAnimationFrame(step);
-      } else {
-        currentY = targetY;
-        window.scrollTo(0, currentY);
-        isTicking = false;
-      }
-    }
-
-    window.addEventListener('wheel', (e) => {
-      const path = e.composedPath ? e.composedPath() : [];
-      const hasScrollableParent = path.some(el => {
-        if (!el || el === document.body || el === document.documentElement) return false;
-        if (!el.classList) return false;
-        if (el.id === 'nav-drawer' || el.closest && el.closest('.carousel-3d-wrapper')) return true;
-        const style = window.getComputedStyle(el);
-        return (style.overflowY === 'auto' || style.overflowY === 'scroll') && el.scrollHeight > el.clientHeight;
-      });
-      if (hasScrollableParent) return;
-
-      e.preventDefault();
-      const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-      if (!isTicking) {
-        currentY = window.scrollY;
-        targetY = window.scrollY;
-        isTicking = true;
-        requestAnimationFrame(step);
-      }
-      targetY += e.deltaY * SPEED_SCALE;
-      targetY = Math.max(0, Math.min(targetY, maxScroll));
-    }, { passive: false });
-
-    window.addEventListener('scroll', () => {
-      if (!isTicking) {
-        currentY = window.scrollY;
-        targetY = window.scrollY;
-      }
-    }, { passive: true });
-  })();
+  // Native hardware-accelerated smooth scrolling is preserved (no wheel-interception/scrolljacking)
 
   // 12. 3D SVG MASCOT CHARACTER INTERACTION (TRUE MULTI-LAYER ANATOMICAL PARALLAX)
   (function initComicMaximalistMascot() {

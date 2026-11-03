@@ -2,5 +2,8 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "buildCommand": "npm install && npm run build",
-  "outputDirectory": "."
+  "outputDirectory": ".",
+  "rewrites": [
+    { "source": "/", "destination": "/intro.html" }
+  ]
 }

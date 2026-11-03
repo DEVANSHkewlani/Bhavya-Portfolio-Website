@@ -5,14 +5,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>bhavya. &mdash; the journey</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="alternate icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-180.png" />
   <meta name="description"
     content="Bhavya Shukla — Media scholar, anchor, production manager, and creative director. The journey from Lucknow to Bengaluru." />
-  <meta property="og:title" content="The Journey — Bhavya" />
-  <meta property="og:description" content="Bhavya — Film Director, Screenwriter & Visual Storyteller. The journey." />
-  <meta property="og:image" content="https://films.work/images/hero.jpg" />
-  <meta property="og:url" content="https://films.work/intro" />
   <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bhavya Shukla — BJMC Student | Media, Film & Content" />
+  <meta property="og:description" content="Welcome to Bhavya Shukla's portfolio — filmmaker, host, journalist and digital content creator based in Bengaluru." />
+  <meta property="og:image" content="https://films.work/images/og-cover.jpg" />
+  <meta property="og:url" content="https://films.work/" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bhavya Shukla — BJMC Student | Media, Film & Content" />
+  <meta name="twitter:description" content="Welcome to Bhavya Shukla's portfolio — filmmaker, host, journalist and digital content creator based in Bengaluru." />
+  <meta name="twitter:image" content="https://films.work/images/og-cover.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -376,24 +382,59 @@
 
     @media (max-width: 768px) {
       .journey-hero {
-        min-height: 60vh;
+        min-height: 48vh;
+        padding: 3.5rem 1.25rem 2rem;
+      }
+
+      .timeline-container {
+        padding-bottom: 2rem;
+      }
+
+      .stage-section {
+        min-height: auto;
+        padding: 2.25rem 0;
       }
 
       .stage-card {
-        margin-left: 54px;
-        max-width: 82vw;
-        padding: 1.6rem;
+        margin-left: 52px;
+        max-width: calc(100vw - 72px);
+        padding: 1.35rem 1.15rem;
+      }
+
+      .stage-title {
+        font-size: clamp(1.4rem, 6vw, 1.85rem);
+        margin-bottom: 0.75rem;
+      }
+
+      .stage-desc {
+        font-size: 0.88rem;
+        line-height: 1.65;
+        margin-bottom: 1.25rem;
+      }
+
+      .stage-year {
+        font-size: clamp(3.2rem, 14vw, 5rem);
+        top: 0.5rem;
+        right: 0.8rem;
       }
 
       .journey-cta-section {
-        padding-left: 54px;
+        min-height: auto;
+        padding: 3rem 1rem 3rem 52px;
       }
 
       .journey-cta-card {
-        padding: 1.8rem;
+        padding: 1.75rem 1.25rem;
+      }
+
+      .cta-title {
+        font-size: clamp(2rem, 8vw, 2.8rem);
+        margin-bottom: 1.4rem;
       }
     }
   </style>
+  <!-- Vercel Web Analytics -->
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 
 <body>
@@ -477,33 +518,33 @@
     <div class="drawer-preview-stage">
       <div class="drawer-preview-backdrop"></div>
       <div class="drawer-preview-layer active" data-preview="home">
-        <img src="images/hero.jpg" alt="Home preview" class="drawer-preview-img" />
+        <img src="images/hero.webp" alt="Home preview" class="drawer-preview-img" />
         <div class="drawer-preview-tag"><span>01</span> / HOME // ENTERTAINMENT &amp; PRODUCTION</div>
       </div>
       <div class="drawer-preview-layer" data-preview="about">
-        <img src="images/about_portrait_1791400145203.jpg" alt="Bhavya Shukla portrait" class="drawer-preview-img" />
+        <img src="images/about_portrait_1791400145203.webp" alt="Bhavya Shukla portrait" class="drawer-preview-img" />
         <div class="drawer-preview-tag"><span>02</span> / ABOUT // THE CREATOR &amp; ANCHOR</div>
       </div>
       <div class="drawer-preview-layer" data-preview="works">
-        <img src="images/work1.jpg" alt="Selected Works still" class="drawer-preview-img" />
+        <img src="images/work1.webp" alt="Selected Works still" class="drawer-preview-img" />
         <div class="drawer-preview-tag"><span>03</span> / WORKS // PRODUCTIONS &amp; FILMS</div>
       </div>
       <div class="drawer-preview-layer" data-preview="experience">
-        <img src="images/project1_img_1791400184057.jpg" alt="Experience on set" class="drawer-preview-img" />
+        <img src="images/project1_img_1791400184057.webp" alt="Experience on set" class="drawer-preview-img" />
         <div class="drawer-preview-tag"><span>04</span> / EXPERIENCE // BROADCAST &amp; FESTIVALS</div>
       </div>
       <div class="drawer-preview-layer" data-preview="achievements">
         <div class="drawer-slideshow" id="drawer-achieve-slideshow">
-          <img src="images/still1.jpg" alt="Award Still 1" class="drawer-slide-img active" />
-          <img src="images/still2.jpg" alt="Award Still 2" class="drawer-slide-img" />
-          <img src="images/still3.jpg" alt="Award Still 3" class="drawer-slide-img" />
-          <img src="images/still4.jpg" alt="Award Still 4" class="drawer-slide-img" />
-          <img src="images/still5.jpg" alt="Award Still 5" class="drawer-slide-img" />
+          <img src="images/still1.webp" alt="Award Still 1" class="drawer-slide-img active" />
+          <img src="images/still2.webp" alt="Award Still 2" class="drawer-slide-img" />
+          <img src="images/still3.webp" alt="Award Still 3" class="drawer-slide-img" />
+          <img src="images/still4.webp" alt="Award Still 4" class="drawer-slide-img" />
+          <img src="images/still5.webp" alt="Award Still 5" class="drawer-slide-img" />
         </div>
         <div class="drawer-preview-tag"><span>05</span> / HONORS // AWARDS &amp; RECOGNITIONS</div>
       </div>
       <div class="drawer-preview-layer" data-preview="contact">
-        <img src="images/hero_portrait_1791400132911.jpg" alt="Contact Bhavya" class="drawer-preview-img" />
+        <img src="images/hero_portrait_1791400132911.webp" alt="Contact Bhavya" class="drawer-preview-img" />
         <div class="drawer-preview-tag"><span>06</span> / CONTACT // COLLABORATIONS &amp; INQUIRIES</div>
       </div>
     </div>
@@ -683,7 +724,7 @@
           <p class="cta-label">THE STORY CONTINUES</p>
           <h2 class="cta-title">see the work.</h2>
           <div class="cta-actions">
-            <a href="index.html" class="cta-primary-btn">Enter Portfolio &rarr;</a>
+            <a href="index.html" class="cta-primary-btn" onclick="sessionStorage.setItem('entered_portfolio', 'true')">Enter Portfolio &rarr;</a>
             <a href="about.html" class="cta-secondary-link">or read the full biography &nearr;</a>
           </div>
         </div>
@@ -744,7 +785,7 @@
         antialias: true,
         powerPreference: 'high-performance'
       });
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
       renderer.setSize(window.innerWidth, window.innerHeight);
       renderer.setClearColor(0x000000, 0);
 
@@ -835,9 +876,9 @@
       var curve = new CompleteHelixCurve(params.radius, params.height, params.turns, params.centerX);
 
       /* ── MAIN 3D VOLUMETRIC PATH (SMOOTH TUBE GEOMETRY) ── */
-      var TUBE_SEGS = 900;
+      var TUBE_SEGS = 320;
       var TUBE_RADIUS = 0.11; // Bold, distinct 3D cylindrical track
-      var tubeGeo = new THREE.TubeGeometry(curve, TUBE_SEGS, TUBE_RADIUS, 18, false);
+      var tubeGeo = new THREE.TubeGeometry(curve, TUBE_SEGS, TUBE_RADIUS, 12, false);
       /* ── MATTE MATERIALS (roughness ≥ 0.92, metalness = 0) ── */
       var tubeMat = new THREE.MeshStandardMaterial({
         color: getPathColor(),
@@ -852,7 +893,7 @@
       spiralGroup.add(tubeMesh);
 
       /* ── LUMINOUS INNER CORE CONTOUR FOR ARCHITECTURAL DEPTH ── */
-      var coreGeo = new THREE.TubeGeometry(curve, TUBE_SEGS, 0.034, 10, false);
+      var coreGeo = new THREE.TubeGeometry(curve, TUBE_SEGS, 0.034, 8, false);
       var coreMat = new THREE.MeshBasicMaterial({
         color: getCoreGlowColor(),
         transparent: true,
@@ -1100,10 +1141,10 @@
           curve.centerX = params.centerX;
 
           tubeMesh.geometry.dispose();
-          tubeMesh.geometry = new THREE.TubeGeometry(curve, TUBE_SEGS, TUBE_RADIUS, 18, false);
+          tubeMesh.geometry = new THREE.TubeGeometry(curve, TUBE_SEGS, TUBE_RADIUS, 12, false);
 
           coreMesh.geometry.dispose();
-          coreMesh.geometry = new THREE.TubeGeometry(curve, TUBE_SEGS, 0.034, 10, false);
+          coreMesh.geometry = new THREE.TubeGeometry(curve, TUBE_SEGS, 0.034, 8, false);
 
           milestones.forEach(function (m) {
             var pt = curve.getPoint(m.t);
@@ -1121,6 +1162,7 @@
 
       function renderLoop() {
         animId = requestAnimationFrame(renderLoop);
+        if (document.hidden) return;
 
         // Lerp scroll position for silky continuous motion
         currentT += (targetT - currentT) * DAMPING;

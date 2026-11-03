@@ -1,10 +1,10 @@
 ---
-title: "Kaksha"
+title: "KAKSHA"
 type: "Short Film"
-role: "Lead Actor / Antagonist"
-genre: "Narrative Drama"
-image: "images/work3.jpg"
+role: "Lead Actor"
+genre: "Student Film Production"
+image: "images/work3.webp"
 imageAlt: "Kaksha short film still"
 order: 4
 ---
-Played the central antagonist in a student short-film production, exploring psychological friction, peer competition, and intense dramatic performance.
+Played the central antagonist in a student film production.

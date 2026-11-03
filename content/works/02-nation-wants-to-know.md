@@ -1,11 +1,11 @@
 ---
-title: "The Nation Wants to Know"
+title: "THE NATION WANTS TO KNOW"
 type: "Talk-Show Parody"
 role: "Scriptwriter, Production Manager & Actor"
 genre: "Comedy / Satire"
-image: "images/still5.jpg"
+image: "images/still5.webp"
 imageAlt: "The Nation Wants to Know studio parody"
 scriptLink: "#scripts"
 order: 2
 ---
-Worked across scriptwriting, production management, and on-screen comic performance for a multi-camera parody talk-show satirizing sensationalist television debates.
+Worked as scriptwriter, production manager and actor, contributing to scripting, coordination and on-screen execution.
