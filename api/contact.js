@@ -26,7 +26,7 @@ module.exports = async function handler(req, res) {
     try {
         const client = new resend.Resend(process.env.RESEND_API_KEY);
         const { data, error } = await client.emails.send({
-            from: process.env.RESEND_FROM || 'Portfolio Contact <onboarding@resend.dev>',
+            from: process.env.RESEND_FROM || 'Bhavya Shukla <contact@bhavyashuklas.in>',
             to: [process.env.RECIPIENT_EMAIL || 'bhavya.tia@gmail.com'],
             replyTo: email,
             subject: `New inquiry from ${name}`,
