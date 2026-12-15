@@ -2,7 +2,7 @@
 title: "Academic Excellence Award — MAHE"
 year: "2024 — 2026"
 tag: "Academic Excellence"
-image: "images/still1.webp"
+image: "images/achieve-academic-excellence.webp"
 imageAlt: "Academic Excellence Award MAHE"
 description: "Highest CGPA (9.6) in the course over the preceding two years"
 order: 1

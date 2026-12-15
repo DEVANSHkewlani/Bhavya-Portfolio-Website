@@ -4,7 +4,7 @@ year: "JUNE 2026 — JULY 2026"
 tag: "Radio & Digital"
 organization: "RED FM INDIA"
 subtitle: "Lights Out & U-Turn"
-image: "images/still2.webp"
+image: "images/exp-redfm.webp"
 imageAlt: "RED FM India broadcast studio"
 order: 1
 ---

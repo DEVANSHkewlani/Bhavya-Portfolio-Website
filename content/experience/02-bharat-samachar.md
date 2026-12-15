@@ -4,7 +4,7 @@ year: "JULY 2025 — AUGUST 2025"
 tag: "Broadcast News"
 organization: "BHARAT SAMACHAR"
 subtitle: "Hindi Satellite News Channel"
-image: "images/project2_img_1791400195948.webp"
+image: "images/exp-bharat.webp"
 imageAlt: "Bharat Samachar news production"
 order: 2
 ---

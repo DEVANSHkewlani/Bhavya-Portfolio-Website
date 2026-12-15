@@ -107,6 +107,7 @@ function buildWorks() {
     image: item.image,
     imageAlt: item.imageAlt || item.title,
     scriptLink: item.scriptLink || null,
+    watchLink: item.watchLink || null,
     description: item.body
   }));
   fs.writeFileSync(path.join(DATA_DIR, 'works.json'), JSON.stringify(output, null, 2));
@@ -152,12 +153,12 @@ function parseScreenplayPage(pageText) {
   const elements = [];
   let inSpeech = false;
 
-  const isScene = line => /^(INT\.|EXT\.|INT\.\/EXT\.|EXT\.\/INT\.)/i.test(line);
-  const isTransition = line => /^(CUT TO:|FADE OUT\.|FADE TO BLACK\.|DISSOLVE TO BLACK\.|ZOOM IN HARD:|DISSOLVE TO:|[A-Z\s]{3,30}:)$/.test(line);
-  const isParen = line => /^\(.*\)$/.test(line);
+  const isScene = line => /^(INT\.|EXT\.|INT\.\/EXT\.|EXT\.\/INT\.|SCENE\s+\d+\s*:|CHARACTER NOTES$|\d+:\d+(?:[–-]\d+:\d+)?\s*—|THE CONTROVERSY SPECIAL$)/i.test(line);
+  const isTransition = line => /^(CUT TO:|CUT TO BLACK\.|FADE OUT\.|FADE TO BLACK\.|DISSOLVE TO BLACK\.|ZOOM IN HARD:|DISSOLVE TO:|THE END\.?)$/.test(line);
+  const isParen = line => /^\(.*\)$/.test(line) || /^\[(dramatic pause|leans forward|looks at camera)\]$/i.test(line);
   const isChar = line => {
     if (isScene(line) || isTransition(line) || isParen(line)) return false;
-    return /^[A-Z0-9\s\.\-']{2,35}$/.test(line) && /[A-Z]/.test(line);
+    return /^[A-Z0-9\s\.\-'\(\)]{2,40}$/.test(line) && /[A-Z]/.test(line);
   };
 
   let bufferAction = [];
@@ -172,7 +173,7 @@ function parseScreenplayPage(pageText) {
 
   function flushDialogue() {
     if (bufferDialogue.length > 0) {
-      elements.push(`<div class="sp-dialogue">${bufferDialogue.join(' ')}</div>`);
+      elements.push(`<div class="sp-dialogue">${bufferDialogue.join('<br>')}</div>`);
       bufferDialogue = [];
     }
   }
@@ -196,7 +197,7 @@ function parseScreenplayPage(pageText) {
       flushDialogue();
       inSpeech = false;
       elements.push(`<div class="sp-trans">${line}</div>`);
-    } else if (isChar(line)) {
+    } else if (!inSpeech && isChar(line)) {
       flushAction();
       flushDialogue();
       elements.push(`<div class="sp-char">${line}</div>`);

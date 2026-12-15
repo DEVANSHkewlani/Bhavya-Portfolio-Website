@@ -5,9 +5,10 @@
     "role": "Writer, Director & Actor",
     "genre": "Character Drama",
     "status": "Available on YouTube",
-    "image": "images/work1.webp",
+    "image": "images/work-kirdaar.webp",
     "imageAlt": "Kirdaar Short Film",
     "scriptLink": "#scripts",
+    "watchLink": "https://drive.google.com/drive/u/0/folders/1q1WgV7J6eFlilomjZUDx8-jfLa3rpTSO",
     "description": "Wrote and directed the short film and played the lead role. Managed the project from pre-production through post-production; film available on Youtube."
   },
   {
@@ -16,9 +17,10 @@
     "role": "Scriptwriter, Production Manager & Actor",
     "genre": "Comedy / Satire",
     "status": null,
-    "image": "images/still5.webp",
+    "image": "images/work-nation.webp",
     "imageAlt": "The Nation Wants to Know studio parody",
     "scriptLink": "#scripts",
+    "watchLink": "https://drive.google.com/drive/u/0/folders/1q1WgV7J6eFlilomjZUDx8-jfLa3rpTSO",
     "description": "Worked as scriptwriter, production manager and actor, contributing to scripting, coordination and on-screen execution."
   },
   {
@@ -27,21 +29,11 @@
     "role": "Actor & Producer",
     "genre": "Narrative Short",
     "status": null,
-    "image": "images/still6.webp",
+    "image": "images/work-lifenote.webp",
     "imageAlt": "Life Note short film",
-    "scriptLink": "#scripts",
-    "description": "Contributed to on-screen performance and production activities."
-  },
-  {
-    "title": "KAKSHA",
-    "type": "Short Film",
-    "role": "Lead Actor",
-    "genre": "Student Film Production",
-    "status": null,
-    "image": "images/work3.webp",
-    "imageAlt": "Kaksha short film still",
     "scriptLink": null,
-    "description": "Played the central antagonist in a student film production."
+    "watchLink": "https://drive.google.com/drive/u/0/folders/1q1WgV7J6eFlilomjZUDx8-jfLa3rpTSO",
+    "description": "Contributed to on-screen performance and production activities."
   },
   {
     "title": "Film-Review Video Podcast & Instagram Content",
@@ -49,9 +41,22 @@
     "role": "Producer & Host",
     "genre": "Pop Culture & Film Reviews",
     "status": null,
-    "image": "images/still4.webp",
+    "image": "images/work-podcast.webp",
     "imageAlt": "Film-Review Video Podcast and Instagram Content",
     "scriptLink": null,
+    "watchLink": "https://drive.google.com/drive/u/0/folders/1q1WgV7J6eFlilomjZUDx8-jfLa3rpTSO",
     "description": "Produced and hosted a film-review video podcast. Created film reviews and short-form content for Gen Z audiences."
+  },
+  {
+    "title": "KAKSHA",
+    "type": "Short Film",
+    "role": "Lead Actor",
+    "genre": "Student Film Production",
+    "status": null,
+    "image": "images/work-kaksha.webp",
+    "imageAlt": "Kaksha short film still",
+    "scriptLink": null,
+    "watchLink": null,
+    "description": "Played the central antagonist in a student film production."
   }
 ]

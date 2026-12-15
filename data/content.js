@@ -5,7 +5,7 @@ window.BHAVYA_CONTENT = {
       "title": "Academic Excellence Award — MAHE",
       "year": "2024 — 2026",
       "tag": "Academic Excellence",
-      "image": "images/still1.webp",
+      "image": "images/achieve-academic-excellence.webp",
       "imageAlt": "Academic Excellence Award MAHE",
       "description": "Highest CGPA (9.6) in the course over the preceding two years",
       "bio": "Academic Excellence Award — MAHE: highest CGPA (9.6) in the course over the preceding two years."
@@ -14,7 +14,7 @@ window.BHAVYA_CONTENT = {
       "title": "Felicitated by the Governor of Uttar Pradesh",
       "year": "2025",
       "tag": "State Felicitation",
-      "image": "images/still4.webp",
+      "image": "images/achieve-governor.webp",
       "imageAlt": "Governor of UP felicitation",
       "description": "Anchoring an event organised by the UP Government",
       "bio": "Felicitated by the Governor of Uttar Pradesh for anchoring an event organised by the UP Government."
@@ -23,7 +23,7 @@ window.BHAVYA_CONTENT = {
       "title": "Winner, Mad Ads — Rubaru 2026",
       "year": "2026",
       "tag": "Winner",
-      "image": "images/project1_img_1791400184057.webp",
+      "image": "images/achieve-mad-ads.webp",
       "imageAlt": "Mad Ads winner Rubaru",
       "description": "Rubaru 2026",
       "bio": "Winner, Mad Ads — Rubaru 2026: conceived and pitched a creative campaign under time pressure."
@@ -32,7 +32,7 @@ window.BHAVYA_CONTENT = {
       "title": "2nd Runner-Up, On-Air-Flair (RJ Hunt)",
       "year": "2025",
       "tag": "RJ Hunt Podium",
-      "image": "images/still2.webp",
+      "image": "images/achieve-on-air-flair.webp",
       "imageAlt": "On-Air-Flair RJ Hunt competition",
       "description": "MAHE Bengaluru RJ Hunt",
       "bio": "2nd Runner-Up, On-Air-Flair (RJ Hunt) — MAHE Bengaluru."
@@ -41,7 +41,7 @@ window.BHAVYA_CONTENT = {
       "title": "Scholastic Distinctions — Stella Maris Inter College, Lucknow",
       "year": "2022 & 2024",
       "tag": "Board Honors",
-      "image": "images/cinema_seats.webp",
+      "image": "images/achieve-school-rank.webp",
       "imageAlt": "Stella Maris Inter College Lucknow honors",
       "description": "ISC Class XII: 98.0% (School Rank: 2nd) · ICSE Class X: 97.2% (School Rank: 3rd)",
       "bio": "Stella Maris Inter College, Lucknow (2024): ISC Class XII | 98.0% | School Rank: 2nd.\nStella Maris Inter College, Lucknow (2022): ICSE Class X | 97.2% | School Rank: 3rd."
@@ -54,7 +54,7 @@ window.BHAVYA_CONTENT = {
       "tag": "Radio & Digital",
       "organization": "RED FM INDIA",
       "subtitle": "Lights Out & U-Turn",
-      "image": "images/still2.webp",
+      "image": "images/exp-redfm.webp",
       "imageAlt": "RED FM India broadcast studio",
       "bio": "Supported show production, research, content preparation and caller coordination for Lights Out and U-Turn. Edited interview and artist bytes, and cut long-form interviews into short digital segments. Worked on-ground promotions and shoots, including the Neeraj Shridhar concert and brand shoots for AirAsia, KFC and Haldiram's."
     },
@@ -64,7 +64,7 @@ window.BHAVYA_CONTENT = {
       "tag": "Broadcast News",
       "organization": "BHARAT SAMACHAR",
       "subtitle": "Hindi Satellite News Channel",
-      "image": "images/project2_img_1791400195948.webp",
+      "image": "images/exp-bharat.webp",
       "imageAlt": "Bharat Samachar news production",
       "bio": "Supported news research, script drafting and content curation for a Hindi satellite news channel. Assisted in preparing editorial content in line with newsroom requirements."
     },
@@ -74,7 +74,7 @@ window.BHAVYA_CONTENT = {
       "tag": "Club Leadership",
       "organization": "TAMASHA, MAHE Bengaluru",
       "subtitle": "Pop Culture & Entertainment Club",
-      "image": "images/still4.webp",
+      "image": "images/exp-tamasha.webp",
       "imageAlt": "Tamasha entertainment club stage",
       "bio": "Founded the institution’s pop culture and entertainment club. Contributed to club development, event planning, promotions and audience engagement."
     },
@@ -84,7 +84,7 @@ window.BHAVYA_CONTENT = {
       "tag": "Event Leadership",
       "organization": "BAND BAAJA BAARAAT",
       "subtitle": "1,800+ Attendees · Record Attendance",
-      "image": "images/still3.webp",
+      "image": "images/exp-bbb.webp",
       "imageAlt": "Band Baaja Baaraat 1800 attendees",
       "bio": "Led a self-funded student event that attracted 1,800 attendees, the highest attendance recorded for a previous club event at MAHE."
     },
@@ -94,7 +94,7 @@ window.BHAVYA_CONTENT = {
       "tag": "Fest Head & Council",
       "organization": "REFLEKTA, MAHE Annual Media Fest",
       "subtitle": "Fest-Head (2026), Emcee (2025); Social Media & Promotions Lead (2024) · Student Council Member",
-      "image": "images/project1_img_1791400184057.webp",
+      "image": "images/exp-reflekta.webp",
       "imageAlt": "Reflekta media fest emcee and student council",
       "bio": "Fest-Head (2026), Emcee (2025); Social Media & Promotions Lead (2024) for Reflekta, MAHE Annual Media Fest. Student Council Member for the Department of Liberal Arts, Humanities and Social Sciences, MAHE."
     }
@@ -106,9 +106,10 @@ window.BHAVYA_CONTENT = {
       "role": "Writer, Director & Actor",
       "genre": "Character Drama",
       "status": "Available on YouTube",
-      "image": "images/work1.webp",
+      "image": "images/work-kirdaar.webp",
       "imageAlt": "Kirdaar Short Film",
       "scriptLink": "#scripts",
+      "watchLink": "https://drive.google.com/drive/u/0/folders/1q1WgV7J6eFlilomjZUDx8-jfLa3rpTSO",
       "description": "Wrote and directed the short film and played the lead role. Managed the project from pre-production through post-production; film available on Youtube."
     },
     {
@@ -117,9 +118,10 @@ window.BHAVYA_CONTENT = {
       "role": "Scriptwriter, Production Manager & Actor",
       "genre": "Comedy / Satire",
       "status": null,
-      "image": "images/still5.webp",
+      "image": "images/work-nation.webp",
       "imageAlt": "The Nation Wants to Know studio parody",
       "scriptLink": "#scripts",
+      "watchLink": "https://drive.google.com/drive/u/0/folders/1q1WgV7J6eFlilomjZUDx8-jfLa3rpTSO",
       "description": "Worked as scriptwriter, production manager and actor, contributing to scripting, coordination and on-screen execution."
     },
     {
@@ -128,21 +130,11 @@ window.BHAVYA_CONTENT = {
       "role": "Actor & Producer",
       "genre": "Narrative Short",
       "status": null,
-      "image": "images/still6.webp",
+      "image": "images/work-lifenote.webp",
       "imageAlt": "Life Note short film",
-      "scriptLink": "#scripts",
-      "description": "Contributed to on-screen performance and production activities."
-    },
-    {
-      "title": "KAKSHA",
-      "type": "Short Film",
-      "role": "Lead Actor",
-      "genre": "Student Film Production",
-      "status": null,
-      "image": "images/work3.webp",
-      "imageAlt": "Kaksha short film still",
       "scriptLink": null,
-      "description": "Played the central antagonist in a student film production."
+      "watchLink": "https://drive.google.com/drive/u/0/folders/1q1WgV7J6eFlilomjZUDx8-jfLa3rpTSO",
+      "description": "Contributed to on-screen performance and production activities."
     },
     {
       "title": "Film-Review Video Podcast & Instagram Content",
@@ -150,144 +142,376 @@ window.BHAVYA_CONTENT = {
       "role": "Producer & Host",
       "genre": "Pop Culture & Film Reviews",
       "status": null,
-      "image": "images/still4.webp",
+      "image": "images/work-podcast.webp",
       "imageAlt": "Film-Review Video Podcast and Instagram Content",
       "scriptLink": null,
+      "watchLink": "https://drive.google.com/drive/u/0/folders/1q1WgV7J6eFlilomjZUDx8-jfLa3rpTSO",
       "description": "Produced and hosted a film-review video podcast. Created film reviews and short-form content for Gen Z audiences."
+    },
+    {
+      "title": "KAKSHA",
+      "type": "Short Film",
+      "role": "Lead Actor",
+      "genre": "Student Film Production",
+      "status": null,
+      "image": "images/work-kaksha.webp",
+      "imageAlt": "Kaksha short film still",
+      "scriptLink": null,
+      "watchLink": null,
+      "description": "Played the central antagonist in a student film production."
     }
   ],
   "reels": [
     {
-      "caption": "Kirdaar — Short Film Production Still",
-      "src": "images/still1.webp",
+      "caption": "Life Note — Short Film & Production",
+      "src": "images/work-lifenote.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/still1.webp"
+      "thumbnail": "images/work-lifenote.webp"
     },
     {
-      "caption": "RED FM India — Studio Broadcast & Editing Suite",
-      "src": "images/still2.webp",
+      "caption": "Film-Review Video Podcast & Digital Content",
+      "src": "images/work-podcast.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/still2.webp"
-    },
-    {
-      "caption": "Band Baaja Baaraat — 1,800+ Attendee Mega Event",
-      "src": "images/still3.webp",
-      "type": "image",
-      "videoUrl": null,
-      "thumbnail": "images/still3.webp"
-    },
-    {
-      "caption": "Tamasha — First Pop Culture & Entertainment Club MAHE",
-      "src": "images/still4.webp",
-      "type": "image",
-      "videoUrl": null,
-      "thumbnail": "images/still4.webp"
-    },
-    {
-      "caption": "The Nation Wants to Know — Studio Parody Shoot",
-      "src": "images/still5.webp",
-      "type": "image",
-      "videoUrl": null,
-      "thumbnail": "images/still5.webp"
-    },
-    {
-      "caption": "Life Note — Production Logistics & Performance",
-      "src": "images/still6.webp",
-      "type": "image",
-      "videoUrl": null,
-      "thumbnail": "images/still6.webp"
-    },
-    {
-      "caption": "Kirdaar — Writer, Director & Lead Actor",
-      "src": "images/work1.webp",
-      "type": "image",
-      "videoUrl": null,
-      "thumbnail": "images/work1.webp"
-    },
-    {
-      "caption": "RED FM On-Ground Shoot — KFC, AirAsia & Haldiram's",
-      "src": "images/work2.webp",
-      "type": "image",
-      "videoUrl": null,
-      "thumbnail": "images/work2.webp"
+      "thumbnail": "images/work-podcast.webp"
     },
     {
       "caption": "Kaksha — Lead Actor / Central Antagonist",
-      "src": "images/work3.webp",
+      "src": "images/work-kaksha.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/work3.webp"
+      "thumbnail": "images/work-kaksha.webp"
+    },
+    {
+      "caption": "RED FM India — Production & Content Intern",
+      "src": "images/exp-redfm.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/exp-redfm.webp"
+    },
+    {
+      "caption": "Bharat Samachar — Editorial & News Research",
+      "src": "images/exp-bharat.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/exp-bharat.webp"
+    },
+    {
+      "caption": "TAMASHA — Founder & Vice President, MAHE",
+      "src": "images/exp-tamasha.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/exp-tamasha.webp"
+    },
+    {
+      "caption": "Band Baaja Baaraat — 1,800+ Attendee Mega Event",
+      "src": "images/exp-bbb.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/exp-bbb.webp"
     },
     {
       "caption": "Reflekta Media Fest — Live Anchoring & Emceeing",
-      "src": "images/project1_img_1791400184057.webp",
+      "src": "images/exp-reflekta.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/project1_img_1791400184057.webp"
+      "thumbnail": "images/exp-reflekta.webp"
     },
     {
-      "caption": "Bharat Samachar — Hindi Satellite News Curation",
-      "src": "images/project2_img_1791400195948.webp",
+      "caption": "Academic Excellence Award — MAHE (CGPA 9.6)",
+      "src": "images/achieve-academic-excellence.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/project2_img_1791400195948.webp"
+      "thumbnail": "images/achieve-academic-excellence.webp"
     },
     {
-      "caption": "On-Air-Flair RJ Hunt — 2nd Runner-Up MAHE",
-      "src": "images/project3_img_1791400206396.webp",
+      "caption": "Felicitated by the Governor of Uttar Pradesh",
+      "src": "images/achieve-governor.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/project3_img_1791400206396.webp"
+      "thumbnail": "images/achieve-governor.webp"
     },
     {
-      "caption": "Film-Review Video Podcast & Digital Production",
-      "src": "images/hero_portrait_1791400132911.webp",
+      "caption": "Winner, Mad Ads — Rubaru 2026",
+      "src": "images/achieve-mad-ads.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/hero_portrait_1791400132911.webp"
+      "thumbnail": "images/achieve-mad-ads.webp"
     },
     {
-      "caption": "Bhavya Shukla — BJMC MAHE Bengaluru",
-      "src": "images/about_portrait_1791400145203.webp",
+      "caption": "2nd Runner-Up, On-Air-Flair (RJ Hunt) — MAHE",
+      "src": "images/achieve-on-air-flair.webp",
       "type": "image",
       "videoUrl": null,
-      "thumbnail": "images/about_portrait_1791400145203.webp"
+      "thumbnail": "images/achieve-on-air-flair.webp"
+    },
+    {
+      "caption": "Scholastic Distinctions — Stella Maris Inter College",
+      "src": "images/achieve-school-rank.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/achieve-school-rank.webp"
+    },
+    {
+      "caption": "Bhavya Shukla — On Set & Media Production",
+      "src": "images/about.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/about.webp"
+    },
+    {
+      "caption": "MAHE Bengaluru — Live Stage Anchoring",
+      "src": "images/still-extra-01.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/still-extra-01.webp"
+    },
+    {
+      "caption": "MAHE Stage Competition — Team Round",
+      "src": "images/still-extra-02.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/still-extra-02.webp"
+    },
+    {
+      "caption": "Rubaru — 1st Runner-Up Trophy",
+      "src": "images/still-extra-03.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/still-extra-03.webp"
+    },
+    {
+      "caption": "TAMASHA — Club Launch & Hosting",
+      "src": "images/still-extra-04.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/still-extra-04.webp"
+    },
+    {
+      "caption": "Editorial Portrait — Bengaluru",
+      "src": "images/still-extra-05.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/still-extra-05.webp"
+    },
+    {
+      "caption": "Outdoor Portrait — Bengaluru",
+      "src": "images/still-extra-06.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/still-extra-06.webp"
+    },
+    {
+      "caption": "Production & Event Crew — MAHE",
+      "src": "images/still-extra-07.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/still-extra-07.webp"
+    },
+    {
+      "caption": "Commercial & Brand Shoot — Behind the Scenes",
+      "src": "images/still-extra-08.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/still-extra-08.webp"
+    },
+    {
+      "caption": "Radio Studio — Broadcast Microphone",
+      "src": "images/still-extra-09.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/still-extra-09.webp"
+    },
+    {
+      "caption": "Film Set — Lighting & Scene Setup",
+      "src": "images/still-extra-10.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/still-extra-10.webp"
+    },
+    {
+      "caption": "On Set — Crew & Lighting Prep",
+      "src": "images/still-extra-11.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/still-extra-11.webp"
+    },
+    {
+      "caption": "Script Read-Through — Set Still",
+      "src": "images/still-extra-12.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/still-extra-12.webp"
+    },
+    {
+      "caption": "Camera Monitor — Production Frame",
+      "src": "images/still-extra-13.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/still-extra-13.webp"
+    },
+    {
+      "caption": "Academic Excellence Trophy & Certificates — MAHE",
+      "src": "images/still-extra-14.webp",
+      "type": "image",
+      "videoUrl": null,
+      "thumbnail": "images/still-extra-14.webp"
     }
   ],
   "scripts": [
     {
       "title": "KIRDAAR",
-      "draft": "PRODUCTION DRAFT — 2026",
+      "draft": "DRAFT 2 — SD SHUKLA & BHAVYA SHUKLA",
       "tabLabel": "Kirdaar",
       "pages": [
-        "<div class=\"sp-scene\">INT. REHEARSAL STUDIO — 11:30 PM</div>\n<div class=\"sp-action\">Single overhead tungsten spotlight. Sound of rain drumming against the tin shed.</div>\n<div class=\"sp-action\">KABIR (played by Bhavya, 21) stands facing the mirror. His script pages are crumpled in his fist. He doesn't look at his reflection; he stares through it.</div>\n<div class=\"sp-char\">KABIR</div>\n<div class=\"sp-paren\">(to himself, adjusting his collar)</div>\n<div class=\"sp-dialogue\">Every actor thinks they choose the role. Until the character starts making your choices for you.</div>\n<div class=\"sp-action\">He steps closer to the glass. Breath fogs the surface. With two fingers, he wipes it clear.</div>",
-        "<div class=\"sp-action\">ANANYA (20) steps into the studio doorway with two cutting chais in a wire rack. She watches him from the shadow.</div>\n<div class=\"sp-char\">ANANYA</div>\n<div class=\"sp-dialogue\">We've been rolling since 6 AM, Kabir. You need to drop the accent before you go home.</div>\n<div class=\"sp-char\">KABIR</div>\n<div class=\"sp-dialogue\">Which home? The one in the script, or the one with pending rent?</div>\n<div class=\"sp-action\">She smiles, shaking her head. Hands him the glass.</div>\n<div class=\"sp-char\">ANANYA</div>\n<div class=\"sp-dialogue\">Take 14 tomorrow morning. Make sure the director is satisfied with the actor.</div>\n<div class=\"sp-trans\">CUT TO:</div>",
-        "<div class=\"sp-scene\">EXT. AUDITORIUM ROOFTOP — CONTINUOUS</div>\n<div class=\"sp-action\">City lights spread out below in an endless amber haze. Wind catches the corner of the clapperboard lying on a plastic stool.</div>\n<div class=\"sp-action\">KABIR looks out over the Bengaluru skyline. The silence between takes is where the story actually lives.</div>\n<div class=\"sp-char\">KABIR</div>\n<div class=\"sp-dialogue\">When the red recording light turns on, everyone watches your face. Nobody looks at what your hands are hiding.</div>\n<div class=\"sp-action\">He opens his palm. The faded rehearsal token sits there.</div>",
-        "<div class=\"sp-action\">The assistant director's voice echoes from down the stairwell: \"Director Bhavya on floor in two minutes!\"</div>\n<div class=\"sp-action\">Kabir takes one slow, deliberate breath. The exhaustion falls away like shedding a jacket.</div>\n<div class=\"sp-char\">KABIR</div>\n<div class=\"sp-paren\">(smiling faintly)</div>\n<div class=\"sp-dialogue\">Camera rolling. Sound speed. Action.</div>\n<div class=\"sp-trans\">FADE TO BLACK.</div>"
+        "<div class=\"sp-action\">KIRDAAR (DRAFT 2) — Written by SD Shukla and Bhavya Shukla</div>\n<div class=\"sp-scene\">SCENE 1: EXT. COLLEGE CAMPUS</div>\n<div class=\"sp-action\">Rhea (19) and Tara (19) are walking together. Both seem to be happy.</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-dialogue\">..and then he asked me if i wish to go out with tomorrow.</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">So...? do you want to?</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-dialogue\">I mean time pass ho jayega.</div>",
+        "<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-paren\">(teases)</div>\n<div class=\"sp-dialogue\">time pass huh? Anyway abhi jaldi chalte hain warna shekhar sir attendance nahi denge. Tu anyway borderline pe hai</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-dialogue\">Abe haan you're right. Torture hai alag hi.</div>\n<div class=\"sp-action\">Both of them walk away.</div>",
+        "<div class=\"sp-scene\">SCENE 2: INT. CLASSROOM</div>\n<div class=\"sp-action\">Rhea and tara enter class and take their seats.</div>\n<div class=\"sp-char\">PROF. SHEKHAR</div>\n<div class=\"sp-dialogue\">Rhea meet me after class. Need to talk to you.</div>\n<div class=\"sp-char\">PROF. SHEKHAR (CONT'D)</div>\n<div class=\"sp-dialogue\">Rhea your grades have improved but you still need a better score to not lose your scholarship.</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">I understand sir! How do you suggest i do that?</div>",
+        "<div class=\"sp-char\">PROF. SHEKHAR</div>\n<div class=\"sp-dialogue\">Do this. Join the finance committee of the upcoming college fest. It will fetch you some extra credit.</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Is finance the only available option?</div>\n<div class=\"sp-char\">PROF. SHEKHAR</div>\n<div class=\"sp-dialogue\">Yes. The others are filled. Is there a problem?</div>\n<div class=\"sp-action\">Rhea stands still</div>\n<div class=\"sp-char\">RHEA'S DAD (V.O.)</div>\n<div class=\"sp-dialogue\">Sir maine koi fraud nahi kiya hai. Suniye meri baat! ye kisi aur ne kara hai sir. Please</div>",
+        "<div class=\"sp-char\">PROF. SHEKHAR (CONT'D)</div>\n<div class=\"sp-dialogue\">Rhea? Are you okay?</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Yes sir. Sorry. I'll join it sir.</div>\n<div class=\"sp-char\">PROF. SHEKHAR</div>\n<div class=\"sp-dialogue\">Also, agar ghar pe financial crisis zyada hai...toh i think i can help you with that?</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">That will be great sir.</div>\n<div class=\"sp-char\">PROF. SHEKHAR</div>\n<div class=\"sp-dialogue\">I know this author- sujoy panigrahi, you can work under him. He's in need of a typist. it will be paid and I think kaafi help ho jayegi usse.</div>",
+        "<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Thankyou so much sir.</div>\n<div class=\"sp-char\">PROF. SHEKHAR</div>\n<div class=\"sp-dialogue\">That's okay. I'll send you his address. If possible, meet him today itself.</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Sure sir! I'll do that. Thankyou</div>\n<div class=\"sp-action\">Shekhar nods. Rhea exits.</div>\n<div class=\"sp-scene\">SCENE 3: SECLUDED ROAD</div>\n<div class=\"sp-action\">Rhea calls tara</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Tara i'm going out i have some work. I might get a little late.</div>",
+        "<div class=\"sp-char\">TARA</div>\n<div class=\"sp-paren\">(over phone)</div>\n<div class=\"sp-dialogue\">Be safe. Wapas aake batana. Auto se ja rahi?</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Nahi nahi the place is close by. I'll walk. Chal i'll see you bye</div>\n<div class=\"sp-scene\">SCENE 4: EVENING- ENTRANCE OF SUJOY'S BUILDING</div>\n<div class=\"sp-action\">Sujoy(a middle aged man- Face hidden) is standing in the balcony with a cup in his hand. He looks down at Rhea and calls.</div>\n<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-dialogue\">Miss rhea.</div>\n<div class=\"sp-action\">Rhea tries to find where the voice came from.</div>",
+        "<div class=\"sp-char\">SUJOY (CONT'D)</div>\n<div class=\"sp-dialogue\">Here! Upar aa jao. I've been waiting for you.</div>\n<div class=\"sp-action\">Rhea looks back down and starts walking.</div>\n<div class=\"sp-scene\">SCENE 5: SUJOY'S ROOM- DIMLY LIT</div>\n<div class=\"sp-action\">Rhea sits down in the room. Sujoy enters.</div>\n<div class=\"sp-action\">She notices little details about the room- the wall clock ticking (ticking sound), the cup in sujoy's hand, the books and a diary.</div>\n<div class=\"sp-action\">(MONTAGE OF HER EYES AND THE OBJECTS-5 SECS)</div>",
+        "<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-dialogue\">Toh Rhea...Ghar mil gaya tha aaraam se?</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Haan raasta thoda ajeeb tha but dhoond liya sir.</div>\n<div class=\"sp-action\">She takes a little pause</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Also sir i'm sorry but how did you know i am Rhea?</div>\n<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-dialogue\">Shekhar ne bataya tha that you;ll be coming. (MORE)</div>\n<div class=\"sp-char\">SUJOY (CONT'D)</div>\n<div class=\"sp-paren\">(he looks annoyed)</div>\n<div class=\"sp-dialogue\">Kaam ki baat karlein ab?</div>",
+        "<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Sure sir</div>\n<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-dialogue\">Sabse zaruri baat...ye meri kahaani hai. Ise apni samajhne ki galti mat karna. Your job is to type...that's it.</div>\n<div class=\"sp-action\">Rhea nods</div>\n<div class=\"sp-char\">SUJOY (CONT'D)</div>\n<div class=\"sp-dialogue\">Jo main bolu use ekdum waise hi type karna hoga. Koi chhed-chhaad nahi. Understood?</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Yes sir. Noted</div>\n<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-dialogue\">Good. Toh kalse 5.30 baje milte hain</div>",
+        "<div class=\"sp-action\">Rhea nods and starts walking out.</div>\n<div class=\"sp-char\">SUJOY (CONT'D)</div>\n<div class=\"sp-dialogue\">Rhea...agli baar se joote bahar utaarna.</div>\n<div class=\"sp-action\">Rhea looks disturbed.</div>\n<div class=\"sp-scene\">SCENE 6: TARA AND RHEA'S ROOM</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-dialogue\">Are tu chodh uss shonoy ko. Hum fest OC mein saath mein hain yaar !</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Sujoy. Bro he's weird idk. But yes im also very excited to work together.</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-dialogue\">I know!</div>",
+        "<div class=\"sp-action\">They both chuckle and tara starts showing something to rhea on the phone</div>\n<div class=\"sp-scene\">SCENE 7: SUJOY'S ROOM</div>\n<div class=\"sp-action\">MONTAGE TO SHOW PASSAGE OF TIME WHILE SUJOY NARRATES. MUSIC IN BG</div>\n<div class=\"sp-action\">Music fades and sujoy's voice is heard</div>\n<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-dialogue\">She had just come back from her first day of 6th grade. woh bus se utari and she saw a swarm of people standing outside her house. Par wahan koi aur bhi tha...police</div>\n<div class=\"sp-action\">Rhea slows her typing. She is starting to relate.</div>",
+        "<div class=\"sp-char\">SUJOY (CONT'D)</div>\n<div class=\"sp-dialogue\">The moment she entered her house, there he was, uske papa, in handcuffs.</div>\n<div class=\"sp-action\">Rhea looks up at sujoy</div>\n<div class=\"sp-char\">SUJOY (CONT'D)</div>\n<div class=\"sp-dialogue\">Kya hua rhea?</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">No-nothing</div>\n<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-dialogue\">Alright. Let's move on</div>\n<div class=\"sp-char\">SUJOY (CONT'D)</div>\n<div class=\"sp-dialogue\">Forgery. Bank forgery was what they said it was.</div>",
+        "<div class=\"sp-scene\">SCENE 8: SECLUDED ROAD- EVENING</div>\n<div class=\"sp-action\">Rhea walks with tears in her eyes.</div>\n<div class=\"sp-char\">RHEA'S MOTHER (V.O.)</div>\n<div class=\"sp-paren\">(panicking)</div>\n<div class=\"sp-dialogue\">beta it isn't true. Papa will be back in no time. You don't worry at all.</div>\n<div class=\"sp-action\">Vo of people</div>\n<div class=\"sp-action\">1- did you hear? Her father is a forgerer.</div>\n<div class=\"sp-action\">2- i've always found her fishy bro. Fraud karna runs in the family ig.</div>\n<div class=\"sp-action\">1- obviously. The apple doesnt fall far from the tree.</div>",
+        "<div class=\"sp-action\">She puts her earphones on and starts walking faster.</div>\n<div class=\"sp-scene\">SCENE 9: CLASSROOM</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-dialogue\">Rhea tu theek hai? You looks tensed.</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-paren\">(on her laptop)</div>\n<div class=\"sp-dialogue\">haan i'm fine</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-dialogue\">Really? kya sujoy ne zyada kaam karwaya kya?</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Haan...wahi...kaam</div>\n<div class=\"sp-action\">Tara looks unconvinced but says nothing further</div>",
+        "<div class=\"sp-scene\">SCENE 10: SUJOY'S ROOM</div>\n<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-dialogue\">For her remaining school life she had been bullied and accused of being like her father, a fraud, a thief.</div>\n<div class=\"sp-action\">Rhea looks focused. She has no expression.</div>\n<div class=\"sp-char\">SUJOY (CONT'D)</div>\n<div class=\"sp-dialogue\">So now she decides to act exactly how everyone thinks she is. Recently only she took a pair of new airpods that belonged to her classmate.</div>\n<div class=\"sp-action\">Rhea stops typing.</div>",
+        "<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-paren\">(Agitated)</div>\n<div class=\"sp-dialogue\">Woh aisa nahi karegi sir. why would she? She is not like her father. She fears being like him. She can never be like him-</div>\n<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-dialogue\">-maine pucha tumse? Ye mere kirdaar ki kahaani hai. Main likhunga. Pehle he bola tha tumse that YOU JUST HAVE TO TYPE!</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">sorry sir</div>\n<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-dialogue\">Aage likho</div>",
+        "<div class=\"sp-scene\">SCENE 11: CAFETERIA</div>\n<div class=\"sp-action\">Tara rhea and a random guy are sitting. Tara is doing some fest related work on her laptop. Rhea is uninterested. She has her headphones on</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-paren\">(irritated)</div>\n<div class=\"sp-dialogue\">Are yaar... rhea my laptop's dead. Can i use yours please. Ye vendors details finalise karni aaj warna these people will kill me.</div>\n<div class=\"sp-action\">Rhea hands tara her laptop and puts her earphones back on</div>\n<div class=\"sp-char\">TARA (CONT'D)</div>\n<div class=\"sp-dialogue\">Im using your id itself. Meri login karne mein it'll take time</div>",
+        "<div class=\"sp-action\">Rhea doesnt pay attention</div>\n<div class=\"sp-action\">Tara is noting something down from her phone.</div>\n<div class=\"sp-char\">RANDOM GUY</div>\n<div class=\"sp-dialogue\">Let me help you tara. Jaldi ho jayega kaam. Give me the latop.</div>\n<div class=\"sp-action\">The guy starts using rhea's laptop</div>\n<div class=\"sp-scene\">SCENE 12: SUJOY'S ROOM</div>\n<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-dialogue\">Ab woh uss tarah hasa nahi karti thi. Her past had followed her to college. She had been accused of She was accused of financial misconduct in college. ab yahan bhi logon ko uske papa ke baare mein pata chal gaya tha.</div>",
+        "<div class=\"sp-action\">Rhea is unaffected as she does not relate with this.</div>\n<div class=\"sp-scene\">SCENE 13: OUTDOORS COLLEGE CAMPUS</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-dialogue\">Kya thaki thaki rehti hai yaar. Itna tension does not suit you.</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">It's not-</div>\n<div class=\"sp-action\">She's interrupted by a phone call from the fest head.</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Why is he calling me this late?</div>\n<div class=\"sp-action\">She picks up the call</div>",
+        "<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Hey! All good</div>\n<div class=\"sp-char\">FEST HEAD</div>\n<div class=\"sp-dialogue\">No rhea! 30,000rs are missing from the funds and we've found out that you had logged in last.</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">What're you trying to imply</div>\n<div class=\"sp-char\">FEST HEAD</div>\n<div class=\"sp-dialogue\">Im not trying to imply anything. this is something serious. I'm suspending your access right now. We'll see what else is to be done.</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">But-</div>\n<div class=\"sp-action\">Phone cuts</div>",
+        "<div class=\"sp-action\">Tara shows her recent stories of a confession page.</div>\n<div class=\"sp-action\">1-Rhea stealing 30k was not on my bingo card</div>\n<div class=\"sp-action\">2-faces can be deceiving bro</div>\n<div class=\"sp-action\">3-history repeats!!yk her father was charged for bank forgery lol</div>\n<div class=\"sp-action\">Rhea switches of the phone and sits down. Tara hold her</div>",
+        "<div class=\"sp-scene\">SCENE 14: CLASSROOM</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-dialogue\">You dont have to go to work today rhea. You anyway have a lot to figure out</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">I know tara but i need the money. I dont want too mess this one up too. I'll see you shaam ko</div>",
+        "<div class=\"sp-scene\">SCENE 15: SUJOY'S ROOM</div>\n<div class=\"sp-action\">Rhea is looking at sujoy while she types. She is suspicious.</div>\n<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-paren\">(music in the bg for a few seconds- fade into his voice)</div>\n<div class=\"sp-dialogue\">All evidences were against her. A faculty inquiry bench had been set up to deal with the case. usko saare paise apni jeb se bharne honge.</div>\n<div class=\"sp-action\">Rhea looks at sujoy with a worried expression.</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">But sir usne kuch kiya nahi hai sir.</div>\n<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-dialogue\">Rhea, let me complete.</div>",
+        "<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Just a second sir. I relate with chhaaya. And she needs help, to get out of this situation</div>\n<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-dialogue\">Never interrupt me again. Aage likho</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Sir-</div>\n<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-dialogue\">Likho. Chhaaya was not at fault. She was now in the same situation as her father</div>\n<div class=\"sp-action\">Rhea types without looking up.</div>",
+        "<div class=\"sp-char\">SUJOY (CONT'D)</div>\n<div class=\"sp-dialogue\">He was innocent. But nobody believed him. Chhaaya ko apne papa ki kahaani se hi apni kahaani ka hal milta hai</div>\n<div class=\"sp-char\">RHEA'S FATHER (V.O.)</div>\n<div class=\"sp-dialogue\">Sir aap samjhiye maine kuch nahi kara hai. Ye Duggal ka kaam hai sir. Usse koi sawaal kyu nahi puch raha hai? Sir please sir! Maine koi fraud nahi kiya sir. Ye uss teesre aadmi duggal ka hai</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-paren\">(thinks to herself)</div>\n<div class=\"sp-dialogue\">teesra aadmi...teesra aadmi??</div>\n<div class=\"sp-action\">We see a slight flashback of that random guy using rhea's laptop.</div>",
+        "<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-dialogue\">Ye chhaaya ka last chance tha...to prove her innocence.</div>\n<div class=\"sp-action\">Rhea gets up suddenly from her chair.</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Sir can i leave early today. I've got some really urgent work.</div>\n<div class=\"sp-char\">SUJOY</div>\n<div class=\"sp-paren\">(Pause)</div>\n<div class=\"sp-dialogue\">sure</div>",
+        "<div class=\"sp-scene\">SCENE 16: TARA AND RHEA'S ROOM</div>\n<div class=\"sp-action\">Tara is on the phone pacing. She looks worried</div>\n<div class=\"sp-action\">Rhea enters the room.</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-dialogue\">Oh thank god! Phone kahan hai tera rhea. Why haven't you been picking up anyone's calls?</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">-phone mera (she starts looking for it her bag)</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-dialogue\">-chodh woh. Fest head ka call aaya tha. Rhea they are setting up a committee to investigate everything. There are also rumors about your father.</div>",
+        "<div class=\"sp-action\">Tears start developing in her eyes.</div>\n<div class=\"sp-char\">TARA (CONT'D)</div>\n<div class=\"sp-dialogue\">It isn't looking good. They might suspend you if you don't return the money. Everyone thinks you're guilty...just like your-</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">-just like my father</div>\n<div class=\"sp-char\">RHEA (CONT'D)</div>\n<div class=\"sp-paren\">(confidently)</div>\n<div class=\"sp-dialogue\">Maine kuch galat nahi kiya hai tara.</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-dialogue\">I know sweety i know. We need to find a way out of this mess. Think rhea...kuch toh hoga</div>",
+        "<div class=\"sp-action\">It strikes rhea</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">There is. I need you tell me something. What was the name of the guy from your team? Jo humare saath cafeteria mein tha.</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-dialogue\">Huh?</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">the one who was with us when you asked for my laptop.</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-dialogue\">aditya?</div>",
+        "<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">He had used my laptop as well.if i remember. He ha dplugged in something as well. I was on my phone remember seeing it from the corner of my eye</div>\n<div class=\"sp-char\">TARA</div>\n<div class=\"sp-paren\">(shocked and angry)</div>\n<div class=\"sp-dialogue\">Aditya?? He did this? That bitch-</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-paren\">(she looks as if she has cracked the code)</div>\n<div class=\"sp-dialogue\">I need to tell the fest head about this. i wasn't wrong afterall.</div>",
+        "<div class=\"sp-scene\">SCENE 17: OUTSIDE COLLEGE CAMPUS. EVENING</div>\n<div class=\"sp-action\">Rhea calls shekhar</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">Shekhar sir. I need to thank sujoy sir for something. Do you have his number?</div>\n<div class=\"sp-char\">PROF. SHEKHAR</div>\n<div class=\"sp-dialogue\">Rhea he does not keep a phone. I got to know about him via a reference. If it's urgent go to his house.</div>\n<div class=\"sp-char\">RHEA</div>\n<div class=\"sp-dialogue\">It isnt my work timing so i thought of making a call instead. Anyway it's ok. I'll go. Thankyou.</div>\n<div class=\"sp-action\">Rhea cuts the call</div>",
+        "<div class=\"sp-scene\">SCENE 18: SUJOY'S FLAT</div>\n<div class=\"sp-action\">She tries ringing the bell. Nobody answers. She knocks. The door opens. She calls out sujoy. He's nowhere in the house.</div>\n<div class=\"sp-action\">The room rhea worked in is also empty. The cup is where it is always kept...everything is at it's usual position. She sits where she always sits.</div>\n<div class=\"sp-action\">The laptop she works on is kept on the table. She opens it since she is bored. The manuscript is open. She starts reading it. There is no mention of Chhaaya. It has Rhea's name everywhere.</div>\n<div class=\"sp-action\">She looks very confused. While scrolling the diary falls down by mistake.</div>",
+        "<div class=\"sp-action\">A photo is half visible kept in the diary. It's a lady</div>\n<div class=\"sp-action\">It is rhea's mother. She picks up the photo to see who the other person in the photo is.</div>\n<div class=\"sp-action\">When she sees it, she looks shocked.</div>\n<div class=\"sp-trans\">CUT TO BLACK.</div>\n<div class=\"sp-trans\">THE END.</div>"
       ]
     },
     {
       "title": "THE NATION WANTS TO KNOW",
-      "draft": "STUDIO PARODY DRAFT — 2025",
+      "draft": "KANGANA × HRITHIK — THE CONTROVERSY SPECIAL",
       "tabLabel": "The Nation Wants to Know",
       "pages": [
-        "<div class=\"sp-scene\">INT. TV NEWS STUDIO — PRIME TIME</div>\n<div class=\"sp-action\">Six neon screens flashing breaking red graphics. Decibel meters vibrating in the red zone. Three panellists speaking simultaneously over each other.</div>\n<div class=\"sp-action\">ANCHOR (played with hyper-intensity by Bhavya) slams both palms onto the glass desk, knocking over a ceramic coffee mug that has no coffee.</div>\n<div class=\"sp-char\">ANCHOR</div>\n<div class=\"sp-paren\">(bellowing into lapel mic)</div>\n<div class=\"sp-dialogue\">Hold on! Do not speak! When I am speaking, you will not speak! The nation demands to know why this panel is not outraged enough!</div>",
-        "<div class=\"sp-action\">PANELLIST 1 gestures wildly with a rolled-up magazine. PANELLIST 2 is muted but screaming silently in a mini picture-in-picture box.</div>\n<div class=\"sp-char\">PANELLIST 1</div>\n<div class=\"sp-dialogue\">If you would allow me thirty seconds without thirty sound effects—!</div>\n<div class=\"sp-char\">ANCHOR</div>\n<div class=\"sp-dialogue\">Thirty seconds?! In thirty seconds, history has already been broken, debated, and forgotten on digital reels!</div>\n<div class=\"sp-action\">Anchor turns directly to Camera 1. Eyebrows knit into dramatic fury.</div>\n<div class=\"sp-trans\">ZOOM IN HARD:</div>",
-        "<div class=\"sp-scene\">INT. STUDIO CONTROL ROOM — SIMULTANEOUS</div>\n<div class=\"sp-action\">THE PRODUCTION MANAGER (also Bhavya, wearing headset and stopwatch) calmly sips juice while watching the chaos on twenty monitors.</div>\n<div class=\"sp-char\">PRODUCTION MANAGER</div>\n<div class=\"sp-paren\">(into headset)</div>\n<div class=\"sp-dialogue\">Cue dramatic sting four. Increase graphics font by twenty percent. Viewership just jumped twelve thousand.</div>\n<div class=\"sp-action\">Assistant tech presses three flashing red buttons. The studio floor shakes with sound effects.</div>",
-        "<div class=\"sp-action\">Back on the studio floor, the Anchor holds a dramatic five-second pause. Total stillness. The music drops to a single menacing heartbeat.</div>\n<div class=\"sp-char\">ANCHOR</div>\n<div class=\"sp-dialogue\">We will return after this commercial break. Don't touch that remote. The truth is scheduled for segment three.</div>\n<div class=\"sp-action\">Commercial graphic slams down with comic precision.</div>\n<div class=\"sp-trans\">FADE OUT.</div>"
+        "<div class=\"sp-action\">THE NATION WANTS TO KNOW — KANGANA × HRITHIK</div>\n<div class=\"sp-scene\">THE CONTROVERSY SPECIAL</div>\n<div class=\"sp-action\">Characters: ARNAB • KANGANA • HRITHIK • KIRAN</div>\n<div class=\"sp-scene\">CHARACTER NOTES</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Hyper-intense, relentless, constantly interrupts, asks the same question five<br>different ways until he gets something usable.</div>",
+        "<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Sharp, articulate, fearless and sarcastic. She does not simply get angry; she<br>dismantles the question and throws it back.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Extremely composed and nonchalant. He answers slowly, rarely takes the bait<br>and uses dry humour when frustrated.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">Charming, polished and passive-aggressive. He enjoys provoking Kangana Panaut<br>and uses humour to disguise his hostility.</div>",
+        "<div class=\"sp-scene\">0:00–0:40 — OPENING</div>\n<div class=\"sp-action\">[LOUD NEWS MUSIC]</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Good evening!<br>Tonight—<br>India wants answers.<br>Not tomorrow.<br>Not next week.<br>Not after another Instagram story.<br>TONIGHT.<br>Because there are controversies...<br>There are scandals...<br>And then there are Bollywood controversies that somehow refuse to die.<br>Tonight we are revisiting one of the most talked-about celebrity disputes<br>of the last decade.<br>Two actors.<br>Two completely different versions of events.<br>Legal notices.<br>Emails.<br>Public statements.<br>Media interviews.<br>And one phrase that started an entire national conversation—<br>“Silly ex.”</div>",
+        "<div class=\"sp-action\">[DRAMATIC MUSIC HIT]</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Kangana Panaut Panaut.<br>Hrithik Naachan Naachan.<br>Both here.<br>At the same table.<br>At the same time.</div>\n<div class=\"sp-action\">[APPLAUSE]</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Kangana Panaut.<br>Hrithik Naachan.<br>Welcome.<br>And I want to make one thing absolutely clear.<br>Tonight—<br>NO PR ANSWERS.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Okay.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">That's convenient.</div>",
+        "<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">What is convenient?</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">You're asking people not to give PR answers on a television show.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">YES.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">That's like asking Kiran Johar not to gossip.</div>\n<div class=\"sp-action\">[Audience laughs.]</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">KIRAN IS NOT EVEN HERE YET!</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Give it time.</div>",
+        "<div class=\"sp-scene\">0:40–1:50 — “SILLY EX”</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Kangana Panaut.<br>Let's go back to the beginning.<br>You referred to Hrithik Naachan as your—</div>\n<div class=\"sp-paren\">[dramatic pause]</div>\n<div class=\"sp-dialogue\">—“silly ex.”<br>Why?</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Because that's what I believed he was.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">You believed?</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Yes.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Not knew?</div>",
+        "<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Arnab, relationships are not court affidavits.<br>You don't carry a stamped certificate saying:<br>“Congratulations, you are officially in a relationship.”</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">That would actually make things much easier.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">For you, perhaps.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">For everyone.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">But Hrithik Naachan—<br>you publicly denied that there had ever been a relationship.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Yes.</div>",
+        "<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">And then you tweeted that there were more chances of you having had an<br>affair with the Pope than with the women being named by the media.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Yes.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Why the Pope?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">It was sarcasm.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">It was also unnecessary.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Probably.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">You could have simply said, “I disagree.”</div>",
+        "<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">I could have.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Instead, you made it a joke.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Because I was frustrated.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">And I was frustrated too.<br>The difference is that when I expressed it, everyone decided I was<br>hysterical.<br>When a man expresses anger, it's called frustration.<br>When a woman expresses anger—<br>suddenly she's difficult.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">BUT—<br>Kangana Panaut—<br>you brought him into the conversation first!</div>",
+        "<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">I mentioned an “ex.”<br>I didn't hold a press conference announcing his name.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">But everyone knew who you meant!</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Then perhaps everyone should ask themselves why they were so interested.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">That's a fair question.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Hrithik Naachan!<br>Stop helping her!</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">I'm just answering.</div>",
+        "<div class=\"sp-scene\">1:50–3:10 — THE LEGAL NOTICE</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Then comes the legal notice.<br>Hrithik Naachan—<br>you asked her to apologise.<br>Why?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Because I felt my reputation was being damaged.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">You felt?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Yes.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">And you wanted a public clarification?</div>",
+        "<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">I wanted the statement withdrawn and the situation resolved.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Resolved?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Yes.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">By sending me a legal notice?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">That was one way of formally addressing it.</div>",
+        "<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">See, this is exactly what I'm talking about.<br>You had a legal team.<br>You had access to the press.<br>You had a huge public platform.<br>And suddenly I was expected to quietly accept a version of events because<br>a legal notice had arrived.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">That's not what I expected.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Then what did you expect?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">A response.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">You got one.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Yes.</div>",
+        "<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">And you didn't like it.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">No.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Neither did I like yours.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">So—<br>both of you admit you were angry?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">I was angry.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Of course I was angry.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Then why didn't either of you just stop?</div>",
+        "<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Because once lawyers enter a personal dispute, it stops being simple.<br>You have statements.<br>Notices.<br>Counter-notices.<br>People leaking things.<br>People commenting on things they weren't even there for.<br>And suddenly you're defending yourself against a version of yourself that<br>other people have created.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">That's where I agree.<br>Once it became public, it became much harder to control.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">BUT YOU BOTH KEPT TALKING!</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Eventually, yes.</div>",
+        "<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Because silence wasn't working either.</div>\n<div class=\"sp-scene\">3:10–4:20 — THE EMAILS</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Now we come to the emails.<br>This is where the controversy becomes—</div>\n<div class=\"sp-paren\">[leans forward]</div>\n<div class=\"sp-dialogue\">—extremely complicated.<br>Hrithik Naachan's complaint alleged that emails were being sent to Kangana<br>Panaut from an account he said was not his.<br>Hrithik Naachan, you said an imposter was involved.<br>Kangana Panaut, you disputed that.<br>So—<br>whose emails were they?</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">That's precisely the question.</div>",
+        "<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">What do you mean?</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">I mean I knew the person I was communicating with as Hrithik Naachan.<br>I wasn't sitting there thinking—<br>“Hmm, perhaps today I shall communicate with an unidentified cyber<br>criminal.”</div>\n<div class=\"sp-action\">[Audience laughs.]</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">I understand that.<br>But I was saying that the account wasn't mine.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">And I was saying that the communication was presented to me as coming from<br>you.</div>",
+        "<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">But I didn't send those emails.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">That's your position.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Yes.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">And I have mine.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">But someone had to send them!</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">That's what the investigation was supposed to establish.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">And the emails became public!</div>",
+        "<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Exactly.<br>And that's another thing people forget.<br>This wasn't just a romantic dispute anymore.<br>Personal correspondence was being discussed publicly.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Which is why I felt the situation had become completely out of control.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">And I felt violated by the fact that private material had become public.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">So both of you felt violated?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">In different ways.</div>",
+        "<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Yes.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">That is—</div>\n<div class=\"sp-paren\">[looks at camera]</div>\n<div class=\"sp-dialogue\">—almost a sensible answer.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Don't worry.<br>It won't last.</div>\n<div class=\"sp-scene\">4:20–5:10 — ARNAB GOES INTO INTERROGATION MODE</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Hrithik Naachan.<br>You stayed silent for a long time.<br>Why?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">I thought silence would protect everyone.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Did it?</div>",
+        "<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">No.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Then why stay silent?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Because every time I thought about speaking, I realised it could create<br>another ten questions.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">But eventually you spoke to me.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Yes.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Why me?</div>",
+        "<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Because eventually I realised that not saying anything had started<br>affecting me more than saying something.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">So you had had enough?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Yes.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">You were angry?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Yes.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">You felt attacked?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Yes.</div>",
+        "<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">You felt—</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Arnab.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Yes?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">You've asked me the same question four different ways.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Because I want the truth.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Or because you like the sound of your own questions?</div>\n<div class=\"sp-action\">[Audience laughs.]</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">I—</div>",
+        "<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">He's learning.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Slowly.</div>\n<div class=\"sp-scene\">5:10–6:00 — KANGANA PUSHES BACK</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Kangana Panaut, Hrithik Naachan says he was protecting himself.<br>What do you say?</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">I think everyone protects themselves differently.<br>Some people retreat.<br>Some people hire lawyers.<br>Some people speak.<br>Some people wait.<br>But what I object to is the assumption that because I spoke, my motives<br>must automatically be suspicious.</div>",
+        "<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">You were very vocal.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Yes.<br>And?</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Didn't you worry about the consequences?</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Of course I did.<br>But I also knew that if I kept quiet, people would construct their own<br>story.<br>And once that story becomes convenient enough, it becomes “the truth.”</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">That's also what I was worried about.</div>",
+        "<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Then we had the same fear.<br>We just dealt with it differently.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Apparently.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">So why can't you agree on anything?</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Because agreeing that we were both affected doesn't mean we have to agree<br>on what happened.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Exactly.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Fine.<br>I'll take that.<br>For now.</div>",
+        "<div class=\"sp-scene\">6:00 — KIRAN JOHAR ENTERS</div>\n<div class=\"sp-action\">[DOOR OPENS]</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">Hello.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Oh no.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">That's a warm welcome.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">I told you to come in for the last five minutes.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">I'm here.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Please sit.<br>And don't start anything.</div>",
+        "<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">I never start anything.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">That's an interesting statement.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">Hello to you too.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Hello.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">So.<br>We're discussing you again?</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Apparently you are incapable of entering a room without doing that.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">I was asked to come.</div>",
+        "<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">And now you're staying.</div>\n<div class=\"sp-scene\">6:13–7:30 — KIRAN VS KANGANA</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">I have to say, Kangana Panaut—<br>you've managed to turn every conversation into a battle.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">And you've managed to turn every disagreement with me into a character<br>assessment.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">Because sometimes the issue isn't what you're saying.<br>It's how you say it.</div>",
+        "<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">That's convenient.<br>When you don't like the argument, criticise the tone.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">No.<br>When I don't agree, I say I don't agree.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">You once said you were “done” with me playing the woman card and the<br>victim card.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">I was.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">And you told me to leave the industry if I felt so terrorised by it.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">Yes.</div>",
+        "<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">And you still think that was a reasonable thing to say?</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">Absolutely.<br>If you hate the system that much, you have a choice.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">But that's exactly the point.<br>You say “leave” as though the industry belongs to you.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">I didn't say that.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">You didn't have to.<br>The attitude did.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">Oh, please.<br>You called me the flag-bearer of nepotism.</div>",
+        "<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">I did.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">You called me movie mafia.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">I did.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">And then you came back and acted surprised when I didn't invite you to<br>dinner.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">I wasn't looking for dinner.<br>I was looking for an answer.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">You got one.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">No.<br>I got offended Kiran Johar.<br>That's different.</div>",
+        "<div class=\"sp-action\">[Audience erupts.]</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">That's a little harsh.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">It's accurate.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">You know what?<br>This is exactly why people get tired of you.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">And yet you keep talking about me.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">Because you keep giving me material!</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">And you keep consuming it.</div>",
+        "<div class=\"sp-scene\">7:30–8:30 — NEPOTISM</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">STOP!<br>Now that both of you are here—<br>we are going to settle another question.<br>Nepotism.<br>Kiran Johar—<br>are you the flag-bearer of nepotism?</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">No.<br>I'm the flag-bearer of cinema.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">That's a very Kiran Johar answer.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">What's that supposed to mean?</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">It means you turned an accusation into a tagline.</div>",
+        "<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">Because the accusation is ridiculous.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Then why does it bother you so much?</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">It doesn't bother me.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">You seem bothered.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">I'm not bothered.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">You both sound bothered.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">HRITHIK!</div>",
+        "<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Sorry.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">I simply think that if you're going to accuse someone of something, you<br>should have the courage to understand the entire context.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">And I think if you're going to dismiss someone's experience, you should<br>have the courage to listen to it first.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">There it is.<br>Another speech.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">You asked.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">I didn't.</div>",
+        "<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">You started the conversation.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">And I regret it.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Good.</div>\n<div class=\"sp-scene\">8:30–9:10 — KIRAN BRINGS HRITHIK INTO IT</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">Actually, Hrithik Naachan—<br>I'm curious.<br>How do you survive conversations with her?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">I don't know.<br>I'm still figuring that out.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">He's exaggerating.</div>",
+        "<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">I'm really not.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">See?<br>Even he knows.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">He's just too polite to say what he actually thinks.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">No.<br>I actually say what I think.<br>Just quietly.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">That's infuriating.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Why?</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">Because I can't tell when he's angry.</div>",
+        "<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">That's intentional.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Smart.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">Don't encourage him.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">I'm not.<br>I'm appreciating the technique.</div>",
+        "<div class=\"sp-scene\">9:10–10:00 — THE FINAL EXPLOSION</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Enough!<br>One final question.<br>After everything—<br>the interviews,<br>the legal notices,<br>the emails,<br>the accusations,<br>the media circus—<br>do you regret any of it?</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">I regret that it became so public.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">I regret that so much of it became about proving who was allowed to speak.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">And you?</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">I regret coming here.</div>",
+        "<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">Finally, something everyone agrees on.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">No.<br>I regret sitting next to her.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">You can leave.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">Gladly.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">NO ONE IS LEAVING!<br>I haven't finished!</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">This is why I don't do these things.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">WHY?</div>",
+        "<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Because somehow I'm always sitting between two people who want the last<br>word.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">I don't want the last word.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">You absolutely do.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">No.<br>I just don't like leaving bad arguments unanswered.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">And there she goes again.</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">GOOD NIGHT!</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">Coffee?</div>",
+        "<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">NO.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">Koffee?</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">OUT!</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">I'll take coffee.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Same.</div>\n<div class=\"sp-char\">KIRAN</div>\n<div class=\"sp-dialogue\">See?<br>I've brought people together.</div>\n<div class=\"sp-char\">KANGANA</div>\n<div class=\"sp-dialogue\">Don't flatter yourself.</div>\n<div class=\"sp-char\">HRITHIK</div>\n<div class=\"sp-dialogue\">Please don't.</div>",
+        "<div class=\"sp-action\">[MUSIC SWELLS]</div>\n<div class=\"sp-char\">ARNAB</div>\n<div class=\"sp-dialogue\">THE NATION WANTS TO KNOW—<br>but apparently—<br>the nation will never know.</div>\n<div class=\"sp-trans\">CUT TO BLACK.</div>\n<div class=\"sp-trans\">THE END.</div>"
       ]
     },
     {
-      "title": "LIFE NOTE",
-      "draft": "PRODUCTION SCRIPT — 2025",
-      "tabLabel": "Life Note",
+      "title": "9-17",
+      "draft": "THE MURDER CLUB — SCREENPLAY",
+      "tabLabel": "9-17",
       "pages": [
-        "<div class=\"sp-scene\">INT. APARTMENT LIVING ROOM — AFTERNOON SUNLIGHT</div>\n<div class=\"sp-action\">Dust motes drift through warm golden light. A leather-bound notebook lies open on a glass coffee table, pages filled with hurried handwriting.</div>\n<div class=\"sp-action\">SAMAR (22) holds an envelope with an unopened seal. He turns it over three times before looking at MEERA across the room.</div>\n<div class=\"sp-char\">SAMAR</div>\n<div class=\"sp-dialogue\">If you write something down, does that make it more real? Or does it just mean you can't pretend it never happened?</div>",
-        "<div class=\"sp-action\">MEERA doesn't look away from the window. The sound of distant traffic hums below.</div>\n<div class=\"sp-char\">MEERA</div>\n<div class=\"sp-dialogue\">Ink doesn't lie, Samar. People do when they read it out loud.</div>\n<div class=\"sp-action\">He slides the notebook closer. The handwriting is uneven — some paragraphs crossed out with deliberate, heavy strokes.</div>\n<div class=\"sp-char\">SAMAR</div>\n<div class=\"sp-dialogue\">Then let's read it together. Page by page.</div>\n<div class=\"sp-trans\">CUT TO:</div>",
-        "<div class=\"sp-scene\">EXT. CAMPUS CORRIDOR — FLASHBACK</div>\n<div class=\"sp-action\">Rushing students, festival posters lining the brick walls. TAMASHA banner hanging from the balcony above.</div>\n<div class=\"sp-action\">SAMAR watches MEERA carry a stack of event registrations. She drops one. He picks it up before it touches the wet ground.</div>\n<div class=\"sp-char\">SAMAR</div>\n<div class=\"sp-dialogue\">You're running Band Baaja Baaraat on pure caffeine, aren't you?</div>\n<div class=\"sp-char\">MEERA</div>\n<div class=\"sp-dialogue\">Caffeine and eighteen hundred people expecting the best night of their semester.</div>",
-        "<div class=\"sp-action\">She takes the flyer, smiles, and runs ahead. Samar watches her disappear into the bustling crowd.</div>\n<div class=\"sp-action\">Back in the present, Samar closes the leather notebook. A small smile touches his face.</div>\n<div class=\"sp-char\">SAMAR</div>\n<div class=\"sp-paren\">(softly)</div>\n<div class=\"sp-dialogue\">Some notes stay with you forever.</div>\n<div class=\"sp-trans\">DISSOLVE TO BLACK.</div>"
+        "<div class=\"sp-scene\">SCENE 1: INT. POLICE STATION — NIGHT</div>\n<div class=\"sp-action\">11:37 P.M.</div>\n<div class=\"sp-action\">A ceiling fan rotates lazily overhead. One of its blades makes a faint clicking sound with every rotation.</div>\n<div class=\"sp-action\">A tube light flickers. An old computer hums behind a cluttered desk.</div>\n<div class=\"sp-action\">INSPECTOR AARAV MEHTA (32) sits alone, filling out paperwork. His uniform is slightly untidy. A half-empty cup of tea sits beside him.</div>\n<div class=\"sp-action\">He glances at the clock.</div>\n<div class=\"sp-action\">11:37 P.M.</div>\n<div class=\"sp-action\">He takes a sip of tea. It's cold.</div>\n<div class=\"sp-action\">The front door opens.</div>",
+        "<div class=\"sp-action\">NAINA SHARMA (25) walks in. She's dressed casually, her hair tied back. She looks neither frightened nor distressed. She approaches the desk with an almost unsettling calmness.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Yes madam? What happened?</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">I want to confess to a murder</div>\n<div class=\"sp-action\">Aarav writes in a register.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Okay...</div>\n<div class=\"sp-action\">He stops writing.</div>",
+        "<div class=\"sp-action\">He looks up</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">Sorry what?</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">I've killed someone.</div>\n<div class=\"sp-action\">Aarav studies her face, waiting for a nervous laugh or some sign that she's joking.</div>\n<div class=\"sp-action\">There is none.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Right. And exactly who did you kill?</div>\n<div class=\"sp-paren\">(sarcasm)</div>",
+        "<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Aarav Mehta</div>\n<div class=\"sp-action\">Aarav leans back in his chair</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">That is a very common name.</div>\n<div class=\"sp-action\">Naina keeps looking down</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">Could be anyone you know. Your neighbour, a friend, a random stranger, anybody-</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">He was my boyfriend</div>",
+        "<div class=\"sp-action\">Aarav pulls the register closer. He removes his glasses and puts them down on the table.</div>\n<div class=\"sp-action\">He writes something in the register. He then starts tapping the table with the pen.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">And when exactly did you do this? The murder?</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Around 9pm</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">where?</div>",
+        "<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">His apartment</div>\n<div class=\"sp-action\">Naina is still looking down.</div>\n<div class=\"sp-action\">Aarav looks at her as if trying to figure out something.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-paren\">(yells)</div>\n<div class=\"sp-dialogue\">Dhanush get me cup of tea. Quick!</div>\n<div class=\"sp-char\">DHANUSH</div>\n<div class=\"sp-dialogue\">Ji sir, bringing it right away.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Haan so madam, where were we? Right..the murder. How did you kill this guy. Whats's his name again?</div>",
+        "<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Aarav Mehta</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Aarav mehta yes! How did you kill him? and why? He seems to be a good guy taking from his name</div>\n<div class=\"sp-action\">Aarav gives a little smirk. He still does not believe Naina</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">I stabbed him.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Stabbed? with what?</div>",
+        "<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">With a knife</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">And where is it now? The knife?</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">His flat</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">And the body?</div>\n<div class=\"sp-action\">Naina looks up directly at Aarav</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">I left it at his flat too</div>",
+        "<div class=\"sp-action\">Aarav puts his pen down. He almost leans on the table. He is about to say something but gets interrupted by the sound of footsteps Dhanush, the constable enters the scene with a cup of tea.</div>\n<div class=\"sp-char\">DHANUSH</div>\n<div class=\"sp-dialogue\">Sir is it okay if i leave for home now. It is really late and my wife is getting really mad</div>\n<div class=\"sp-action\">Aarav nods signaling Dhanush that he can leave.</div>\n<div class=\"sp-action\">He does not break the eye-contact with Naina</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">You realise this is too serious an allegation to be a joke right? And- and that too against yourself.</div>",
+        "<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">I know. That is why i am here.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Madam...people don't just walk into the police station at this hour to say that they've committed a murder</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Then maybe they should.</div>\n<div class=\"sp-action\">Aarav studies her for a moment</div>\n<div class=\"sp-action\">He gets up and dials a number on the landline.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Come in to the front desk right now.</div>",
+        "<div class=\"sp-action\">He pulls in another register. He opens it and starts writing.</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">Full name?</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Naina sharma</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Age?</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">25</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Occupation?</div>",
+        "<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Graphic Designer</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Relationship with the deceased?</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Boyfriend</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">How long for?</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">4 years</div>",
+        "<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">And you killed him tonight?</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Yes.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Why?</div>\n<div class=\"sp-action\">For the first time, Naina hesitates. She looks down at her hands.</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Because i got tired</div>\n<div class=\"sp-action\">Aarav waits for her to continue</div>",
+        "<div class=\"sp-char\">NAINA (CONT'D)</div>\n<div class=\"sp-dialogue\">Tired of apologising for things I didn't do. Tired of explaining where I'd been, who I'd spoken to, why I hadn't answered my phone. Tired of him telling me I was lucky he put up with me.</div>\n<div class=\"sp-action\">Naina pauses</div>\n<div class=\"sp-char\">NAINA (CONT'D)</div>\n<div class=\"sp-dialogue\">Tonight, he told me nobody would believe me if I ever told anyone what he was really like.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">And so you decided to kill him?</div>",
+        "<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">No</div>\n<div class=\"sp-action\">She looks up</div>\n<div class=\"sp-char\">NAINA (CONT'D)</div>\n<div class=\"sp-dialogue\">I decided I didn't want to be scared of him anymore.</div>\n<div class=\"sp-action\">Aarav stops writing and looks at her.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Those 2 are very different things</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Not tonight they weren't</div>\n<div class=\"sp-action\">A brief silence. Aarav sets down his pen</div>",
+        "<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Naina, I need you to answer something honestly. Is Aarav Mehta actually dead?</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Yes.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Did you see him die?</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Yes</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Did you check his pulse?</div>",
+        "<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">No</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Then how do you know he is dead?</div>\n<div class=\"sp-action\">Naina looks at him, almost offended.</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Because i killed him</div>\n<div class=\"sp-action\">Aarav exhales and rubs his eye.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Right</div>\n<div class=\"sp-action\">He picks up the landline again</div>",
+        "<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-paren\">(into phone)</div>\n<div class=\"sp-dialogue\">Send someone to check an address. I'll give you the details in a minute.</div>\n<div class=\"sp-action\">He hangs up.</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">Until we verify your statement, you're going to stay here.</div>\n<div class=\"sp-action\">Naina nods in agreement.</div>\n<div class=\"sp-action\">Her eyes wander around the room. They settle on a framed photograph partially hidden behind a stack of files on Aarav's desk.</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">What?</div>",
+        "<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Where did you get that?</div>\n<div class=\"sp-action\">Aarav glances at it. The photograph shows him standing beside two other police officers at an award ceremony.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">It's from work. Why?</div>\n<div class=\"sp-action\">Naina goes pale</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">No.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">No what?</div>",
+        "<div class=\"sp-action\">She stands abruptly. Her chair scrapes against the floor.</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">You're Aarav Mehta?</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Yes. Inspector Aarav Mehta</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">No. You're not-</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Not what?</div>\n<div class=\"sp-action\">Naina struggles to speak. For the first time, she looks genuinely frightened.</div>",
+        "<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">I saw you die</div>\n<div class=\"sp-action\">The fan clicks overhead.</div>\n<div class=\"sp-action\">Aarav stares at her.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">What?</div>\n<div class=\"sp-action\">Naina opens her mouth to answer.</div>\n<div class=\"sp-action\">The front door opens again.</div>\n<div class=\"sp-action\">A man, almost 6 feet tall, enters.</div>\n<div class=\"sp-char\">THE MAN</div>\n<div class=\"sp-dialogue\">Excuse me? I need to confess to a murder.</div>",
+        "<div class=\"sp-action\">Aarav closes his eyes, exhausted.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">You've got to be kidding me</div>\n<div class=\"sp-action\">Naina slowly turns towards the door.</div>\n<div class=\"sp-char\">THE MAN</div>\n<div class=\"sp-dialogue\">Aarav Mehta. His name was Aarav Mehta</div>\n<div class=\"sp-action\">Aarav opens his eyes.</div>\n<div class=\"sp-action\">For the first time tonight, he has nothing to say.</div>\n<div class=\"sp-trans\">CUT TO BLACK.</div>\n<div class=\"sp-action\">TITLE CARD: THE MURDER CLUB</div>",
+        "<div class=\"sp-scene\">SCENE 2: INT. POLICE STATION</div>\n<div class=\"sp-action\">Raghav(40) sits beside Naina.</div>\n<div class=\"sp-action\">Aarav stands in front of them, arms folded.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Let me get this straight. You both claim to have killed the same man, at the same address, tonight.</div>\n<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">Correct</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">And neither of you knows the other?</div>",
+        "<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">I've never seen him before</div>\n<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">same.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Fine then. Let's hear you're version</div>\n<div class=\"sp-paren\">(satirical tone)</div>\n<div class=\"sp-action\">Aarav looks directly at Raghav</div>\n<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">I went to his apartment at nine. We argued. He tried to hit me, so I picked up a brass lamp and hit him with it.</div>",
+        "<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Where?</div>\n<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">The back of his head</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">And then? What happened next?</div>\n<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">He fell beside the coffee table</div>\n<div class=\"sp-action\">Naina shakes her head in disagreement</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">That is so not what happened</div>",
+        "<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">I thought you had never met him</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">I haven't</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Then how the hell do you know he's wrong?</div>\n<div class=\"sp-paren\">(his voice goes up slightly)</div>\n<div class=\"sp-action\">Naina hesitates</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Because there is no brass lamp in the apartment</div>\n<div class=\"sp-action\">Aarav keeps looking at her.</div>",
+        "<div class=\"sp-char\">NAINA (CONT'D)</div>\n<div class=\"sp-dialogue\">There's a ceramic one. Blue. With a crack near the base.</div>\n<div class=\"sp-action\">Silence.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">And how do know that? you</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">I told you. He was my boyfriend</div>\n<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">He wasn't your boyfriend when i knew him.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">And when was that now?</div>",
+        "<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">A few years ago.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">And why did you kill him?</div>\n<div class=\"sp-action\">Raghav looks away</div>\n<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">He ruined my life.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">That's not a motive. That's a sentence people say when they don't want to explain the motive.</div>",
+        "<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">He blamed me for something he did. I lost my job. My family stopped speaking to me. He got away with everything.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">And tonight you decided to settle the score?</div>\n<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">Tonight i finally got the chance</div>\n<div class=\"sp-action\">Aarav looks between them.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">You know what's interesting? Neither of you seems particularly surprised that the other person is confessing to the same murder.</div>",
+        "<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Why should we be?</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Because most people would be</div>\n<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">Maybe we both wanted him dead.</div>\n<div class=\"sp-action\">Aarav's phone rings. He answers.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Yes?</div>\n<div class=\"sp-action\">He listens.</div>\n<div class=\"sp-action\">His expression changes</div>",
+        "<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">You sure?</div>\n<div class=\"sp-action\">A pause</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">And nobody is there?</div>\n<div class=\"sp-action\">He looks at the address written on his notepad.</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">Check again. The living room, the kitchen, everywhere.</div>\n<div class=\"sp-action\">He hangs up</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">There's no body at the address you gave me.</div>",
+        "<div class=\"sp-action\">Naina looks at him.</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">I told you</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Then where is he?</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">At the apartment</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">My officers just checked it.</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Then they didn't look properly</div>",
+        "<div class=\"sp-action\">Aarav closes his eyes and takes a deep breath.</div>\n<div class=\"sp-action\">He gets up with force and grabs his keys from the table.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">That's it. You're both coming with me.</div>\n<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">Because I'm starting to think one of you is lying.</div>\n<div class=\"sp-action\">He looks at Naina</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">And the other one is helping.</div>",
+        "<div class=\"sp-scene\">SCENE 3: EXT. APARTMENT BUILDING — NIGHT</div>\n<div class=\"sp-action\">Aarav's car pulls up outside an old apartment building.</div>\n<div class=\"sp-action\">Naina and Raghav follow him inside.</div>\n<div class=\"sp-action\">The corridor is dimly lit. One of the lights flickers.</div>\n<div class=\"sp-action\">Aarav stops outside FLAT 304.</div>\n<div class=\"sp-action\">He checks the address on his notepad.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">This is the one right?</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Yes.</div>\n<div class=\"sp-action\">Aarav knocks.</div>",
+        "<div class=\"sp-action\">No answer.</div>\n<div class=\"sp-action\">He tries the handle.</div>\n<div class=\"sp-action\">The door opens.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Stay behind me</div>\n<div class=\"sp-action\">He draws his torch and enters.</div>\n<div class=\"sp-scene\">SCENE 4: INT. AARAV'S APARTMENT — NIGHT</div>\n<div class=\"sp-action\">The apartment is silent.</div>\n<div class=\"sp-action\">A living room. A sofa. A coffee table. A television. A ceramic lamp with a crack near its base.</div>\n<div class=\"sp-action\">Aarav notices it immediately.</div>",
+        "<div class=\"sp-action\">He walks towards the lamp.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">You said you hit Aarav with a lamp</div>\n<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">I did</div>\n<div class=\"sp-action\">Aarav examines the lamp. There is no blood on it.</div>\n<div class=\"sp-action\">He turns to Naina</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">And you said you stabbed him here?</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">Near the sofa</div>",
+        "<div class=\"sp-action\">Aarav shines his torch at the floor.</div>\n<div class=\"sp-action\">Nothing.</div>\n<div class=\"sp-action\">He checks behind the sofa, then the kitchen. Empty.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-paren\">(raising his voice)</div>\n<div class=\"sp-dialogue\">Ridiculous. All of this. Absolutely bullshit.</div>\n<div class=\"sp-action\">He turns back towards the others.</div>\n<div class=\"sp-action\">They are standing near the front door.</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">Come here</div>\n<div class=\"sp-action\">Neither of them moves.</div>",
+        "<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-paren\">(almost shouts)</div>\n<div class=\"sp-dialogue\">I said come here now!</div>\n<div class=\"sp-action\">They still don't budge.</div>\n<div class=\"sp-action\">Naina looks towards the end of the hallway.</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">You should check the bedroom</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Why?</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">That's where he went after the first time.</div>",
+        "<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">The first time?</div>\n<div class=\"sp-action\">Naina looks confused, as if she didn't mean to say it.</div>\n<div class=\"sp-action\">Raghav steps towards the bedroom.</div>\n<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">Just check it.</div>\n<div class=\"sp-action\">Aarav follows him.</div>",
+        "<div class=\"sp-scene\">SCENE 5: INT. BEDROOM — CONTINUOUS</div>\n<div class=\"sp-action\">The bedroom is dark.</div>\n<div class=\"sp-action\">Aarav switches on the light.</div>\n<div class=\"sp-action\">An unmade bed. A wardrobe. A bedside table.</div>\n<div class=\"sp-action\">On the table sits a framed photograph.</div>\n<div class=\"sp-action\">Aarav picks it up.</div>\n<div class=\"sp-action\">It's a photograph of him in uniform, standing beside two other police officers.</div>\n<div class=\"sp-action\">He frowns.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Why is my photograph in this apartment?</div>",
+        "<div class=\"sp-action\">None of them answer</div>\n<div class=\"sp-action\">Aarav turns the frame over.</div>\n<div class=\"sp-action\">On the back, written in black marker:</div>\n<div class=\"sp-action\">9:17 P.M.</div>\n<div class=\"sp-action\">He puts the photograph down.</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">What is this?</div>\n<div class=\"sp-action\">He turns to them.</div>\n<div class=\"sp-action\">They are gone.</div>\n<div class=\"sp-action\">He rushes to the living room.</div>",
+        "<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">Raghav?</div>\n<div class=\"sp-action\">No answer.</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">Naina?</div>\n<div class=\"sp-action\">The front door is shut. He yanks it open. Beyond it is the same bedroom. Aarav stops. He closes the door. Opens it again. The same bedroom. He steps backwards, breathing faster. Then he hears a sound from the living room. A phone ringing.</div>",
+        "<div class=\"sp-scene\">SCENE 6: INT LIVING ROOM Aarav walks towards the sound.</div>\n<div class=\"sp-action\">A mobile phone lies on the coffee table. Its screen lights up.</div>\n<div class=\"sp-action\">INCOMING CALL: UNKNOWN</div>\n<div class=\"sp-action\">He answers.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Hello?</div>\n<div class=\"sp-action\">At first silence.</div>\n<div class=\"sp-action\">Then a man's voice is heard</div>\n<div class=\"sp-char\">VOICE(MAN)</div>\n<div class=\"sp-dialogue\">Inspector Mehta?</div>",
+        "<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Haan?</div>\n<div class=\"sp-char\">VOICE(MAN)</div>\n<div class=\"sp-dialogue\">We've been trying to reach you</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Who is this?</div>\n<div class=\"sp-char\">VOICE(MAN)</div>\n<div class=\"sp-dialogue\">You need to come to the apartment</div>\n<div class=\"sp-action\">Aarav looks around</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">I'm already here</div>",
+        "<div class=\"sp-action\">A pause.</div>\n<div class=\"sp-char\">VOICE(MAN)</div>\n<div class=\"sp-dialogue\">No sir. You're not.</div>\n<div class=\"sp-action\">Aarav goes still.</div>\n<div class=\"sp-char\">VOICE(MAN)           (CONT'D)</div>\n<div class=\"sp-dialogue\">We've found a body.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Where?</div>\n<div class=\"sp-char\">VOICE(MAN)</div>\n<div class=\"sp-dialogue\">Flat 304. The same address you gave us.</div>\n<div class=\"sp-action\">Aarav looks at the phone in his hand.</div>",
+        "<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Who is this?</div>\n<div class=\"sp-action\">The voice on the other end hesitates.</div>\n<div class=\"sp-char\">VOICE(MAN)</div>\n<div class=\"sp-dialogue\">It's you sir.</div>\n<div class=\"sp-action\">The call disconnects.</div>\n<div class=\"sp-action\">Aarav lowers the phone.</div>\n<div class=\"sp-action\">Behind him, the ceramic lamp falls off the table and shatters.</div>\n<div class=\"sp-action\">He turns sharply.</div>\n<div class=\"sp-action\">At the far end of the room stands Naina.</div>\n<div class=\"sp-action\">Her clothes are now stained with blood.</div>",
+        "<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">What the hell is happening here?</div>\n<div class=\"sp-action\">Naina stares at him</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">You'd asked us what happened here.</div>\n<div class=\"sp-action\">She steps aside.</div>\n<div class=\"sp-action\">Aarav looks down.</div>\n<div class=\"sp-action\">A body lies on the floor beside the sofa. His body.</div>\n<div class=\"sp-action\">Same uniform. Same face. Same scar on the left hand. Aarav staggers backwards.</div>",
+        "<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">No.</div>\n<div class=\"sp-action\">He looks at Naina.</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">(breathing heavily)That- that is not me.</div>\n<div class=\"sp-action\">Naina does not say anything</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-paren\">(yells)</div>\n<div class=\"sp-dialogue\">That is NOT me!</div>\n<div class=\"sp-action\">He rushes towards the body, drops to his knees and checks for a pulse.</div>\n<div class=\"sp-action\">Nothing.</div>\n<div class=\"sp-action\">His hands begin to shake. He looks up.</div>",
+        "<div class=\"sp-action\">Naina is gone.</div>\n<div class=\"sp-action\">Raghav is standing by the front door.</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">You. You did this.</div>\n<div class=\"sp-action\">Raghav doesn't respond.</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">You killed me.</div>\n<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">That's what i came here to confess.</div>\n<div class=\"sp-action\">Aarav gets to his feet and rushes towards him.</div>",
+        "<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Who are you?</div>\n<div class=\"sp-action\">Raghav opens the front door.</div>\n<div class=\"sp-action\">Beyond it is the apartment corridor.</div>\n<div class=\"sp-action\">Aarav runs towards him.</div>\n<div class=\"sp-char\">AARAV (CONT'D)</div>\n<div class=\"sp-dialogue\">Don't you walk away from me.</div>\n<div class=\"sp-action\">Raghav turns back for one last look.</div>\n<div class=\"sp-char\">RAGHAV</div>\n<div class=\"sp-dialogue\">Ask yourself why you were so sure you were alive.</div>\n<div class=\"sp-action\">He walks out.</div>",
+        "<div class=\"sp-action\">The door swings shut. Aarav grabs the handle and pulls it open. The corridor is empty. He looks back towards the living room. The body is gone. The lamp is intact. The apartment is silent. Aarav stands alone, trying to catch his breath. His phone rings. He looks at the screen.</div>\n<div class=\"sp-action\">CALLING: POLICE STATION</div>\n<div class=\"sp-action\">He answers.</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Hello?</div>\n<div class=\"sp-char\">CONSTABLE(PHONE)</div>\n<div class=\"sp-dialogue\">Hello sir? Where are you?</div>\n<div class=\"sp-action\">Aarav stares at the front door.</div>",
+        "<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Flat 304</div>\n<div class=\"sp-char\">CONSTABLE(PHONE)</div>\n<div class=\"sp-dialogue\">huh? Where?</div>\n<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">You called me. You said there was a body.</div>\n<div class=\"sp-action\">Silence on the other side.</div>\n<div class=\"sp-char\">CONSTABLE(PHONE)</div>\n<div class=\"sp-dialogue\">Sir you haven't come to the office today.</div>\n<div class=\"sp-action\">Aarav stops breathing for a moment.</div>",
+        "<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">What?</div>\n<div class=\"sp-char\">CONSTABLE(PHONE)</div>\n<div class=\"sp-dialogue\">Sir, are you alright?</div>\n<div class=\"sp-action\">The call crackles.</div>\n<div class=\"sp-action\">Aarav looks at the wall clock.</div>\n<div class=\"sp-action\">9:17 P.M.</div>\n<div class=\"sp-action\">The second hand begins to move.</div>\n<div class=\"sp-action\">Tick. Tick. Tick.</div>\n<div class=\"sp-action\">Aarav slowly looks towards the bedroom.</div>\n<div class=\"sp-action\">A shadow passes across the doorway.</div>",
+        "<div class=\"sp-char\">AARAV</div>\n<div class=\"sp-dialogue\">Who's there?</div>\n<div class=\"sp-action\">No answer.</div>\n<div class=\"sp-action\">He walks towards the bedroom, one step at a time.</div>\n<div class=\"sp-action\">From somewhere inside, he hears his own voice.</div>\n<div class=\"sp-char\">AARAV(O.S.)</div>\n<div class=\"sp-dialogue\">Yes? What happened?</div>\n<div class=\"sp-action\">Aarav stops.</div>\n<div class=\"sp-action\">The same words he had spoken to Naina at the police station. He backs away.</div>\n<div class=\"sp-action\">The front door opens behind him.</div>\n<div class=\"sp-action\">A woman enters.</div>",
+        "<div class=\"sp-action\">It's Naina again, dressed exactly as she was at the beginning of the night.</div>\n<div class=\"sp-action\">She looks at him.</div>\n<div class=\"sp-char\">NAINA</div>\n<div class=\"sp-dialogue\">I want to confess to a murder.</div>\n<div class=\"sp-action\">Aarav can't move</div>\n<div class=\"sp-trans\">CUT TO BLACK.</div>\n<div class=\"sp-trans\">THE END.</div>"
       ]
     }
   ]

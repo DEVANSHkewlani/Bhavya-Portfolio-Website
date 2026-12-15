@@ -1,100 +1,198 @@
 [
   {
-    "caption": "Kirdaar — Short Film Production Still",
-    "src": "images/still1.webp",
+    "caption": "Life Note — Short Film & Production",
+    "src": "images/work-lifenote.webp",
     "type": "image",
     "videoUrl": null,
-    "thumbnail": "images/still1.webp"
+    "thumbnail": "images/work-lifenote.webp"
   },
   {
-    "caption": "RED FM India — Studio Broadcast & Editing Suite",
-    "src": "images/still2.webp",
+    "caption": "Film-Review Video Podcast & Digital Content",
+    "src": "images/work-podcast.webp",
     "type": "image",
     "videoUrl": null,
-    "thumbnail": "images/still2.webp"
-  },
-  {
-    "caption": "Band Baaja Baaraat — 1,800+ Attendee Mega Event",
-    "src": "images/still3.webp",
-    "type": "image",
-    "videoUrl": null,
-    "thumbnail": "images/still3.webp"
-  },
-  {
-    "caption": "Tamasha — First Pop Culture & Entertainment Club MAHE",
-    "src": "images/still4.webp",
-    "type": "image",
-    "videoUrl": null,
-    "thumbnail": "images/still4.webp"
-  },
-  {
-    "caption": "The Nation Wants to Know — Studio Parody Shoot",
-    "src": "images/still5.webp",
-    "type": "image",
-    "videoUrl": null,
-    "thumbnail": "images/still5.webp"
-  },
-  {
-    "caption": "Life Note — Production Logistics & Performance",
-    "src": "images/still6.webp",
-    "type": "image",
-    "videoUrl": null,
-    "thumbnail": "images/still6.webp"
-  },
-  {
-    "caption": "Kirdaar — Writer, Director & Lead Actor",
-    "src": "images/work1.webp",
-    "type": "image",
-    "videoUrl": null,
-    "thumbnail": "images/work1.webp"
-  },
-  {
-    "caption": "RED FM On-Ground Shoot — KFC, AirAsia & Haldiram's",
-    "src": "images/work2.webp",
-    "type": "image",
-    "videoUrl": null,
-    "thumbnail": "images/work2.webp"
+    "thumbnail": "images/work-podcast.webp"
   },
   {
     "caption": "Kaksha — Lead Actor / Central Antagonist",
-    "src": "images/work3.webp",
+    "src": "images/work-kaksha.webp",
     "type": "image",
     "videoUrl": null,
-    "thumbnail": "images/work3.webp"
+    "thumbnail": "images/work-kaksha.webp"
+  },
+  {
+    "caption": "RED FM India — Production & Content Intern",
+    "src": "images/exp-redfm.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/exp-redfm.webp"
+  },
+  {
+    "caption": "Bharat Samachar — Editorial & News Research",
+    "src": "images/exp-bharat.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/exp-bharat.webp"
+  },
+  {
+    "caption": "TAMASHA — Founder & Vice President, MAHE",
+    "src": "images/exp-tamasha.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/exp-tamasha.webp"
+  },
+  {
+    "caption": "Band Baaja Baaraat — 1,800+ Attendee Mega Event",
+    "src": "images/exp-bbb.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/exp-bbb.webp"
   },
   {
     "caption": "Reflekta Media Fest — Live Anchoring & Emceeing",
-    "src": "images/project1_img_1791400184057.webp",
+    "src": "images/exp-reflekta.webp",
     "type": "image",
     "videoUrl": null,
-    "thumbnail": "images/project1_img_1791400184057.webp"
+    "thumbnail": "images/exp-reflekta.webp"
   },
   {
-    "caption": "Bharat Samachar — Hindi Satellite News Curation",
-    "src": "images/project2_img_1791400195948.webp",
+    "caption": "Academic Excellence Award — MAHE (CGPA 9.6)",
+    "src": "images/achieve-academic-excellence.webp",
     "type": "image",
     "videoUrl": null,
-    "thumbnail": "images/project2_img_1791400195948.webp"
+    "thumbnail": "images/achieve-academic-excellence.webp"
   },
   {
-    "caption": "On-Air-Flair RJ Hunt — 2nd Runner-Up MAHE",
-    "src": "images/project3_img_1791400206396.webp",
+    "caption": "Felicitated by the Governor of Uttar Pradesh",
+    "src": "images/achieve-governor.webp",
     "type": "image",
     "videoUrl": null,
-    "thumbnail": "images/project3_img_1791400206396.webp"
+    "thumbnail": "images/achieve-governor.webp"
   },
   {
-    "caption": "Film-Review Video Podcast & Digital Production",
-    "src": "images/hero_portrait_1791400132911.webp",
+    "caption": "Winner, Mad Ads — Rubaru 2026",
+    "src": "images/achieve-mad-ads.webp",
     "type": "image",
     "videoUrl": null,
-    "thumbnail": "images/hero_portrait_1791400132911.webp"
+    "thumbnail": "images/achieve-mad-ads.webp"
   },
   {
-    "caption": "Bhavya Shukla — BJMC MAHE Bengaluru",
-    "src": "images/about_portrait_1791400145203.webp",
+    "caption": "2nd Runner-Up, On-Air-Flair (RJ Hunt) — MAHE",
+    "src": "images/achieve-on-air-flair.webp",
     "type": "image",
     "videoUrl": null,
-    "thumbnail": "images/about_portrait_1791400145203.webp"
+    "thumbnail": "images/achieve-on-air-flair.webp"
+  },
+  {
+    "caption": "Scholastic Distinctions — Stella Maris Inter College",
+    "src": "images/achieve-school-rank.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/achieve-school-rank.webp"
+  },
+  {
+    "caption": "Bhavya Shukla — On Set & Media Production",
+    "src": "images/about.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/about.webp"
+  },
+  {
+    "caption": "MAHE Bengaluru — Live Stage Anchoring",
+    "src": "images/still-extra-01.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/still-extra-01.webp"
+  },
+  {
+    "caption": "MAHE Stage Competition — Team Round",
+    "src": "images/still-extra-02.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/still-extra-02.webp"
+  },
+  {
+    "caption": "Rubaru — 1st Runner-Up Trophy",
+    "src": "images/still-extra-03.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/still-extra-03.webp"
+  },
+  {
+    "caption": "TAMASHA — Club Launch & Hosting",
+    "src": "images/still-extra-04.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/still-extra-04.webp"
+  },
+  {
+    "caption": "Editorial Portrait — Bengaluru",
+    "src": "images/still-extra-05.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/still-extra-05.webp"
+  },
+  {
+    "caption": "Outdoor Portrait — Bengaluru",
+    "src": "images/still-extra-06.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/still-extra-06.webp"
+  },
+  {
+    "caption": "Production & Event Crew — MAHE",
+    "src": "images/still-extra-07.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/still-extra-07.webp"
+  },
+  {
+    "caption": "Commercial & Brand Shoot — Behind the Scenes",
+    "src": "images/still-extra-08.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/still-extra-08.webp"
+  },
+  {
+    "caption": "Radio Studio — Broadcast Microphone",
+    "src": "images/still-extra-09.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/still-extra-09.webp"
+  },
+  {
+    "caption": "Film Set — Lighting & Scene Setup",
+    "src": "images/still-extra-10.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/still-extra-10.webp"
+  },
+  {
+    "caption": "On Set — Crew & Lighting Prep",
+    "src": "images/still-extra-11.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/still-extra-11.webp"
+  },
+  {
+    "caption": "Script Read-Through — Set Still",
+    "src": "images/still-extra-12.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/still-extra-12.webp"
+  },
+  {
+    "caption": "Camera Monitor — Production Frame",
+    "src": "images/still-extra-13.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/still-extra-13.webp"
+  },
+  {
+    "caption": "Academic Excellence Trophy & Certificates — MAHE",
+    "src": "images/still-extra-14.webp",
+    "type": "image",
+    "videoUrl": null,
+    "thumbnail": "images/still-extra-14.webp"
   }
 ]

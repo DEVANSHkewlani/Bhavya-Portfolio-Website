@@ -4,7 +4,7 @@ year: "2025"
 tag: "Event Leadership"
 organization: "BAND BAAJA BAARAAT"
 subtitle: "1,800+ Attendees · Record Attendance"
-image: "images/still3.webp"
+image: "images/exp-bbb.webp"
 imageAlt: "Band Baaja Baaraat 1800 attendees"
 order: 4
 ---

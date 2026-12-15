@@ -2,7 +2,7 @@
 title: "Scholastic Distinctions — Stella Maris Inter College, Lucknow"
 year: "2022 & 2024"
 tag: "Board Honors"
-image: "images/cinema_seats.webp"
+image: "images/achieve-school-rank.webp"
 imageAlt: "Stella Maris Inter College Lucknow honors"
 description: "ISC Class XII: 98.0% (School Rank: 2nd) · ICSE Class X: 97.2% (School Rank: 3rd)"
 order: 5

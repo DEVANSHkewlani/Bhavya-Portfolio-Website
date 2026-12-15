@@ -4,7 +4,7 @@ year: "2024 — PRESENT"
 tag: "Club Leadership"
 organization: "TAMASHA, MAHE Bengaluru"
 subtitle: "Pop Culture & Entertainment Club"
-image: "images/still4.webp"
+image: "images/exp-tamasha.webp"
 imageAlt: "Tamasha entertainment club stage"
 order: 3
 ---

@@ -8,12 +8,19 @@ document.addEventListener('DOMContentLoaded', () => {
   // 1. THEME SWITCHER (LIGHT/DARK)
   const themeToggle = document.getElementById('theme-toggle');
   const themeText = document.getElementById('theme-text');
-  
-  const savedTheme = localStorage.getItem('bhavya-theme');
-  if (savedTheme) {
-    document.documentElement.dataset.theme = savedTheme;
-    if (themeText) themeText.textContent = savedTheme === 'dark' ? 'DARK' : 'LIGHT';
+
+  function syncThemeUI(theme) {
+    const isDark = theme === 'dark';
+    if (themeText) themeText.textContent = isDark ? 'DARK' : 'LIGHT';
+    if (themeToggle) {
+      themeToggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+      themeToggle.setAttribute('title', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+    }
   }
+
+  const savedTheme = localStorage.getItem('bhavya-theme') || 'light';
+  document.documentElement.dataset.theme = savedTheme;
+  syncThemeUI(savedTheme);
 
   if (themeToggle) {
     themeToggle.addEventListener('click', () => {
@@ -21,7 +28,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const next = current === 'dark' ? 'light' : 'dark';
       document.documentElement.dataset.theme = next;
       localStorage.setItem('bhavya-theme', next);
-      if (themeText) themeText.textContent = next === 'dark' ? 'DARK' : 'LIGHT';
+      syncThemeUI(next);
     });
   }
 
@@ -161,63 +168,14 @@ document.addEventListener('DOMContentLoaded', () => {
   ];
   // Scramble effect disabled site-wide.
 
-  // 3. HALF-SCREEN MENU DRAWER & HOVER-ONLY FLOATING PREVIEW
+  // 3. HALF-SCREEN MENU DRAWER
   const menuBtn = document.getElementById('menu-btn');
   const navDrawer = document.getElementById('nav-drawer');
-  const drawerPreviewStage = document.querySelector('.drawer-preview-stage');
-  const previewLayers = document.querySelectorAll('.drawer-preview-layer');
-  const achieveSlides = document.querySelectorAll('.drawer-slide-img');
-  let achieveInterval = null;
-  let currentSlideIdx = 0;
-
-  function startAchieveSlideshow() {
-    if (achieveSlides.length === 0 || achieveInterval) return;
-    currentSlideIdx = 0;
-    achieveInterval = setInterval(() => {
-      achieveSlides.forEach(s => s.classList.remove('active'));
-      currentSlideIdx = (currentSlideIdx + 1) % achieveSlides.length;
-      achieveSlides[currentSlideIdx].classList.add('active');
-    }, 1600);
-  }
-
-  function stopAchieveSlideshow() {
-    if (achieveInterval) {
-      clearInterval(achieveInterval);
-      achieveInterval = null;
-    }
-  }
-
-  function setPreview(key) {
-    if (!key) {
-      if (drawerPreviewStage) drawerPreviewStage.classList.remove('has-preview');
-      previewLayers.forEach(layer => layer.classList.remove('active'));
-      stopAchieveSlideshow();
-      return;
-    }
-
-    if (drawerPreviewStage) drawerPreviewStage.classList.add('has-preview');
-    previewLayers.forEach(layer => {
-      if (layer.dataset.preview === key) {
-        layer.classList.add('active');
-      } else {
-        layer.classList.remove('active');
-      }
-    });
-
-    if (key === 'achievements') {
-      startAchieveSlideshow();
-    } else {
-      stopAchieveSlideshow();
-    }
-  }
 
   function toggleDrawer(open) {
     if (navDrawer) {
       navDrawer.classList.toggle('open', open);
       document.body.style.overflow = open ? 'hidden' : '';
-      // Clear preview state on toggle
-      setPreview(null);
-      document.querySelectorAll('.drawer-links a').forEach(a => a.classList.remove('active-hover'));
     }
   }
 
@@ -231,31 +189,13 @@ document.addEventListener('DOMContentLoaded', () => {
   // Close when clicking the backdrop outside the drawer panel
   if (navDrawer) {
     navDrawer.addEventListener('click', (e) => {
-      if (e.target === navDrawer || e.target.classList.contains('drawer-preview-backdrop') || e.target.classList.contains('drawer-preview-stage')) {
+      if (e.target === navDrawer) {
         toggleDrawer(false);
       }
     });
   }
 
-  // Hover over nav links to dynamically show preview images on left stage
-  const drawerLinksList = document.querySelector('.drawer-links');
-  if (drawerLinksList) {
-    drawerLinksList.addEventListener('mouseleave', () => {
-      document.querySelectorAll('.drawer-links a').forEach(l => l.classList.remove('active-hover'));
-      setPreview(null);
-    });
-  }
-
   document.querySelectorAll('.drawer-links a').forEach(a => {
-    a.addEventListener('mouseenter', () => {
-      const target = a.dataset.menuTarget;
-      if (target) {
-        document.querySelectorAll('.drawer-links a').forEach(l => l.classList.remove('active-hover'));
-        a.classList.add('active-hover');
-        setPreview(target);
-      }
-    });
-
     a.addEventListener('click', () => toggleDrawer(false));
   });
 
@@ -357,20 +297,34 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ── Fallback carousel data (used if data/reels.json fetch fails) ─────────
   const CAROUSEL_FALLBACK = [
-    { src: 'images/still1.webp', caption: 'Kirdaar — Short Film Production Still', type: 'image' },
-    { src: 'images/still2.webp', caption: 'RED FM India — Studio Broadcast & Editing Suite', type: 'image' },
-    { src: 'images/still3.webp', caption: 'Band Baaja Baaraat — 1,800+ Attendee Mega Event', type: 'image' },
-    { src: 'images/still4.webp', caption: 'Tamasha — First Pop Culture & Entertainment Club MAHE', type: 'image' },
-    { src: 'images/still5.webp', caption: 'The Nation Wants to Know — Studio Parody Shoot', type: 'image' },
-    { src: 'images/still6.webp', caption: 'Life Note — Production Logistics & Performance', type: 'image' },
-    { src: 'images/work1.webp',  caption: 'Kirdaar — Writer, Director & Lead Actor', type: 'image' },
-    { src: 'images/work2.webp',  caption: 'RED FM On-Ground Shoot — KFC, AirAsia & Haldiram\'s', type: 'image' },
-    { src: 'images/work3.webp',  caption: 'Kaksha — Lead Actor / Central Antagonist', type: 'image' },
-    { src: 'images/project1_img_1791400184057.webp', caption: 'Reflekta Media Fest — Live Anchoring & Emceeing', type: 'image' },
-    { src: 'images/project2_img_1791400195948.webp', caption: 'Bharat Samachar — Hindi Satellite News Curation', type: 'image' },
-    { src: 'images/project3_img_1791400206396.webp', caption: 'On-Air-Flair RJ Hunt — 2nd Runner-Up MAHE', type: 'image' },
-    { src: 'images/hero_portrait_1791400132911.webp', caption: 'Film-Review Video Podcast & Digital Production', type: 'image' },
-    { src: 'images/about_portrait_1791400145203.webp', caption: 'Bhavya Shukla — BJMC MAHE Bengaluru', type: 'image' }
+    { src: 'images/work-lifenote.webp', caption: 'Life Note — Short Film & Production', type: 'image' },
+    { src: 'images/work-podcast.webp', caption: 'Film-Review Video Podcast & Digital Content', type: 'image' },
+    { src: 'images/work-kaksha.webp', caption: 'Kaksha — Lead Actor / Central Antagonist', type: 'image' },
+    { src: 'images/exp-redfm.webp', caption: 'RED FM India — Production & Content Intern', type: 'image' },
+    { src: 'images/exp-bharat.webp', caption: 'Bharat Samachar — Editorial & News Research', type: 'image' },
+    { src: 'images/exp-tamasha.webp', caption: 'TAMASHA — Founder & Vice President, MAHE', type: 'image' },
+    { src: 'images/exp-bbb.webp', caption: 'Band Baaja Baaraat — 1,800+ Attendee Mega Event', type: 'image' },
+    { src: 'images/exp-reflekta.webp', caption: 'Reflekta Media Fest — Live Anchoring & Emceeing', type: 'image' },
+    { src: 'images/achieve-academic-excellence.webp', caption: 'Academic Excellence Award — MAHE (CGPA 9.6)', type: 'image' },
+    { src: 'images/achieve-governor.webp', caption: 'Felicitated by the Governor of Uttar Pradesh', type: 'image' },
+    { src: 'images/achieve-mad-ads.webp', caption: 'Winner, Mad Ads — Rubaru 2026', type: 'image' },
+    { src: 'images/achieve-on-air-flair.webp', caption: '2nd Runner-Up, On-Air-Flair (RJ Hunt) — MAHE', type: 'image' },
+    { src: 'images/achieve-school-rank.webp', caption: 'Scholastic Distinctions — Stella Maris Inter College', type: 'image' },
+    { src: 'images/about.webp', caption: 'Bhavya Shukla — On Set & Media Production', type: 'image' },
+    { src: 'images/still-extra-01.webp', caption: 'MAHE Bengaluru — Live Stage Anchoring', type: 'image' },
+    { src: 'images/still-extra-02.webp', caption: 'MAHE Stage Competition — Team Round', type: 'image' },
+    { src: 'images/still-extra-03.webp', caption: 'Rubaru — 1st Runner-Up Trophy', type: 'image' },
+    { src: 'images/still-extra-04.webp', caption: 'TAMASHA — Club Launch & Hosting', type: 'image' },
+    { src: 'images/still-extra-05.webp', caption: 'Editorial Portrait — Bengaluru', type: 'image' },
+    { src: 'images/still-extra-06.webp', caption: 'Outdoor Portrait — Bengaluru', type: 'image' },
+    { src: 'images/still-extra-07.webp', caption: 'Production & Event Crew — MAHE', type: 'image' },
+    { src: 'images/still-extra-08.webp', caption: 'Commercial & Brand Shoot — Behind the Scenes', type: 'image' },
+    { src: 'images/still-extra-09.webp', caption: 'Radio Studio — Broadcast Microphone', type: 'image' },
+    { src: 'images/still-extra-10.webp', caption: 'Film Set — Lighting & Scene Setup', type: 'image' },
+    { src: 'images/still-extra-11.webp', caption: 'On Set — Crew & Lighting Prep', type: 'image' },
+    { src: 'images/still-extra-12.webp', caption: 'Script Read-Through — Set Still', type: 'image' },
+    { src: 'images/still-extra-13.webp', caption: 'Camera Monitor — Production Frame', type: 'image' },
+    { src: 'images/still-extra-14.webp', caption: 'Academic Excellence Trophy & Certificates — MAHE', type: 'image' }
   ];
 
   function init3DPhotoCarousel(cardsData) {
@@ -382,12 +336,18 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!cylinder || !viewport) return;
 
     const faceCount = cardsData.length;
-    let cylinderWidth = window.innerWidth <= 600 ? 980 : window.innerWidth <= 900 ? 1350 : 2500;
+    function getCylinderWidth() {
+      if (window.innerWidth <= 600) return 1550;
+      if (window.innerWidth <= 900) return 1950;
+      return 3000;
+    }
+
+    let cylinderWidth = getCylinderWidth();
     let faceWidth = cylinderWidth / faceCount;
     let radius = cylinderWidth / (2 * Math.PI);
 
     function layoutCards() {
-      cylinderWidth = window.innerWidth <= 600 ? 980 : window.innerWidth <= 900 ? 1350 : 2500;
+      cylinderWidth = getCylinderWidth();
       faceWidth = cylinderWidth / faceCount;
       radius = cylinderWidth / (2 * Math.PI);
       cylinder.style.width = `${cylinderWidth}px`;
@@ -828,34 +788,16 @@ document.addEventListener('DOMContentLoaded', () => {
         ]
       },
       {
-        title: 'LIFE NOTE',
-        draft: 'PRODUCTION SCRIPT — 2025',
+        title: '9-17',
+        draft: 'THE MURDER CLUB — SCREENPLAY',
         pages: [
-          `<div class="sp-scene">INT. APARTMENT LIVING ROOM — AFTERNOON SUNLIGHT</div>
-           <div class="sp-action">Dust motes drift through warm golden light. A leather-bound notebook lies open on a glass coffee table, pages filled with hurried handwriting.</div>
-           <div class="sp-action">SAMAR (22) holds an envelope with an unopened seal. He turns it over three times before looking at MEERA across the room.</div>
-           <div class="sp-char">SAMAR</div>
-           <div class="sp-dialogue">If you write something down, does that make it more real? Or does it just mean you can’t pretend it never happened?</div>`,
-          `<div class="sp-action">MEERA doesn't look away from the window. The sound of distant traffic hums below.</div>
-           <div class="sp-char">MEERA</div>
-           <div class="sp-dialogue">Ink doesn't lie, Samar. People do when they read it out loud.</div>
-           <div class="sp-action">He slides the notebook closer. The handwriting is uneven — some paragraphs crossed out with deliberate, heavy strokes.</div>
-           <div class="sp-char">SAMAR</div>
-           <div class="sp-dialogue">Then let’s read it together. Page by page.</div>
-           <div class="sp-trans">CUT TO:</div>`,
-          `<div class="sp-scene">EXT. CAMPUS CORRIDOR — FLASHBACK</div>
-           <div class="sp-action">Rushing students, festival posters lining the brick walls. TAMASHA banner hanging from the balcony above.</div>
-           <div class="sp-action">SAMAR watches MEERA carry a stack of event registrations. She drops one. He picks it up before it touches the wet ground.</div>
-           <div class="sp-char">SAMAR</div>
-           <div class="sp-dialogue">You’re running Band Baaja Baaraat on pure caffeine, aren’t you?</div>
-           <div class="sp-char">MEERA</div>
-           <div class="sp-dialogue">Caffeine and eighteen hundred people expecting the best night of their semester.</div>`,
-          `<div class="sp-action">She takes the flyer, smiles, and runs ahead. Samar watches her disappear into the bustling crowd.</div>
-           <div class="sp-action">Back in the present, Samar closes the leather notebook. A small smile touches his face.</div>
-           <div class="sp-char">SAMAR</div>
-           <div class="sp-paren">(softly)</div>
-           <div class="sp-dialogue">Some notes stay with you forever.</div>
-           <div class="sp-trans">DISSOLVE TO BLACK.</div>`
+          `<div class="sp-scene">SCENE 1: INT. POLICE STATION — NIGHT</div>
+           <div class="sp-action">11:37 P.M. A ceiling fan rotates lazily overhead. INSPECTOR AARAV MEHTA (32) sits alone, filling out paperwork.</div>
+           <div class="sp-action">NAINA SHARMA (25) walks in and approaches the desk with an unsettling calmness.</div>
+           <div class="sp-char">AARAV</div>
+           <div class="sp-dialogue">Yes madam? What happened?</div>
+           <div class="sp-char">NAINA</div>
+           <div class="sp-dialogue">I want to confess to a murder.</div>`
         ]
       }
     ];
@@ -877,23 +819,27 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function updateDOMContent() {
       const script = SCRIPTS[activeScript];
-      const leftIdx  = isSinglePageMode() ? currentSpread : currentSpread * 2;
+      const single = isSinglePageMode();
+      const leftIdx  = single ? currentSpread : currentSpread * 2;
       const rightIdx = leftIdx + 1;
+      const hasRight = !single && rightIdx < script.pages.length;
 
       if (spTitleL) spTitleL.textContent = script.title;
-      if (spTitleR) spTitleR.textContent = script.title;
+      if (spTitleR) spTitleR.textContent = hasRight ? script.title : '';
       if (spNumL) spNumL.textContent   = `p. ${leftIdx + 1}`;
-      if (spNumR) spNumR.textContent   = `p. ${rightIdx + 1}`;
+      if (spNumR) spNumR.textContent   = hasRight ? `p. ${rightIdx + 1}` : '';
       if (spDraftL) spDraftL.textContent = script.draft;
-      if (spDraftR) spDraftR.textContent = script.draft;
+      if (spDraftR) spDraftR.textContent = hasRight ? script.draft : '';
 
-      spContentL.innerHTML = script.pages[leftIdx]  || '';
+      spContentL.innerHTML = script.pages[leftIdx] || '';
+      spContentL.scrollTop = 0;
       if (spContentR) {
-        spContentR.innerHTML = script.pages[rightIdx] || '<div class="sp-action" style="color:var(--text-muted);text-align:center;margin-top:2rem;">— end of excerpt —</div>';
+        spContentR.innerHTML = script.pages[rightIdx] || '<div class="sp-action" style="color:var(--text-muted);text-align:center;margin-top:2rem;">— end of script —</div>';
+        spContentR.scrollTop = 0;
       }
 
       if (spIndicator) {
-        spIndicator.innerHTML = isSinglePageMode()
+        spIndicator.innerHTML = (!hasRight)
           ? `PAGE ${leftIdx + 1}&nbsp;/&nbsp;${script.pages.length}`
           : `PAGE ${leftIdx + 1}&ndash;${rightIdx + 1}&nbsp;/&nbsp;${script.pages.length}`;
       }
@@ -918,26 +864,30 @@ document.addEventListener('DOMContentLoaded', () => {
       if (spPrevBtn) spPrevBtn.disabled = true;
       if (spNextBtn) spNextBtn.disabled = true;
 
+      const single = isSinglePageMode();
+      const outPage = single ? spLeftPage : (direction === 'next' ? spRightPage : spLeftPage);
+      const inPage  = single ? spLeftPage : (direction === 'next' ? spLeftPage : spRightPage);
+
       if (direction === 'next') {
-        if (spRightPage) spRightPage.classList.add('flip-out-left');
+        if (outPage) outPage.classList.add('flip-out-left');
         setTimeout(() => {
-          if (spRightPage) spRightPage.classList.remove('flip-out-left');
+          if (outPage) outPage.classList.remove('flip-out-left');
           updateDOMContent();
-          if (spLeftPage) spLeftPage.classList.add('flip-in-left');
+          if (inPage) inPage.classList.add('flip-in-left');
           setTimeout(() => {
-            if (spLeftPage) spLeftPage.classList.remove('flip-in-left');
+            if (inPage) inPage.classList.remove('flip-in-left');
             isTurning = false;
             updateButtonStates();
           }, 350);
         }, 320);
       } else if (direction === 'prev') {
-        if (spLeftPage) spLeftPage.classList.add('flip-out-right');
+        if (outPage) outPage.classList.add('flip-out-right');
         setTimeout(() => {
-          if (spLeftPage) spLeftPage.classList.remove('flip-out-right');
+          if (outPage) outPage.classList.remove('flip-out-right');
           updateDOMContent();
-          if (spRightPage) spRightPage.classList.add('flip-in-right');
+          if (inPage) inPage.classList.add('flip-in-right');
           setTimeout(() => {
-            if (spRightPage) spRightPage.classList.remove('flip-in-right');
+            if (inPage) inPage.classList.remove('flip-in-right');
             isTurning = false;
             updateButtonStates();
           }, 350);
@@ -1013,32 +963,10 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  // 9. SCROLL REVEAL OBSERVER
-  const revealTargets = document.querySelectorAll('.h-anim, .sec-h2, .work-card, .disc-item, .script-box, .m-still-item, .table-grid-row, .about-split-grid, .contact-split-grid, .media-card, .rich-entry-card, .contact-honest-title, .hero-roles-box, .hero-media-grid, .carousel-3d-wrapper');
-  
-  let revealObserver = null;
-  if ('IntersectionObserver' in window) {
-    const observerOptions = {
-      threshold: 0.08,
-      rootMargin: '0px 0px -30px 0px'
-    };
-
-    revealObserver = new IntersectionObserver((entries, obs) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('iv');
-          obs.unobserve(entry.target);
-        }
-      });
-    }, observerOptions);
-
-    revealTargets.forEach(el => {
-      el.classList.add('scroll-reveal');
-      revealObserver.observe(el);
-    });
-  } else {
-    revealTargets.forEach(el => el.classList.add('iv'));
-  }
+  // 9. INSTANT VISIBILITY (No scroll reveal animations)
+  document.querySelectorAll('.h-anim, .scroll-reveal').forEach(el => {
+    el.classList.add('iv');
+  });
 
   // ── DYNAMIC CONTENT ENGINE (RENDERED FROM MARKDOWN CMS) ──────────────────────
   async function loadContentData(key, fallbackFile) {
@@ -1054,19 +982,6 @@ document.addEventListener('DOMContentLoaded', () => {
     return null;
   }
 
-  function registerReveal(container) {
-    if (!container) return;
-    const targets = container.querySelectorAll('.scroll-reveal, .work-card, .rich-entry-card, .table-grid-row');
-    targets.forEach(el => {
-      el.classList.add('scroll-reveal');
-      if (revealObserver) {
-        revealObserver.observe(el);
-      } else {
-        el.classList.add('iv');
-      }
-    });
-  }
-
   // 1) Works Page (works.html)
   async function renderWorksPage() {
     const container = document.getElementById('works-container') || document.querySelector('.works-showcase-grid[data-dynamic="works"]');
@@ -1074,27 +989,31 @@ document.addEventListener('DOMContentLoaded', () => {
     const items = await loadContentData('works', 'works.json');
     if (!items || !items.length) return;
 
-    container.innerHTML = items.map(item => `
-      <article class="work-card scroll-reveal" style="border-bottom: 1px solid var(--border-primary); display: grid; grid-template-columns: 1fr 1fr;">
-        <div class="work-card-media" style="aspect-ratio: 16/10; border-right: 1px solid var(--border-primary); border-bottom: none;">
+    container.innerHTML = items.map(item => {
+      const watchHref = item.watchLink || '';
+      const isExternalWatch = /^https?:\/\//i.test(watchHref);
+      const hasActions = Boolean(watchHref || item.scriptLink);
+      return `
+      <article class="work-card work-card--split">
+        <div class="work-card-media">
           <img src="${item.image}" alt="${item.imageAlt || item.title}" loading="lazy" />
         </div>
-        <div class="work-card-info" style="padding: 2.5rem 2rem;">
+        <div class="work-card-info">
           <span class="sec-eyebrow">${item.type} &middot; ${item.role}${item.status ? ` &middot; ${item.status}` : ''}</span>
-          <h2 class="work-card-title" style="font-size: 2.2rem;">${item.title}</h2>
+          <h2 class="work-card-title">${item.title}</h2>
           <p class="work-card-desc">${item.description}</p>
           <p style="font-size: 0.78rem; font-family: var(--font-mono); color: var(--color-brand-muted); text-transform: uppercase;">
             Role: ${item.role} &middot; ${item.genre}
           </p>
-          ${item.scriptLink ? `
-          <div style="display: flex; gap: 1.5rem; margin-top: 1rem;">
-            <a href="${item.scriptLink}" class="m-cta-btn">Read Script Excerpt &darr;</a>
+          ${hasActions ? `
+          <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem;">
+            ${watchHref ? `<a href="${watchHref}"${isExternalWatch ? ' target="_blank" rel="noopener noreferrer"' : ''} class="m-cta-btn">Watch Content &rarr;</a>` : ''}
+            ${item.scriptLink ? `<a href="${item.scriptLink}" class="m-cta-btn">Read Script Excerpt &darr;</a>` : ''}
           </div>` : ''}
         </div>
       </article>
-    `).join('');
-
-    registerReveal(container);
+    `;
+    }).join('');
   }
 
   // 2) Works on Homepage (index.html)
@@ -1105,7 +1024,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!items || !items.length) return;
 
     container.innerHTML = items.slice(0, 2).map(item => `
-      <article class="work-card scroll-reveal">
+      <article class="work-card">
         <div class="work-card-media">
           <img src="${item.image}" alt="${item.imageAlt || item.title}" loading="lazy" />
         </div>
@@ -1117,8 +1036,6 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
       </article>
     `).join('');
-
-    registerReveal(container);
   }
 
   // 3) Achievements Page (achievements.html)
@@ -1129,7 +1046,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!items || !items.length) return;
 
     container.innerHTML = items.map(item => `
-      <article class="rich-entry-card scroll-reveal">
+      <article class="rich-entry-card">
         <span class="row-year">${item.year}</span>
         <div class="rich-card-thumb">
           <img src="${item.image}" alt="${item.imageAlt || item.title}" loading="lazy" />
@@ -1142,8 +1059,6 @@ document.addEventListener('DOMContentLoaded', () => {
         <span class="row-tag">${item.tag}</span>
       </article>
     `).join('');
-
-    registerReveal(container);
   }
 
   // 4) Experience Page (experience.html)
@@ -1154,7 +1069,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!items || !items.length) return;
 
     container.innerHTML = items.map(item => `
-      <article class="rich-entry-card scroll-reveal">
+      <article class="rich-entry-card">
         <span class="row-year">${item.year}</span>
         <div class="rich-card-thumb">
           <img src="${item.image}" alt="${item.imageAlt || item.title}" loading="lazy" />
@@ -1167,8 +1082,6 @@ document.addEventListener('DOMContentLoaded', () => {
         <span class="row-tag">${item.tag}</span>
       </article>
     `).join('');
-
-    registerReveal(container);
   }
 
   // 5) Recognition on Homepage (index.html)
@@ -1179,7 +1092,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!items || !items.length) return;
 
     container.innerHTML = items.slice(0, 4).map(item => `
-      <div class="table-grid-row scroll-reveal">
+      <div class="table-grid-row">
         <span class="row-year">${item.year}</span>
         <div>
           <p class="row-title">${item.title}</p>
@@ -1188,8 +1101,6 @@ document.addEventListener('DOMContentLoaded', () => {
         <span class="row-tag">${item.tag}</span>
       </div>
     `).join('');
-
-    registerReveal(container);
   }
 
   renderWorksPage();

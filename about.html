@@ -261,6 +261,37 @@
       background: var(--border-line);
     }
 
+    @media (max-width: 1180px), (max-height: 760px) {
+      .about-body .m-section,
+      .about-body .m-section-inner {
+        min-height: auto;
+        height: auto;
+      }
+
+      .about-body .m-section {
+        padding-bottom: 1.25rem;
+      }
+
+      .ab-hero-name {
+        font-size: clamp(3rem, 7.5vw, 5.5rem);
+      }
+
+      .ab-statement {
+        font-size: clamp(1.2rem, 2.2vw, 1.85rem);
+        padding: 1.35rem 1.5rem;
+      }
+
+      .ab-one-line {
+        padding: 1.15rem 1.5rem;
+        line-height: 1.65;
+      }
+
+      .ab-quote-big {
+        font-size: clamp(1.25rem, 2.3vw, 1.85rem);
+        padding: 1.35rem 1.5rem;
+      }
+    }
+
     @media (max-width: 900px) {
       #scroll-indicator {
         display: none;
@@ -271,7 +302,11 @@
       }
 
       .ab-hero-name {
-        font-size: clamp(3.5rem, 12vw, 6rem);
+        font-size: clamp(2.5rem, 10.5vw, 4.5rem);
+      }
+
+      .ab-hero-sub {
+        margin-top: 1rem;
       }
 
       #glass-overlay {
@@ -285,6 +320,30 @@
         grid-column: 1 / 13;
         border-left: none;
         border-right: none;
+      }
+
+      #ab-s1 .sec-header {
+        padding-top: calc(var(--nav-h) + 0.75rem);
+      }
+
+      .ab-hero-name {
+        font-size: clamp(2.2rem, 11vw, 3.2rem);
+      }
+
+      .ab-statement {
+        font-size: clamp(1.1rem, 5vw, 1.45rem);
+        padding: 1rem 0.9rem;
+      }
+
+      .ab-one-line,
+      .ab-cta-row,
+      .ab-quote-attr {
+        padding: 0.9rem;
+      }
+
+      .ab-quote-big {
+        font-size: clamp(1.1rem, 5vw, 1.45rem);
+        padding: 1rem 0.9rem;
       }
     }
   </style>
@@ -352,7 +411,7 @@
         </div>
       </div>
       <button type="button" id="theme-toggle" class="header-theme-toggle" aria-label="Toggle light/dark theme">
-        <span id="theme-text">LIGHT</span><span class="theme-square"></span>
+        <span id="theme-text">LIGHT</span><span id="theme-icon" class="theme-icon" aria-hidden="true"><svg class="theme-svg-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><line x1="12" y1="2" x2="12" y2="4.5"/><line x1="12" y1="19.5" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.7" y2="6.7"/><line x1="17.3" y1="17.3" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4.5" y2="12"/><line x1="19.5" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.7" y2="17.3"/><line x1="17.3" y1="6.7" x2="19.07" y2="4.93"/></svg><svg class="theme-svg-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
       </button>
       <button type="button" id="menu-btn" class="header-menu-btn" aria-label="Toggle navigation drawer">
         <div class="menu-burger-lines"><span></span><span></span><span></span></div>
@@ -361,43 +420,7 @@
 
     <!-- NAV DRAWER (HALF PREVIEW / HALF MENU) -->
     <div id="nav-drawer" role="dialog" aria-modal="true" aria-label="Site Navigation">
-      <!-- LEFT HALF: DYNAMIC IMAGE STAGE WITH BLUR/CROSSFADE TRANSITIONS -->
-      <div class="drawer-preview-stage">
-        <div class="drawer-preview-backdrop"></div>
-        <div class="drawer-preview-layer" data-preview="home">
-          <img src="images/hero.webp" alt="Home preview" class="drawer-preview-img" />
-          <div class="drawer-preview-tag"><span>01</span> / HOME // MEDIA, HOSTING &amp; PRODUCTION</div>
-        </div>
-        <div class="drawer-preview-layer active" data-preview="about">
-          <img src="images/about_portrait_1791400145203.webp" alt="Bhavya Shukla portrait" class="drawer-preview-img" />
-          <div class="drawer-preview-tag"><span>02</span> / ABOUT // BJMC STUDENT &amp; ANCHOR</div>
-        </div>
-        <div class="drawer-preview-layer" data-preview="works">
-          <img src="images/work1.webp" alt="Selected Works still" class="drawer-preview-img" />
-          <div class="drawer-preview-tag"><span>03</span> / WORKS // SHORT FILMS &amp; PARODIES</div>
-        </div>
-        <div class="drawer-preview-layer" data-preview="experience">
-          <img src="images/project1_img_1791400184057.webp" alt="Experience on set" class="drawer-preview-img" />
-          <div class="drawer-preview-tag"><span>04</span> / EXPERIENCE // RED FM, BHARAT SAMACHAR &amp; EVENTS</div>
-        </div>
-        <div class="drawer-preview-layer" data-preview="achievements">
-          <!-- Crossfading multi-image montage with blur transition -->
-          <div class="drawer-slideshow" id="drawer-achieve-slideshow">
-            <img src="images/still1.webp" alt="Award Still 1" class="drawer-slide-img active" />
-            <img src="images/still2.webp" alt="Award Still 2" class="drawer-slide-img" />
-            <img src="images/still3.webp" alt="Award Still 3" class="drawer-slide-img" />
-            <img src="images/still4.webp" alt="Award Still 4" class="drawer-slide-img" />
-            <img src="images/still5.webp" alt="Award Still 5" class="drawer-slide-img" />
-          </div>
-          <div class="drawer-preview-tag"><span>05</span> / HONORS // MAHE 9.6 CGPA &amp; UP GOV FELICITATION</div>
-        </div>
-        <div class="drawer-preview-layer" data-preview="contact">
-          <img src="images/hero_portrait_1791400132911.webp" alt="Contact Bhavya" class="drawer-preview-img" />
-          <div class="drawer-preview-tag"><span>06</span> / CONTACT // INQUIRIES &amp; COLLABORATIONS</div>
-        </div>
-      </div>
-
-      <!-- RIGHT HALF: MENU CONTROLS & LINKS -->
+<!-- MENU CONTROLS & LINKS -->
       <div class="drawer-content-stage">
         <ul class="drawer-links">
           <li><a href="index.html" data-menu-target="home"><span class="nav-num">01</span><span
@@ -492,10 +515,10 @@
         <div class="footer-middle-left">
           <p class="footer-subhead">ELSEWHERE</p>
           <div class="footer-social-links">
-            <a href="https://instagram.com" target="_blank" rel="noopener" class="footer-social-link">INSTAGRAM
+            <a href="https://www.instagram.com/bhavyaazzz?jplx=MXV4ZWF2N2dsY2gzdQ==" target="_blank" rel="noopener noreferrer" class="footer-social-link">INSTAGRAM
               &rarr;</a>
-            <a href="https://youtube.com" target="_blank" rel="noopener" class="footer-social-link">YOUTUBE &rarr;</a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener" class="footer-social-link">LINKEDIN &rarr;</a>
+            <a href="https://www.youtube.com/@bhavyaazzz" target="_blank" rel="noopener noreferrer" class="footer-social-link">YOUTUBE &rarr;</a>
+            <a href="https://www.linkedin.com/in/bhavya-shukla-229606353/" target="_blank" rel="noopener noreferrer" class="footer-social-link">LINKEDIN &rarr;</a>
           </div>
         </div>
         <div class="footer-middle-right">
@@ -507,8 +530,8 @@
           <div class="footer-action-links">
             <a href="Bhavya_Shukla_CV.pdf" download="Bhavya_Shukla_CV.pdf" id="download-cv" class="footer-action-link"
               aria-label="Download Bhavya Shukla CV">&darr; DOWNLOAD CV</a>
-            <a href="https://1drv.ms/f/c/all-content" target="_blank" rel="noopener noreferrer" id="onedrive-link" class="footer-action-link"
-              aria-label="View all media, videos and content archive on OneDrive">&nearr; ONEDRIVE ARCHIVE</a>
+            <a href="https://drive.google.com/drive/u/0/folders/1q1WgV7J6eFlilomjZUDx8-jfLa3rpTSO" target="_blank" rel="noopener noreferrer" id="onedrive-link" class="footer-action-link"
+              aria-label="View full portfolio archive on Google Drive">&nearr; PORTFOLIO</a>
           </div>
         </div>
       </div>
