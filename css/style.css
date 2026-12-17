@@ -5737,31 +5737,8 @@ button {
   }
 }
 
-/* Solid-stroke SVG marks for the portfolio section headings. */
-#works-list .sec-header::after,
-.subpage-section .sec-header::after {
-  content: '';
-  position: absolute;
-  right: clamp(1.25rem, 4vw, 3rem);
-  top: 50%;
-  width: 2.5rem;
-  height: 2.5rem;
-  background: var(--section-icon-color, var(--color-blue));
-  -webkit-mask: var(--section-icon) center / contain no-repeat;
-  mask: var(--section-icon) center / contain no-repeat;
-  transform: translateY(-50%);
-  pointer-events: none;
-}
-
 /* Mobile portfolio cards: give each entry room and show the complete photograph. */
 @media (max-width: 600px) {
-  #works-list .sec-header::after,
-  .subpage-section .sec-header::after {
-    right: 0.9rem;
-    width: 1.8rem;
-    height: 1.8rem;
-  }
-
   #works-list .works-showcase-grid,
   .subpage-section .rich-card-list {
     gap: 1.5rem !important;
@@ -5849,142 +5826,11 @@ button {
   }
 }
 
-/* Opaque outlined SVG icons peek from behind the section edges. */
-#works-list { --section-icon: url('../images/decor-clapper.svg'); --section-icon-color: var(--color-blue); }
-.experience-page-section { --section-icon: url('../images/decor-microphone.svg'); --section-icon-color: var(--color-pink); }
-.achievements-page-section { --section-icon: url('../images/decor-trophy.svg'); --section-icon-color: var(--color-green); }
-
-#works-list,
-.experience-page-section,
-.achievements-page-section {
-  isolation: isolate;
-  overflow-x: clip;
-}
-
-#works-list .m-content-col,
-.experience-page-section .m-content-col,
-.achievements-page-section .m-content-col {
-  background: transparent;
-}
-
-#works-list > .m-section-inner,
-.experience-page-section > .m-section-inner,
-.achievements-page-section > .m-section-inner {
-  position: relative;
-  z-index: 1;
-}
-
-#works-list::before,
-.experience-page-section::before,
-.achievements-page-section::before,
-#works-list::after,
-.experience-page-section::after,
-.achievements-page-section::after {
-  content: '';
-  position: absolute;
-  z-index: 0;
-  width: clamp(6rem, 18vw, 13rem);
-  aspect-ratio: 1;
-  background: var(--section-icon-color);
-  -webkit-mask: var(--section-icon) center / contain no-repeat;
-  mask: var(--section-icon) center / contain no-repeat;
-  pointer-events: none;
-}
-
-#works-list::before,
-.experience-page-section::before,
-.achievements-page-section::before {
-  top: 14rem;
-  right: -2rem;
-  transform: rotate(-15deg);
-}
-
-#works-list::after,
-.experience-page-section::after,
-.achievements-page-section::after {
-  bottom: 12rem;
-  left: -2rem;
-  transform: rotate(12deg);
-}
-
-/* Smaller icons sit within the text panels, clear of the photographs. */
-#works-list .work-card-info,
-.subpage-section .rich-card-details {
-  position: relative;
-}
-
-#works-list .work-card-info::after,
-.subpage-section .rich-card-details::after {
-  content: '';
-  position: absolute;
-  right: 0.55rem;
-  top: 0.55rem;
-  width: 2rem;
-  height: 2rem;
-  background: var(--card-accent, var(--section-icon-color, var(--color-blue)));
-  -webkit-mask: var(--section-icon) center / contain no-repeat;
-  mask: var(--section-icon) center / contain no-repeat;
-  pointer-events: none;
-}
-
-@media (max-width: 600px) {
-  #works-list .work-card-info::after,
-  .subpage-section .rich-card-details::after {
-    right: 0.1rem;
-    top: 0.1rem;
-    width: 1.55rem;
-    height: 1.55rem;
-  }
-
-  #works-list .work-card-info,
-  .subpage-section .rich-card-details {
-    padding-right: 1.9rem !important;
-  }
-}
-
-/* The landing panel uses bold SVG outlines and soft colored backgrounds. */
-.achieve-mini-card {
-  position: relative;
-  overflow: hidden;
-}
+/* Keep the landing panel's colored boxes without decorative symbols. */
 
 .achieve-mini-card:nth-child(1) { background: #eaf1ff; }
 .achieve-mini-card:nth-child(2) { background: #ffe8ee; }
 .achieve-mini-card:nth-child(3) { background: #fff3cd; }
-
-.achieve-mini-card::after {
-  content: '';
-  position: absolute;
-  right: 0.9rem;
-  top: 0.8rem;
-  width: clamp(2.2rem, 5vw, 3.5rem);
-  aspect-ratio: 1;
-  background: var(--mini-icon-color);
-  -webkit-mask: var(--mini-icon) center / contain no-repeat;
-  mask: var(--mini-icon) center / contain no-repeat;
-  pointer-events: none;
-}
-
-.achieve-mini-card:nth-child(1) { --mini-icon: url('../images/decor-medal.svg'); --mini-icon-color: #286fdd; }
-.achieve-mini-card:nth-child(2) { --mini-icon: url('../images/decor-trophy.svg'); --mini-icon-color: #d93461; }
-.achieve-mini-card:nth-child(3) { --mini-icon: url('../images/decor-microphone.svg'); --mini-icon-color: #916000; }
-
-.achieve-mini-card > * {
-  position: relative;
-  z-index: 1;
-}
-
-@media (max-width: 600px) {
-  .achieve-mini-card {
-    padding-right: 3.4rem;
-  }
-
-  .achieve-mini-card::after {
-    right: 0.7rem;
-    top: 0.8rem;
-    width: 2rem;
-  }
-}
 
 /* Give the stacked home sections a clear pause on phones. */
 .home-body .main-wrapper {
