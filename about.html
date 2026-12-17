@@ -297,16 +297,42 @@
         display: none;
       }
 
+      .about-body .m-section {
+        min-height: auto !important;
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        border-left: none;
+        border-right: none;
+        border-radius: 0;
+        overflow-x: clip;
+        background: var(--bg-color) !important;
+      }
+
+      .about-body .m-section-inner {
+        min-height: auto !important;
+      }
+
+      .about-body #ab-s1 {
+        margin-top: var(--nav-h);
+      }
+
       .ab-content-col {
-        grid-column: 2 / 12;
+        grid-column: 1 / 13;
+        border-left: none;
+        border-right: none;
+      }
+
+      #ab-s1 .sec-header {
+        padding-top: 0.7rem;
       }
 
       .ab-hero-name {
-        font-size: clamp(2.5rem, 10.5vw, 4.5rem);
+        font-size: clamp(2.1rem, 9.2vw, 3.2rem);
       }
 
       .ab-hero-sub {
-        margin-top: 1rem;
+        margin-top: 0.85rem;
       }
 
       #glass-overlay {
@@ -316,34 +342,57 @@
     }
 
     @media (max-width: 600px) {
-      .ab-content-col {
-        grid-column: 1 / 13;
-        border-left: none;
-        border-right: none;
+      .about-body .m-section {
+        width: 100%;
+        margin: 0;
+      }
+
+      .about-body .m-section + .m-section {
+        margin-top: 1.5rem;
       }
 
       #ab-s1 .sec-header {
-        padding-top: calc(var(--nav-h) + 0.75rem);
+        padding-top: 0.7rem;
+      }
+
+      #ab-s1 div[style*="justify-content:center"] {
+        padding: 1.15rem 1rem !important;
       }
 
       .ab-hero-name {
-        font-size: clamp(2.2rem, 11vw, 3.2rem);
+        font-size: clamp(1.85rem, 8.8vw, 2.5rem);
+      }
+
+      .ab-hero-sub {
+        font-size: 0.58rem;
+        letter-spacing: 0.14em;
+        margin-top: 0.6rem;
       }
 
       .ab-statement {
-        font-size: clamp(1.1rem, 5vw, 1.45rem);
-        padding: 1rem 0.9rem;
+        font-size: clamp(0.96rem, 4.4vw, 1.18rem);
+        line-height: 1.35;
+        padding: 0.85rem 1rem;
       }
 
       .ab-one-line,
       .ab-cta-row,
       .ab-quote-attr {
-        padding: 0.9rem;
+        padding: 0.8rem 1rem;
+        font-size: 0.78rem;
+        line-height: 1.52;
+      }
+
+      .ab-cta {
+        padding: 0.5rem 0.95rem;
+        font-size: 0.62rem;
+        letter-spacing: 0.14em;
       }
 
       .ab-quote-big {
-        font-size: clamp(1.1rem, 5vw, 1.45rem);
-        padding: 1rem 0.9rem;
+        font-size: clamp(0.96rem, 4.4vw, 1.18rem);
+        line-height: 1.35;
+        padding: 0.85rem 1rem;
       }
     }
   </style>

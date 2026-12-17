@@ -330,9 +330,6 @@ document.addEventListener('DOMContentLoaded', () => {
   function init3DPhotoCarousel(cardsData) {
     const cylinder = document.getElementById('carousel-3d-cylinder');
     const viewport = document.getElementById('carousel-3d-viewport');
-    const wrapper  = document.getElementById('carousel-3d-wrapper');
-    const prevBtn  = document.getElementById('c3d-prev');
-    const nextBtn  = document.getElementById('c3d-next');
     if (!cylinder || !viewport) return;
 
     const faceCount = cardsData.length;
@@ -492,37 +489,6 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('touchmove', onPointerMove, { passive: true });
     window.addEventListener('touchend', onPointerUp);
 
-    // SCROLLING FEATURE: Mouse wheel / touchpad horizontal & vertical scroll spins the carousel
-    if (wrapper) {
-      wrapper.addEventListener('wheel', (e) => {
-        const isMobileLayout = window.matchMedia('(max-width: 900px)').matches;
-        const isVerticalScroll = Math.abs(e.deltaY) >= Math.abs(e.deltaX);
-        if (isMobileLayout && isVerticalScroll) return;
-
-        e.preventDefault();
-        const delta = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
-        targetRotation -= delta * 0.065;
-        velocityX = -delta * 0.03;
-        requestCarouselAnimate();
-      }, { passive: false });
-    }
-
-    // Navigation buttons
-    const stepAngle = 360 / faceCount;
-    if (prevBtn) {
-      prevBtn.addEventListener('click', () => {
-        targetRotation += stepAngle;
-        velocityX = 0.5;
-        requestCarouselAnimate();
-      });
-    }
-    if (nextBtn) {
-      nextBtn.addEventListener('click', () => {
-        targetRotation -= stepAngle;
-        velocityX = -0.5;
-        requestCarouselAnimate();
-      });
-    }
   }
 
   // Load reels from window.BHAVYA_CONTENT, data/reels.json (built from content/reels/*.md), or fallback

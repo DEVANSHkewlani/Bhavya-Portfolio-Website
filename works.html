@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <!-- Vercel Web Analytics -->
@@ -127,7 +127,33 @@
   </div>
 
   <main class="main-wrapper">
-    <section class="m-section" id="works-list" style="margin-top: var(--nav-h);">
+    <!-- NIMBU MIRCHI 3D INTERACTIVE WORKS HERO -->
+    <section class="nm-hero" id="hero-nimbu-mirchi" aria-label="Works Showcase Hero">
+      <canvas id="nm-canvas" class="nm-canvas" aria-hidden="true"></canvas>
+      <div class="nm-overlay">
+        <nav class="nm-top-nav" aria-label="Works quick jump">
+          <a href="#works-list" class="nm-top-link">All Productions</a>
+          <a href="#works-list" class="nm-top-link">Short Films</a>
+          <a href="#scripts" class="nm-top-link">Screenplays</a>
+          <a href="https://drive.google.com/drive/u/0/folders/1q1WgV7J6eFlilomjZUDx8-jfLa3rpTSO" target="_blank" rel="noopener noreferrer" class="nm-top-link">Drive Archive</a>
+        </nav>
+
+        <div class="nm-center-hint" aria-hidden="true">
+          <span class="nm-hint-pill">DRAG &middot; PULL &middot; FLING</span>
+        </div>
+
+        <div class="nm-bottom-bar">
+          <p class="nm-credit">selected works &mdash; <a href="index.html">bhavya shukla</a></p>
+          <ul class="nm-meta-links">
+            <li><a href="#works-list">Film &amp; TV</a></li>
+            <li><a href="#works-list">Video Podcast</a></li>
+            <li><a href="#scripts">Screenwriting</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="m-section" id="works-list">
       <div class="m-section-inner">
         <div class="m-content-col works-col-pad">
           <div class="sec-header">
@@ -234,6 +260,8 @@
     </div>
   </footer>
   <script src="data/content.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+  <script src="js/nimbu-mirchi-hero.js"></script>
   <script src="js/main.js"></script>
   <script src="js/footer-bhavya.js"></script>
   <script src="js/footer-crowd.js"></script>
